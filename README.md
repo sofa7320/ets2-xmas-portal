@@ -7,6 +7,8 @@ Euro Truck Simulator 2 圣诞地图（Winterland）**传送门**插件：开车�
 本仓库**只包含传送门能力的代码**，不含任何 SCS 游戏资源或第三方 mod 数据。
 运行所需的三份辅助资产需你从自己合法持有的游戏文件中提取，步骤见 **[docs/ASSETS.md](docs/ASSETS.md)**。
 
+**从零开始的使用者请直接看 [docs/USAGE.md](docs/USAGE.md)** —— 那是完整的分步教程（含安装、验证、故障排查、卸载）。
+
 - 验证环境：**Euro Truck Simulator 2 `1.62.3.3`**
 - 其它版本：插件会自行判定为不支持并安全退出，不会改坏游戏
 - 许可证：代码以 [MIT](LICENSE) 发布；第三方资源不在许可范围内（见第八节）
@@ -112,6 +114,7 @@ LICENSE                              代码的 MIT 许可
 .gitignore                           排除 assets/ data/ dist 产物
 
 docs\
+  USAGE.md                           从零到跑通的完整使用教程
   ASSETS.md                          三份本地资产的提取指引（必读）
 
 src\
