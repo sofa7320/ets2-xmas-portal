@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "ui/online/portal_teleport.sii",
+      "bytes": 1500,
+      "sha256": "76c91d1100da41fb70b1c4dbd4dc6edbd3e465b387195660daa9e7d951ee37a6"
+    }
+  ],
+  "texts": {
+    "en_gb": {
+      "portal_pml": "Press E to travel through the portal"
+    },
+    "zh_cn": {
+      "portal_pml": "按 E 通过传送门"
+    }
+  }
+}

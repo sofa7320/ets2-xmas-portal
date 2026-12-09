@@ -1,0 +1,21 @@
+# Rust build output
+/target/
+**/*.pdb
+**/*.d
+**/*.rlib
+**/*.rmeta
+**/*.exp
+**/*.lib
+**/*.o
+**/*.obj
+
+# Local editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.swp
+
+# Runtime logs and local test residue
+*.log
+/tmp/

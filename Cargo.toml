@@ -1,0 +1,33 @@
+[package]
+name = "ets2_xmas_portal"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "ETS2 1.62 圣诞地图传送门与离线货运运行时插件（SCS 原生 DLL）"
+
+[lib]
+name = "ets2_xmas_portal"
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+flate2 = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dependencies.windows]
+version = "0.48"
+features = [
+    "Win32_Foundation",
+    "Win32_System_LibraryLoader",
+    "Win32_System_SystemInformation",
+    "Win32_System_Memory",
+    "Win32_System_Threading",
+    "Win32_System_Diagnostics_Debug",
+]
+
+[dev-dependencies]
+proptest = "1"
+
+[profile.release]
+opt-level = 2
+lto = false

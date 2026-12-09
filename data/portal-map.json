@@ -1,0 +1,4794 @@
+{
+  "schema": 1,
+  "source": "欧卡圣诞节地图(正式版第二次清理).zip",
+  "generated_from": [
+    "def/europe.wotr_portals.sii",
+    "def/europe.wotr_company_portals.sii"
+  ],
+  "pairs": [
+    {
+      "source_uid": "105384558360264964",
+      "destination_uid": "105384558360264964",
+      "destination_path_first_node_uid": "105384609046331665",
+      "forward": false,
+      "city": "szeged",
+      "company": "posped"
+    },
+    {
+      "source_uid": "11599702045790064",
+      "destination_uid": "11599702045790064",
+      "destination_path_first_node_uid": "11599702990557041",
+      "forward": true,
+      "city": "sheffield",
+      "company": "itcc"
+    },
+    {
+      "source_uid": "11599702161139016",
+      "destination_uid": "11599702161139016",
+      "destination_path_first_node_uid": "11599703963641159",
+      "forward": true,
+      "city": "grimsby",
+      "company": "wgcc"
+    },
+    {
+      "source_uid": "11599702162195157",
+      "destination_uid": "11599702162195157",
+      "destination_path_first_node_uid": "11599705865765591",
+      "forward": false,
+      "city": "bystrica",
+      "company": "posped"
+    },
+    {
+      "source_uid": "11599702166387226",
+      "destination_uid": "11599702166387226",
+      "destination_path_first_node_uid": "11599704135603805",
+      "forward": false,
+      "city": "glasgow",
+      "company": "quarry"
+    },
+    {
+      "source_uid": "11599702212511499",
+      "destination_uid": "11599702212511499",
+      "destination_path_first_node_uid": "11599701792032525",
+      "forward": false,
+      "city": "rotterdam",
+      "company": "wgcc"
+    },
+    {
+      "source_uid": "11599702261807645",
+      "destination_uid": "11599702261807645",
+      "destination_path_first_node_uid": "11599704552946206",
+      "forward": true,
+      "city": "glasgow",
+      "company": "wgcc"
+    },
+    {
+      "source_uid": "11599702325759795",
+      "destination_uid": "11599702325759795",
+      "destination_path_first_node_uid": "47800093631643813",
+      "forward": true,
+      "city": "strasbourg",
+      "company": "quarry"
+    },
+    {
+      "source_uid": "11599702340417909",
+      "destination_uid": "11599702340417909",
+      "destination_path_first_node_uid": "11599703156209714",
+      "forward": false,
+      "city": "luxembourg",
+      "company": "itcc"
+    },
+    {
+      "source_uid": "11599702379244910",
+      "destination_uid": "11599702379244910",
+      "destination_path_first_node_uid": "11599705811233296",
+      "forward": true,
+      "city": "dover",
+      "company": "lkwlog"
+    },
+    {
+      "source_uid": "11599702537581529",
+      "destination_uid": "11599702627758415",
+      "destination_path_first_node_uid": "11599705606762832",
+      "forward": false,
+      "city": "edinburgh",
+      "company": "eurogoodies"
+    },
+    {
+      "source_uid": "11599702537581529",
+      "destination_uid": "11599703030412246",
+      "destination_path_first_node_uid": "11599703036703704",
+      "forward": true,
+      "city": "edinburgh",
+      "company": "kaarfor"
+    },
+    {
+      "source_uid": "11599702627758415",
+      "destination_uid": "11599702261807645",
+      "destination_path_first_node_uid": "11599704552946206",
+      "forward": true,
+      "city": "glasgow",
+      "company": "eurogoodies"
+    },
+    {
+      "source_uid": "11599702710566298",
+      "destination_uid": "11599702710566298",
+      "destination_path_first_node_uid": "11599703500144025",
+      "forward": true,
+      "city": "prague",
+      "company": "tradeaux"
+    },
+    {
+      "source_uid": "11599702717913058",
+      "destination_uid": "11599702340417909",
+      "destination_path_first_node_uid": "11599703156209714",
+      "forward": false,
+      "city": "luxembourg",
+      "company": "volvo_dlr"
+    },
+    {
+      "source_uid": "11599702735758093",
+      "destination_uid": "11599702735758093",
+      "destination_path_first_node_uid": "11599705191519929",
+      "forward": true,
+      "city": "aberdeen",
+      "company": "nbfc"
+    },
+    {
+      "source_uid": "11599702753580013",
+      "destination_uid": "11599702753580013",
+      "destination_path_first_node_uid": "11599704675619823",
+      "forward": false,
+      "city": "carlisle",
+      "company": "posped"
+    },
+    {
+      "source_uid": "11599702916108896",
+      "destination_uid": "11599701862294260",
+      "destination_path_first_node_uid": "11599703618659059",
+      "forward": true,
+      "city": "cambridge",
+      "company": "kaarfor"
+    },
+    {
+      "source_uid": "11599702943365902",
+      "destination_uid": "11599702943365902",
+      "destination_path_first_node_uid": "11599704876930872",
+      "forward": true,
+      "city": "brussel",
+      "company": "fcp"
+    },
+    {
+      "source_uid": "11599702984248551",
+      "destination_uid": "11599702984248551",
+      "destination_path_first_node_uid": "11599702220885221",
+      "forward": true,
+      "city": "brno",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "11599703024122336",
+      "destination_uid": "11599703024122336",
+      "destination_path_first_node_uid": "11599702775609825",
+      "forward": true,
+      "city": "manchester",
+      "company": "fcp"
+    },
+    {
+      "source_uid": "11599703229633364",
+      "destination_uid": "11599703229633364",
+      "destination_path_first_node_uid": "11599701947224914",
+      "forward": true,
+      "city": "felixstowe",
+      "company": "lkwlog"
+    },
+    {
+      "source_uid": "11599703309324370",
+      "destination_uid": "11599705138040917",
+      "destination_path_first_node_uid": "11599701809860695",
+      "forward": true,
+      "city": "birmingham",
+      "company": "bcp"
+    },
+    {
+      "source_uid": "11599703360704423",
+      "destination_uid": "11599703244324006",
+      "destination_path_first_node_uid": "11599702864739493",
+      "forward": false,
+      "city": "liverpool",
+      "company": "nbfc"
+    },
+    {
+      "source_uid": "11599703606080752",
+      "destination_uid": "11599703606080752",
+      "destination_path_first_node_uid": "11599703207621871",
+      "forward": true,
+      "city": "southampton",
+      "company": "tree_et"
+    },
+    {
+      "source_uid": "11599703658513508",
+      "destination_uid": "11599703658513508",
+      "destination_path_first_node_uid": "11599702234546978",
+      "forward": false,
+      "city": "kosice",
+      "company": "lkwlog"
+    },
+    {
+      "source_uid": "11599703695175508",
+      "destination_uid": "11599703695175508",
+      "destination_path_first_node_uid": "4052055698859950083",
+      "forward": true,
+      "city": "liege",
+      "company": "itcc"
+    },
+    {
+      "source_uid": "11599703697279481",
+      "destination_uid": "11599703697279481",
+      "destination_path_first_node_uid": "11599704881121786",
+      "forward": true,
+      "city": "bratislava",
+      "company": "tree_et"
+    },
+    {
+      "source_uid": "11599703868211362",
+      "destination_uid": "11599703868211362",
+      "destination_path_first_node_uid": "11599704924127388",
+      "forward": false,
+      "city": "amsterdam",
+      "company": "lkwlog"
+    },
+    {
+      "source_uid": "11599703938472143",
+      "destination_uid": "11599703938472143",
+      "destination_path_first_node_uid": "11599703633336525",
+      "forward": true,
+      "city": "cardiff",
+      "company": "stokes"
+    },
+    {
+      "source_uid": "11599703945795912",
+      "destination_uid": "11599703945795912",
+      "destination_path_first_node_uid": "11599705399122245",
+      "forward": true,
+      "city": "reims",
+      "company": "quarry"
+    },
+    {
+      "source_uid": "11599704176508727",
+      "destination_uid": "11599704176508727",
+      "destination_path_first_node_uid": "11599704729108278",
+      "forward": true,
+      "city": "prague",
+      "company": "skoda"
+    },
+    {
+      "source_uid": "11599704348441063",
+      "destination_uid": "11599704348441063",
+      "destination_path_first_node_uid": "11599705550109155",
+      "forward": true,
+      "city": "wroclaw",
+      "company": "quarry"
+    },
+    {
+      "source_uid": "11599704409288188",
+      "destination_uid": "11599704409288188",
+      "destination_path_first_node_uid": "11599702622514685",
+      "forward": true,
+      "city": "plymouth",
+      "company": "stokes"
+    },
+    {
+      "source_uid": "11599704586487972",
+      "destination_uid": "11599704586487972",
+      "destination_path_first_node_uid": "11599703738184537",
+      "forward": true,
+      "city": "groningen",
+      "company": "sellplan"
+    },
+    {
+      "source_uid": "11599704665141436",
+      "destination_uid": "11599704665141436",
+      "destination_path_first_node_uid": "11599705035288748",
+      "forward": true,
+      "city": "newcastle",
+      "company": "sellplan"
+    },
+    {
+      "source_uid": "11599705098178860",
+      "destination_uid": "11599705098178860",
+      "destination_path_first_node_uid": "11599702474641710",
+      "forward": true,
+      "city": "wien",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "11599705220885869",
+      "destination_uid": "11599705220885869",
+      "destination_path_first_node_uid": "11599702349884650",
+      "forward": false,
+      "city": "london",
+      "company": "nbfc"
+    },
+    {
+      "source_uid": "11599705483022301",
+      "destination_uid": "11599703244324006",
+      "destination_path_first_node_uid": "11599702864739493",
+      "forward": false,
+      "city": "liverpool",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "11599705553264678",
+      "destination_uid": "11599705553264678",
+      "destination_path_first_node_uid": "11599702626689061",
+      "forward": false,
+      "city": "liege",
+      "company": "tree_et"
+    },
+    {
+      "source_uid": "11599705570064530",
+      "destination_uid": "11599701862294260",
+      "destination_path_first_node_uid": "11599703618659059",
+      "forward": true,
+      "city": "cambridge",
+      "company": "transinet"
+    },
+    {
+      "source_uid": "11599705570064530",
+      "destination_uid": "11599702184212636",
+      "destination_path_first_node_uid": "11599705054165146",
+      "forward": true,
+      "city": "cambridge",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "11599706120575411",
+      "destination_uid": "11599706120575411",
+      "destination_path_first_node_uid": "11599709116357032",
+      "forward": false,
+      "city": "katowice",
+      "company": "stokes"
+    },
+    {
+      "source_uid": "11599706120575411",
+      "destination_uid": "11599708204095780",
+      "destination_path_first_node_uid": "11599708878330149",
+      "forward": false,
+      "city": "krakow",
+      "company": "tradeaux"
+    },
+    {
+      "source_uid": "11599706245355945",
+      "destination_uid": "11599706245355945",
+      "destination_path_first_node_uid": "11599708697975191",
+      "forward": false,
+      "city": "wroclaw",
+      "company": "trameri"
+    },
+    {
+      "source_uid": "11599706501212887",
+      "destination_uid": "11599706501212887",
+      "destination_path_first_node_uid": "11599706892331733",
+      "forward": true,
+      "city": "gdansk",
+      "company": "bcp"
+    },
+    {
+      "source_uid": "11599706966782551",
+      "destination_uid": "11599706966782551",
+      "destination_path_first_node_uid": "11599706471854650",
+      "forward": false,
+      "city": "poznan",
+      "company": "fcp"
+    },
+    {
+      "source_uid": "11599707518327232",
+      "destination_uid": "11599706120575411",
+      "destination_path_first_node_uid": "11599709116357032",
+      "forward": false,
+      "city": "katowice",
+      "company": "posped"
+    },
+    {
+      "source_uid": "11599708182078384",
+      "destination_uid": "11599708182078384",
+      "destination_path_first_node_uid": "11599709556759651",
+      "forward": true,
+      "city": "lublin",
+      "company": "posped"
+    },
+    {
+      "source_uid": "11599708351890857",
+      "destination_uid": "11599708351890857",
+      "destination_path_first_node_uid": "11599708837381546",
+      "forward": true,
+      "city": "warszawa",
+      "company": "posped"
+    },
+    {
+      "source_uid": "11599708422208286",
+      "destination_uid": "11599708422208286",
+      "destination_path_first_node_uid": "11599706098563871",
+      "forward": false,
+      "city": "olsztyn",
+      "company": "fcp"
+    },
+    {
+      "source_uid": "11599708476735267",
+      "destination_uid": "11599708476735267",
+      "destination_path_first_node_uid": "11599707145043729",
+      "forward": true,
+      "city": "bialystok",
+      "company": "itcc"
+    },
+    {
+      "source_uid": "11599708596266899",
+      "destination_uid": "11599708596266899",
+      "destination_path_first_node_uid": "11599706052421524",
+      "forward": false,
+      "city": "ostrava",
+      "company": "itcc"
+    },
+    {
+      "source_uid": "11599708930757977",
+      "destination_uid": "11599708930757977",
+      "destination_path_first_node_uid": "11599706432001280",
+      "forward": false,
+      "city": "budapest",
+      "company": "nbfc"
+    },
+    {
+      "source_uid": "11599708998915260",
+      "destination_uid": "11599708998915260",
+      "destination_path_first_node_uid": "11599706411027401",
+      "forward": true,
+      "city": "kosice",
+      "company": "bcp"
+    },
+    {
+      "source_uid": "11599709191860875",
+      "destination_uid": "11599709191860875",
+      "destination_path_first_node_uid": "11599708904551053",
+      "forward": false,
+      "city": "poznan",
+      "company": "tree_et"
+    },
+    {
+      "source_uid": "11599709294622161",
+      "destination_uid": "11599709294622161",
+      "destination_path_first_node_uid": "11599707830810066",
+      "forward": true,
+      "city": "lodz",
+      "company": "posped"
+    },
+    {
+      "source_uid": "11599709481264464",
+      "destination_uid": "11599709481264464",
+      "destination_path_first_node_uid": "11599708615140690",
+      "forward": true,
+      "city": "warszawa",
+      "company": "stokes"
+    },
+    {
+      "source_uid": "11599709768571397",
+      "destination_uid": "11599709768571397",
+      "destination_path_first_node_uid": "11599706082826698",
+      "forward": true,
+      "city": "krakow",
+      "company": "trameri"
+    },
+    {
+      "source_uid": "11599709872379191",
+      "destination_uid": "302788711988789249",
+      "destination_path_first_node_uid": "302788688888659968",
+      "forward": true,
+      "city": "debrecen",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "145410777937151294",
+      "destination_uid": "145410777937151294",
+      "destination_path_first_node_uid": "137997976108073049",
+      "forward": false,
+      "city": "stavanger",
+      "company": "renar"
+    },
+    {
+      "source_uid": "2526292017119363073",
+      "destination_uid": "2526292017119363073",
+      "destination_path_first_node_uid": "2526293511600209920",
+      "forward": true,
+      "city": "riga",
+      "company": "kivi"
+    },
+    {
+      "source_uid": "2536774263622139905",
+      "destination_uid": "2536774263622139905",
+      "destination_path_first_node_uid": "2536777150456725507",
+      "forward": false,
+      "city": "luga",
+      "company": "baltomors_ru"
+    },
+    {
+      "source_uid": "2546922103656284160",
+      "destination_uid": "2546922103656284160",
+      "destination_path_first_node_uid": "2546922102267969555",
+      "forward": true,
+      "city": "narva",
+      "company": "renar"
+    },
+    {
+      "source_uid": "2555995236602609665",
+      "destination_uid": "2555995236602609665",
+      "destination_path_first_node_uid": "2784402388202160131",
+      "forward": false,
+      "city": "kotka",
+      "company": "kivi"
+    },
+    {
+      "source_uid": "2581066593015234561",
+      "destination_uid": "2581066593015234561",
+      "destination_path_first_node_uid": "2581068329964601347",
+      "forward": false,
+      "city": "pori",
+      "company": "sal_fi"
+    },
+    {
+      "source_uid": "2590365148971663361",
+      "destination_uid": "2590365148971663361",
+      "destination_path_first_node_uid": "2590365148514484226",
+      "forward": true,
+      "city": "luga",
+      "company": "rosmark_ru"
+    },
+    {
+      "source_uid": "2590365148971663361",
+      "destination_uid": "2670382365230366721",
+      "destination_path_first_node_uid": "2670375647062655046",
+      "forward": true,
+      "city": "petersburg",
+      "company": "nch_ru"
+    },
+    {
+      "source_uid": "2593099357935697920",
+      "destination_uid": "2593110163578486831",
+      "destination_path_first_node_uid": "2593110161804296317",
+      "forward": true,
+      "city": "tampere",
+      "company": "ika_bohag"
+    },
+    {
+      "source_uid": "2593110163578486831",
+      "destination_uid": "2593099357935697920",
+      "destination_path_first_node_uid": "2593099359697305602",
+      "forward": true,
+      "city": "helsinki",
+      "company": "ibp"
+    },
+    {
+      "source_uid": "2593312852031700993",
+      "destination_uid": "2593312852031700993",
+      "destination_path_first_node_uid": "2609511905601912832",
+      "forward": true,
+      "city": "siauliai",
+      "company": "renat"
+    },
+    {
+      "source_uid": "2640431375115026433",
+      "destination_uid": "2640431375115026433",
+      "destination_path_first_node_uid": "2640433623299719171",
+      "forward": true,
+      "city": "riga",
+      "company": "aerobalt"
+    },
+    {
+      "source_uid": "2644918483419004929",
+      "destination_uid": "2644918483419004929",
+      "destination_path_first_node_uid": "2644920696015028224",
+      "forward": true,
+      "city": "parnu",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "2645027127409770497",
+      "destination_uid": "2645027127409770497",
+      "destination_path_first_node_uid": "2422412701046603776",
+      "forward": false,
+      "city": "valmiera",
+      "company": "gnt"
+    },
+    {
+      "source_uid": "2655084119482499097",
+      "destination_uid": "2655084119482499097",
+      "destination_path_first_node_uid": "2655084119184703538",
+      "forward": true,
+      "city": "pskov",
+      "company": "blt_ru"
+    },
+    {
+      "source_uid": "2670382365230366721",
+      "destination_uid": "2670382365230366721",
+      "destination_path_first_node_uid": "2670375647062655046",
+      "forward": true,
+      "city": "petersburg",
+      "company": "ika_ru"
+    },
+    {
+      "source_uid": "2673183010177744897",
+      "destination_uid": "2673183010177744897",
+      "destination_path_first_node_uid": "2673183815710605312",
+      "forward": true,
+      "city": "siauliai",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "2673183010177744897",
+      "destination_uid": "2723786776451612673",
+      "destination_path_first_node_uid": "2725086621141434368",
+      "forward": true,
+      "city": "mazeikiai",
+      "company": "ibp"
+    },
+    {
+      "source_uid": "2673183010177744897",
+      "destination_uid": "3026576077016334501",
+      "destination_path_first_node_uid": "3026576079105099554",
+      "forward": true,
+      "city": "kaunas",
+      "company": "baltomorsk"
+    },
+    {
+      "source_uid": "2676032495581528065",
+      "destination_uid": "2676032495581528065",
+      "destination_path_first_node_uid": "2676032496193896450",
+      "forward": true,
+      "city": "tampere",
+      "company": "renar"
+    },
+    {
+      "source_uid": "2683567690396139521",
+      "destination_uid": "2546922103656284160",
+      "destination_path_first_node_uid": "2546922102267969555",
+      "forward": true,
+      "city": "tartu",
+      "company": "suprema"
+    },
+    {
+      "source_uid": "2683567690396139521",
+      "destination_uid": "2683567690396139521",
+      "destination_path_first_node_uid": "2685031087444787200",
+      "forward": false,
+      "city": "tartu",
+      "company": "blt"
+    },
+    {
+      "source_uid": "2683940184461934593",
+      "destination_uid": "2683940184461934593",
+      "destination_path_first_node_uid": "2684967301207293955",
+      "forward": false,
+      "city": "sassari",
+      "company": "sal"
+    },
+    {
+      "source_uid": "2685969281233256449",
+      "destination_uid": "2685969281233256449",
+      "destination_path_first_node_uid": "2685101183894618112",
+      "forward": false,
+      "city": "parnu",
+      "company": "suprema"
+    },
+    {
+      "source_uid": "2686617685441839122",
+      "destination_uid": "2686617685441839122",
+      "destination_path_first_node_uid": "2686626133994831873",
+      "forward": true,
+      "city": "cagliari",
+      "company": "aaa"
+    },
+    {
+      "source_uid": "2686746841555075300",
+      "destination_uid": "2686746840913346608",
+      "destination_path_first_node_uid": "3658686019324542976",
+      "forward": true,
+      "city": "olbia",
+      "company": "marmo"
+    },
+    {
+      "source_uid": "2690936703535415297",
+      "destination_uid": "2581066593015234561",
+      "destination_path_first_node_uid": "2581068329964601347",
+      "forward": false,
+      "city": "turku",
+      "company": "ladoga"
+    },
+    {
+      "source_uid": "2690936703535415297",
+      "destination_uid": "2690936703535415297",
+      "destination_path_first_node_uid": "2690940824275517443",
+      "forward": false,
+      "city": "pori",
+      "company": "ns_chem"
+    },
+    {
+      "source_uid": "2695546679503749151",
+      "destination_uid": "2695546681936445476",
+      "destination_path_first_node_uid": "2695546681034670154",
+      "forward": true,
+      "city": "kaliningrad",
+      "company": "zelenye_a"
+    },
+    {
+      "source_uid": "2695625311797772289",
+      "destination_uid": "2695625311797772289",
+      "destination_path_first_node_uid": "2695625863558463488",
+      "forward": false,
+      "city": "kaliningrad",
+      "company": "rosmark_ru"
+    },
+    {
+      "source_uid": "2695625311797772289",
+      "destination_uid": "4929020264421982647",
+      "destination_path_first_node_uid": "4929020263474070938",
+      "forward": true,
+      "city": "kaliningrad",
+      "company": "ladoga_ru"
+    },
+    {
+      "source_uid": "2702753994296721408",
+      "destination_uid": "2686746840913346608",
+      "destination_path_first_node_uid": "3658686019324542976",
+      "forward": true,
+      "city": "olbia",
+      "company": "fui"
+    },
+    {
+      "source_uid": "2702753994296721408",
+      "destination_uid": "2702753994296721408",
+      "destination_path_first_node_uid": "2702753997060767750",
+      "forward": true,
+      "city": "olbia",
+      "company": "marina"
+    },
+    {
+      "source_uid": "2707148400884973569",
+      "destination_uid": "2593312852031700993",
+      "destination_path_first_node_uid": "2609511905601912832",
+      "forward": true,
+      "city": "kaunas",
+      "company": "blt"
+    },
+    {
+      "source_uid": "2707148400884973569",
+      "destination_uid": "2707148400884973569",
+      "destination_path_first_node_uid": "2716525842745524224",
+      "forward": false,
+      "city": "utena",
+      "company": "blt"
+    },
+    {
+      "source_uid": "2714748208005709825",
+      "destination_uid": "2714748208005709825",
+      "destination_path_first_node_uid": "2716119194173112323",
+      "forward": false,
+      "city": "vyborg",
+      "company": "kamen_ru"
+    },
+    {
+      "source_uid": "2723675881561260032",
+      "destination_uid": "2723675881561260032",
+      "destination_path_first_node_uid": "2723679935603539968",
+      "forward": true,
+      "city": "kaliningrad",
+      "company": "suprema_ru"
+    },
+    {
+      "source_uid": "2723786776451612673",
+      "destination_uid": "2723786776451612673",
+      "destination_path_first_node_uid": "2725086621141434368",
+      "forward": true,
+      "city": "riga",
+      "company": "eviksi"
+    },
+    {
+      "source_uid": "2732512794040991745",
+      "destination_uid": "2732512794040991745",
+      "destination_path_first_node_uid": "2732879478572580867",
+      "forward": false,
+      "city": "kunda",
+      "company": "blt"
+    },
+    {
+      "source_uid": "2734366396662284289",
+      "destination_uid": "2734366396662284289",
+      "destination_path_first_node_uid": "2680901890666004480",
+      "forward": true,
+      "city": "liepaja",
+      "company": "eviksi"
+    },
+    {
+      "source_uid": "277934074824753153",
+      "destination_uid": "277934074824753153",
+      "destination_path_first_node_uid": "277934076131278850",
+      "forward": false,
+      "city": "pecs",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "2780222013384492841",
+      "destination_uid": "2780222013384492841",
+      "destination_path_first_node_uid": "2780222009760616951",
+      "forward": false,
+      "city": "utena",
+      "company": "domdepo"
+    },
+    {
+      "source_uid": "2789221909912223745",
+      "destination_uid": "2789221909912223745",
+      "destination_path_first_node_uid": "2789186932747141122",
+      "forward": false,
+      "city": "riga",
+      "company": "nch"
+    },
+    {
+      "source_uid": "2827477851362624355",
+      "destination_uid": "2827477851362624355",
+      "destination_path_first_node_uid": "2827477854541908441",
+      "forward": false,
+      "city": "liepaja",
+      "company": "eviksi_a"
+    },
+    {
+      "source_uid": "2832001672317567021",
+      "destination_uid": "2832001672317567021",
+      "destination_path_first_node_uid": "2832001673961734259",
+      "forward": false,
+      "city": "berlin",
+      "company": "sanbuild_win"
+    },
+    {
+      "source_uid": "2852626827372724278",
+      "destination_uid": "2852626830233239695",
+      "destination_path_first_node_uid": "2852626829687980471",
+      "forward": true,
+      "city": "magdeburg",
+      "company": "steinbr_str"
+    },
+    {
+      "source_uid": "2852626827372724278",
+      "destination_uid": "5002204717773489427",
+      "destination_path_first_node_uid": "5002204717769313661",
+      "forward": true,
+      "city": "magdeburg",
+      "company": "lkwlog"
+    },
+    {
+      "source_uid": "2998074709033156712",
+      "destination_uid": "2998074709033156712",
+      "destination_path_first_node_uid": "2998074711574905182",
+      "forward": true,
+      "city": "valmiera",
+      "company": "baltomorsk"
+    },
+    {
+      "source_uid": "2998446500788961281",
+      "destination_uid": "2998446500788961281",
+      "destination_path_first_node_uid": "2998446498637283330",
+      "forward": true,
+      "city": "turku",
+      "company": "kivi"
+    },
+    {
+      "source_uid": "3026576077016334501",
+      "destination_uid": "2707148400884973569",
+      "destination_path_first_node_uid": "2716525842745524224",
+      "forward": false,
+      "city": "vilnius",
+      "company": "nch"
+    },
+    {
+      "source_uid": "3026576077016334501",
+      "destination_uid": "3026576077016334501",
+      "destination_path_first_node_uid": "3026576079105099554",
+      "forward": true,
+      "city": "kaunas",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "302788711988789249",
+      "destination_uid": "302788711988789249",
+      "destination_path_first_node_uid": "302788688888659968",
+      "forward": true,
+      "city": "debrecen",
+      "company": "transinet"
+    },
+    {
+      "source_uid": "3068081387724407975",
+      "destination_uid": "3068081387724407975",
+      "destination_path_first_node_uid": "3068081389817367688",
+      "forward": false,
+      "city": "tekirdag",
+      "company": "radus"
+    },
+    {
+      "source_uid": "3111055957103544163",
+      "destination_uid": "3111055957103544163",
+      "destination_path_first_node_uid": "3111055957053215044",
+      "forward": false,
+      "city": "edirne",
+      "company": "low_field"
+    },
+    {
+      "source_uid": "3112417925845417985",
+      "destination_uid": "3112417925845417985",
+      "destination_path_first_node_uid": "3112419657153445889",
+      "forward": false,
+      "city": "galati",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "3117229368356569089",
+      "destination_uid": "3117229368356569089",
+      "destination_path_first_node_uid": "3117230656569933827",
+      "forward": false,
+      "city": "mangalia",
+      "company": "ocean_sol"
+    },
+    {
+      "source_uid": "3132052659101433857",
+      "destination_uid": "3132052659101433857",
+      "destination_path_first_node_uid": "3132105881488916480",
+      "forward": false,
+      "city": "calarasi",
+      "company": "cgla"
+    },
+    {
+      "source_uid": "3132052659101433857",
+      "destination_uid": "3182259264719618049",
+      "destination_path_first_node_uid": "3182259262165286914",
+      "forward": true,
+      "city": "ruse",
+      "company": "radus_ru"
+    },
+    {
+      "source_uid": "3132052659101433857",
+      "destination_uid": "3326343373497958607",
+      "destination_path_first_node_uid": "3326343374538146048",
+      "forward": true,
+      "city": "ruse",
+      "company": "ocean_sol"
+    },
+    {
+      "source_uid": "3149525667176644609",
+      "destination_uid": "3149525667176644609",
+      "destination_path_first_node_uid": "3149481293415841792",
+      "forward": true,
+      "city": "brasov",
+      "company": "renat"
+    },
+    {
+      "source_uid": "3149618303657115649",
+      "destination_uid": "3149618303657115649",
+      "destination_path_first_node_uid": "3149618300037431298",
+      "forward": false,
+      "city": "nurnberg",
+      "company": "tree_et"
+    },
+    {
+      "source_uid": "3154238791452131348",
+      "destination_uid": "3139514561112244274",
+      "destination_path_first_node_uid": "3139514561531674762",
+      "forward": true,
+      "city": "erfurt",
+      "company": "stokes"
+    },
+    {
+      "source_uid": "3154238791452131348",
+      "destination_uid": "3154240493920124950",
+      "destination_path_first_node_uid": "3201762331793883138",
+      "forward": true,
+      "city": "erfurt",
+      "company": "sellplan"
+    },
+    {
+      "source_uid": "3182259264719618049",
+      "destination_uid": "3182259264719618049",
+      "destination_path_first_node_uid": "3182259262165286914",
+      "forward": false,
+      "city": "bucuresti",
+      "company": "fle"
+    },
+    {
+      "source_uid": "3189823024942415873",
+      "destination_uid": "3189823024942415873",
+      "destination_path_first_node_uid": "3189822475706695680",
+      "forward": false,
+      "city": "pleven",
+      "company": "radus_ru"
+    },
+    {
+      "source_uid": "3194145103082553345",
+      "destination_uid": "3194145103082553345",
+      "destination_path_first_node_uid": "3194146356185399299",
+      "forward": false,
+      "city": "cluj_napoca",
+      "company": "fle"
+    },
+    {
+      "source_uid": "3195887057030152193",
+      "destination_uid": "3195887057030152193",
+      "destination_path_first_node_uid": "3195889032069185538",
+      "forward": false,
+      "city": "leipzig",
+      "company": "fle"
+    },
+    {
+      "source_uid": "3205995039060000770",
+      "destination_uid": "3205995039060000770",
+      "destination_path_first_node_uid": "3315754269760946178",
+      "forward": false,
+      "city": "timisoara",
+      "company": "ns_oil"
+    },
+    {
+      "source_uid": "3205995039060000770",
+      "destination_uid": "5337536163140270173",
+      "destination_path_first_node_uid": "5337536284024252194",
+      "forward": true,
+      "city": "timisoara",
+      "company": "fallow"
+    },
+    {
+      "source_uid": "3247746829282181121",
+      "destination_uid": "3247746829282181121",
+      "destination_path_first_node_uid": "3251976734425481216",
+      "forward": true,
+      "city": "sofia",
+      "company": "fle"
+    },
+    {
+      "source_uid": "3247746829282181121",
+      "destination_uid": "5337536165090591633",
+      "destination_path_first_node_uid": "5337536181955897548",
+      "forward": true,
+      "city": "sofia",
+      "company": "subse"
+    },
+    {
+      "source_uid": "3263855361527250945",
+      "destination_uid": "3263855361527250945",
+      "destination_path_first_node_uid": "3263855361229455362",
+      "forward": true,
+      "city": "resita",
+      "company": "renat"
+    },
+    {
+      "source_uid": "3275970894875000833",
+      "destination_uid": "3275970894875000833",
+      "destination_path_first_node_uid": "3275970897529995266",
+      "forward": true,
+      "city": "iasi",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "3284518656533659817",
+      "destination_uid": "3117229368356569089",
+      "destination_path_first_node_uid": "3117230656569933827",
+      "forward": false,
+      "city": "cernavoda",
+      "company": "marina"
+    },
+    {
+      "source_uid": "3284518656533659817",
+      "destination_uid": "3277168557461667841",
+      "destination_path_first_node_uid": "3276107959554605058",
+      "forward": true,
+      "city": "cernavoda",
+      "company": "nucleon"
+    },
+    {
+      "source_uid": "3284518656533659817",
+      "destination_uid": "3284518655636078624",
+      "destination_path_first_node_uid": "3284518652771369225",
+      "forward": true,
+      "city": "calarasi",
+      "company": "imp_otel"
+    },
+    {
+      "source_uid": "3304108878262829200",
+      "destination_uid": "3326343373497958607",
+      "destination_path_first_node_uid": "3326343374538146048",
+      "forward": true,
+      "city": "ruse",
+      "company": "cgla"
+    },
+    {
+      "source_uid": "3305631599077687539",
+      "destination_uid": "3298386244527259649",
+      "destination_path_first_node_uid": "3295170928271753218",
+      "forward": true,
+      "city": "tekirdag",
+      "company": "marina"
+    },
+    {
+      "source_uid": "3305749639169179649",
+      "destination_uid": "3305749639169179649",
+      "destination_path_first_node_uid": "3305351343527297024",
+      "forward": false,
+      "city": "hunedoara",
+      "company": "kaarfor"
+    },
+    {
+      "source_uid": "3314176434419662849",
+      "destination_uid": "3314176434419662849",
+      "destination_path_first_node_uid": "3308278998069280768",
+      "forward": true,
+      "city": "brasov",
+      "company": "subse"
+    },
+    {
+      "source_uid": "3326343371509858380",
+      "destination_uid": "3304108878262829200",
+      "destination_path_first_node_uid": "3299820421004787730",
+      "forward": true,
+      "city": "varna",
+      "company": "ttk_bg"
+    },
+    {
+      "source_uid": "3329036711770914817",
+      "destination_uid": "3314176434419662849",
+      "destination_path_first_node_uid": "3308278998069280768",
+      "forward": false,
+      "city": "targu_mures",
+      "company": "fallow"
+    },
+    {
+      "source_uid": "3329036711770914817",
+      "destination_uid": "3329036711770914817",
+      "destination_path_first_node_uid": "3329036712035155970",
+      "forward": true,
+      "city": "targu_mures",
+      "company": "ns_oil"
+    },
+    {
+      "source_uid": "3338015254278176768",
+      "destination_uid": "3338015254278176768",
+      "destination_path_first_node_uid": "3338063927724867587",
+      "forward": false,
+      "city": "timisoara",
+      "company": "fle"
+    },
+    {
+      "source_uid": "3338015254278176768",
+      "destination_uid": "5337536163140270173",
+      "destination_path_first_node_uid": "5337536284024252194",
+      "forward": true,
+      "city": "timisoara",
+      "company": "domdepo"
+    },
+    {
+      "source_uid": "3360622484134757142",
+      "destination_uid": "3360622484134757142",
+      "destination_path_first_node_uid": "3360622486521317604",
+      "forward": true,
+      "city": "galati",
+      "company": "lognstick"
+    },
+    {
+      "source_uid": "3366231368081735681",
+      "destination_uid": "3366231368081735681",
+      "destination_path_first_node_uid": "3308368987876360192",
+      "forward": true,
+      "city": "sofia",
+      "company": "ttk_bg"
+    },
+    {
+      "source_uid": "3366231368081735681",
+      "destination_uid": "5574898700944343040",
+      "destination_path_first_node_uid": "5337536230244888900",
+      "forward": true,
+      "city": "pernik",
+      "company": "st_roza_bg"
+    },
+    {
+      "source_uid": "3397646751959220225",
+      "destination_uid": "3397646751959220225",
+      "destination_path_first_node_uid": "3397417075412172800",
+      "forward": false,
+      "city": "cluj_napoca",
+      "company": "sporklift"
+    },
+    {
+      "source_uid": "3430027782884103959",
+      "destination_uid": "3430027782884103959",
+      "destination_path_first_node_uid": "3430027781340628207",
+      "forward": false,
+      "city": "bastia",
+      "company": "dans_jardin"
+    },
+    {
+      "source_uid": "3430027783710379355",
+      "destination_uid": "3430027783710379355",
+      "destination_path_first_node_uid": "3430027783827846832",
+      "forward": true,
+      "city": "calvi",
+      "company": "fle"
+    },
+    {
+      "source_uid": "3449635921653006539",
+      "destination_uid": "3449635921653006539",
+      "destination_path_first_node_uid": "3449635924572243211",
+      "forward": true,
+      "city": "pitesti",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "348009131787354127",
+      "destination_uid": "348009131806228520",
+      "destination_path_first_node_uid": "368797707541086208",
+      "forward": true,
+      "city": "lemans",
+      "company": "boisserie"
+    },
+    {
+      "source_uid": "348009131806228520",
+      "destination_uid": "348009131408818183",
+      "destination_path_first_node_uid": "369633133183041536",
+      "forward": true,
+      "city": "lemans",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "348009131806228520",
+      "destination_uid": "348009131787354127",
+      "destination_path_first_node_uid": "348009131396235339",
+      "forward": true,
+      "city": "lemans",
+      "company": "lisette_log"
+    },
+    {
+      "source_uid": "351021391689482241",
+      "destination_uid": "351021391689482241",
+      "destination_path_first_node_uid": "367379030134161408",
+      "forward": true,
+      "city": "limoges",
+      "company": "eco"
+    },
+    {
+      "source_uid": "351413297015881728",
+      "destination_uid": "351413297015881728",
+      "destination_path_first_node_uid": "398580093623402496",
+      "forward": true,
+      "city": "lemans",
+      "company": "mvm_carriere"
+    },
+    {
+      "source_uid": "351796846976630788",
+      "destination_uid": "351796846976630788",
+      "destination_path_first_node_uid": "351689457357094912",
+      "forward": false,
+      "city": "brest",
+      "company": "fle"
+    },
+    {
+      "source_uid": "3553592946035916801",
+      "destination_uid": "3553592946035916801",
+      "destination_path_first_node_uid": "3553592945889116162",
+      "forward": false,
+      "city": "sofia",
+      "company": "dobr_ferm_bg"
+    },
+    {
+      "source_uid": "3567011126339502082",
+      "destination_uid": "3567011126339502082",
+      "destination_path_first_node_uid": "3565081533470801920",
+      "forward": true,
+      "city": "plovdiv",
+      "company": "ttk_bg"
+    },
+    {
+      "source_uid": "3589306266819035137",
+      "destination_uid": "3589306800972038145",
+      "destination_path_first_node_uid": "3556334902646669312",
+      "forward": true,
+      "city": "burgas",
+      "company": "st_roza_bg"
+    },
+    {
+      "source_uid": "3594740379193442304",
+      "destination_uid": "3594740379193442304",
+      "destination_path_first_node_uid": "3220936320726073345",
+      "forward": true,
+      "city": "ruse",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "3605623914057957376",
+      "destination_uid": "3605623914057957376",
+      "destination_path_first_node_uid": "3241870661220827136",
+      "forward": true,
+      "city": "burgas",
+      "company": "rock_eater"
+    },
+    {
+      "source_uid": "3606637869198999553",
+      "destination_uid": "3606637869198999553",
+      "destination_path_first_node_uid": "3233117964674007040",
+      "forward": false,
+      "city": "burgas",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "3617599141348442113",
+      "destination_uid": "3617599141348442113",
+      "destination_path_first_node_uid": "3401841492708098048",
+      "forward": true,
+      "city": "hunedoara",
+      "company": "imp_otel"
+    },
+    {
+      "source_uid": "3627545959226867740",
+      "destination_uid": "3627634538762403866",
+      "destination_path_first_node_uid": "3627634537772548145",
+      "forward": true,
+      "city": "burgos",
+      "company": "exomar"
+    },
+    {
+      "source_uid": "3630626791113424897",
+      "destination_uid": "3630626791113424897",
+      "destination_path_first_node_uid": "3247426013630431232",
+      "forward": false,
+      "city": "craiova",
+      "company": "rump"
+    },
+    {
+      "source_uid": "3632308855995629583",
+      "destination_uid": "3637890920350744663",
+      "destination_path_first_node_uid": "3637890921562898625",
+      "forward": true,
+      "city": "cordoba",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "3632308855995629583",
+      "destination_uid": "3817518135248289793",
+      "destination_path_first_node_uid": "3691354209163542528",
+      "forward": true,
+      "city": "sevilla",
+      "company": "acc"
+    },
+    {
+      "source_uid": "3636791563830821622",
+      "destination_uid": "3636791562249568971",
+      "destination_path_first_node_uid": "3636791562744500222",
+      "forward": true,
+      "city": "lacq",
+      "company": "huilant"
+    },
+    {
+      "source_uid": "364009950890622977",
+      "destination_uid": "364037272984289281",
+      "destination_path_first_node_uid": "364037271959830530",
+      "forward": true,
+      "city": "montpellier",
+      "company": "fle"
+    },
+    {
+      "source_uid": "364009950890622977",
+      "destination_uid": "364048977727520769",
+      "destination_path_first_node_uid": "364048976513269762",
+      "forward": true,
+      "city": "montpellier",
+      "company": "kaarfor"
+    },
+    {
+      "source_uid": "3658688681957261340",
+      "destination_uid": "3658701014871965735",
+      "destination_path_first_node_uid": "3658701015303979079",
+      "forward": true,
+      "city": "madrid",
+      "company": "elcano_hms"
+    },
+    {
+      "source_uid": "366004626851430417",
+      "destination_uid": "366004626891276344",
+      "destination_path_first_node_uid": "366004627310706858",
+      "forward": true,
+      "city": "bourges",
+      "company": "dans_jardin"
+    },
+    {
+      "source_uid": "366264278426124305",
+      "destination_uid": "366264278479601720",
+      "destination_path_first_node_uid": "366264278496379050",
+      "forward": true,
+      "city": "rennes",
+      "company": "ika_bohag"
+    },
+    {
+      "source_uid": "366264278479601720",
+      "destination_uid": "366264278426124305",
+      "destination_path_first_node_uid": "366264277831581813",
+      "forward": true,
+      "city": "brest",
+      "company": "batisse_wind"
+    },
+    {
+      "source_uid": "367301831631634449",
+      "destination_uid": "361054023323811840",
+      "destination_path_first_node_uid": "361053930050879488",
+      "forward": false,
+      "city": "lemans",
+      "company": "eco"
+    },
+    {
+      "source_uid": "367329251727310849",
+      "destination_uid": "367329251727310849",
+      "destination_path_first_node_uid": "367329252870258690",
+      "forward": true,
+      "city": "lemans",
+      "company": "dans_jardin"
+    },
+    {
+      "source_uid": "3679812911151317020",
+      "destination_uid": "3679813665807269917",
+      "destination_path_first_node_uid": "3679813667451437108",
+      "forward": true,
+      "city": "albacete",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "3679841242328924221",
+      "destination_uid": "3681169605953912893",
+      "destination_path_first_node_uid": "3681169603768680518",
+      "forward": true,
+      "city": "beja",
+      "company": "huerta"
+    },
+    {
+      "source_uid": "3681169605953912893",
+      "destination_uid": "3679841242328924221",
+      "destination_path_first_node_uid": "3679841239795564614",
+      "forward": true,
+      "city": "faro",
+      "company": "app"
+    },
+    {
+      "source_uid": "3682714883136094237",
+      "destination_uid": "3682716257789870102",
+      "destination_path_first_node_uid": "3682716257995391011",
+      "forward": true,
+      "city": "gijon",
+      "company": "app"
+    },
+    {
+      "source_uid": "3682714883136094237",
+      "destination_uid": "4129074358240870400",
+      "destination_path_first_node_uid": "3752263442466013184",
+      "forward": true,
+      "city": "gijon",
+      "company": "acc"
+    },
+    {
+      "source_uid": "3688530920183889921",
+      "destination_uid": "3688530920183889921",
+      "destination_path_first_node_uid": "3688528445322231808",
+      "forward": true,
+      "city": "ciudad_real",
+      "company": "app"
+    },
+    {
+      "source_uid": "3688663137668694077",
+      "destination_uid": "3992802774668673026",
+      "destination_path_first_node_uid": "3968948905920561191",
+      "forward": true,
+      "city": "ciudad_real",
+      "company": "vitas_pwr"
+    },
+    {
+      "source_uid": "368967526697205761",
+      "destination_uid": "368967526697205761",
+      "destination_path_first_node_uid": "313196922042777600",
+      "forward": false,
+      "city": "nantes",
+      "company": "fle"
+    },
+    {
+      "source_uid": "368967526697205761",
+      "destination_uid": "369159494008111105",
+      "destination_path_first_node_uid": "313197170542706688",
+      "forward": true,
+      "city": "nantes",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "3689797539752443984",
+      "destination_uid": "3689797542545850415",
+      "destination_path_first_node_uid": "3689797540113154327",
+      "forward": true,
+      "city": "leon",
+      "company": "cesta_sl"
+    },
+    {
+      "source_uid": "3689797542545850415",
+      "destination_uid": "4138178707449708544",
+      "destination_path_first_node_uid": "3858983795671957556",
+      "forward": true,
+      "city": "burgos",
+      "company": "vitas_pwr_co"
+    },
+    {
+      "source_uid": "369159494008111105",
+      "destination_uid": "369159494008111105",
+      "destination_path_first_node_uid": "313197170542706688",
+      "forward": true,
+      "city": "rennes",
+      "company": "voitureux"
+    },
+    {
+      "source_uid": "371445560458149889",
+      "destination_uid": "371445560458149889",
+      "destination_path_first_node_uid": "371445559832150018",
+      "forward": false,
+      "city": "rennes",
+      "company": "globeur"
+    },
+    {
+      "source_uid": "371781668219060225",
+      "destination_uid": "371781668219060225",
+      "destination_path_first_node_uid": "413001556736671744",
+      "forward": true,
+      "city": "marseille",
+      "company": "boisserie"
+    },
+    {
+      "source_uid": "371849815682777089",
+      "destination_uid": "371849815682777089",
+      "destination_path_first_node_uid": "313188409399771137",
+      "forward": true,
+      "city": "larochelle",
+      "company": "marina"
+    },
+    {
+      "source_uid": "371849815682777089",
+      "destination_uid": "372171819777982518",
+      "destination_path_first_node_uid": "372171819878645884",
+      "forward": true,
+      "city": "bordeaux",
+      "company": "eco"
+    },
+    {
+      "source_uid": "3721064062798921789",
+      "destination_uid": "3721075694300168253",
+      "destination_path_first_node_uid": "3721075691515150406",
+      "forward": true,
+      "city": "valencia",
+      "company": "app"
+    },
+    {
+      "source_uid": "372171819095359512",
+      "destination_uid": "372171819777982518",
+      "destination_path_first_node_uid": "372171819878645884",
+      "forward": true,
+      "city": "bordeaux",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "372210247557775361",
+      "destination_uid": "372210247557775361",
+      "destination_path_first_node_uid": "372210246221889538",
+      "forward": true,
+      "city": "limoges",
+      "company": "boisserie"
+    },
+    {
+      "source_uid": "3725797785527517245",
+      "destination_uid": "4138178707449708544",
+      "destination_path_first_node_uid": "3858983795671957556",
+      "forward": true,
+      "city": "soria",
+      "company": "tree_et"
+    },
+    {
+      "source_uid": "3731410227326615579",
+      "destination_uid": "3730317208775032861",
+      "destination_path_first_node_uid": "3730317208359796786",
+      "forward": true,
+      "city": "salamanca",
+      "company": "nos_pat"
+    },
+    {
+      "source_uid": "3734571682590752840",
+      "destination_uid": "3734571683173761062",
+      "destination_path_first_node_uid": "3734571682288763293",
+      "forward": true,
+      "city": "zaragoza",
+      "company": "ortiz"
+    },
+    {
+      "source_uid": "375121164563972097",
+      "destination_uid": "375169758097637393",
+      "destination_path_first_node_uid": "375169757003972725",
+      "forward": true,
+      "city": "marseille",
+      "company": "dans_jardin"
+    },
+    {
+      "source_uid": "375126794768023574",
+      "destination_uid": "375126796023169080",
+      "destination_path_first_node_uid": "375126797738639488",
+      "forward": true,
+      "city": "marseille",
+      "company": "marina"
+    },
+    {
+      "source_uid": "375126796023169080",
+      "destination_uid": "375126794768023574",
+      "destination_path_first_node_uid": "375126797092716619",
+      "forward": true,
+      "city": "marseille",
+      "company": "bhb_raffin"
+    },
+    {
+      "source_uid": "3752488738418393091",
+      "destination_uid": "4294362619900329985",
+      "destination_path_first_node_uid": "3752487984404168748",
+      "forward": true,
+      "city": "o_barco",
+      "company": "cantera"
+    },
+    {
+      "source_uid": "375567672115527681",
+      "destination_uid": "366229369232883713",
+      "destination_path_first_node_uid": "442301345937162240",
+      "forward": true,
+      "city": "limoges",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "376954585191874561",
+      "destination_uid": "376954585191874561",
+      "destination_path_first_node_uid": "376954585168805890",
+      "forward": false,
+      "city": "alban",
+      "company": "nucleon"
+    },
+    {
+      "source_uid": "377031788050055169",
+      "destination_uid": "377031788050055169",
+      "destination_path_first_node_uid": "2566582402910650368",
+      "forward": true,
+      "city": "montpellier",
+      "company": "chimi"
+    },
+    {
+      "source_uid": "377031788050055169",
+      "destination_uid": "377042488944295937",
+      "destination_path_first_node_uid": "377042488035180546",
+      "forward": false,
+      "city": "montpellier",
+      "company": "eco"
+    },
+    {
+      "source_uid": "377042488944295937",
+      "destination_uid": "372978451345375233",
+      "destination_path_first_node_uid": "358828466610700288",
+      "forward": true,
+      "city": "montpellier",
+      "company": "dans_jardin"
+    },
+    {
+      "source_uid": "377042488944295937",
+      "destination_uid": "377042488944295937",
+      "destination_path_first_node_uid": "377042488035180546",
+      "forward": false,
+      "city": "montpellier",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "3774874828752486401",
+      "destination_uid": "3783704630590636032",
+      "destination_path_first_node_uid": "4099809242073006080",
+      "forward": true,
+      "city": "puertollano",
+      "company": "ns_chem"
+    },
+    {
+      "source_uid": "377819755720671233",
+      "destination_uid": "377819755720671233",
+      "destination_path_first_node_uid": "314269526065348608",
+      "forward": true,
+      "city": "lehavre",
+      "company": "voitureux"
+    },
+    {
+      "source_uid": "377819755720671233",
+      "destination_uid": "381854527001788417",
+      "destination_path_first_node_uid": "346896743092519043",
+      "forward": true,
+      "city": "lehavre",
+      "company": "globeur"
+    },
+    {
+      "source_uid": "3783528295816953885",
+      "destination_uid": "3784886692025925672",
+      "destination_path_first_node_uid": "3784886693120639142",
+      "forward": true,
+      "city": "malaga",
+      "company": "fle"
+    },
+    {
+      "source_uid": "3783705848666849280",
+      "destination_uid": "3774874828752486401",
+      "destination_path_first_node_uid": "3753961981415718915",
+      "forward": true,
+      "city": "granada",
+      "company": "engeron"
+    },
+    {
+      "source_uid": "3784886692025925672",
+      "destination_uid": "3783528295816953885",
+      "destination_path_first_node_uid": "3783528296009891905",
+      "forward": true,
+      "city": "algeciras",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "379271561340846081",
+      "destination_uid": "375550068468547585",
+      "destination_path_first_node_uid": "375550070411558914",
+      "forward": false,
+      "city": "nice",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "379271561340846081",
+      "destination_uid": "377037424849649665",
+      "destination_path_first_node_uid": "442670810628816896",
+      "forward": true,
+      "city": "marseille",
+      "company": "eco"
+    },
+    {
+      "source_uid": "379271561340846081",
+      "destination_uid": "379271561340846081",
+      "destination_path_first_node_uid": "379271558280052738",
+      "forward": true,
+      "city": "nice",
+      "company": "mvm_carriere"
+    },
+    {
+      "source_uid": "3802669383320207421",
+      "destination_uid": "3802673439296061501",
+      "destination_path_first_node_uid": "3802673439182815302",
+      "forward": true,
+      "city": "ponte_de_sor",
+      "company": "cortica"
+    },
+    {
+      "source_uid": "3802673439296061501",
+      "destination_uid": "3802669383320207421",
+      "destination_path_first_node_uid": "3802669384557527110",
+      "forward": true,
+      "city": "guarda",
+      "company": "exomar"
+    },
+    {
+      "source_uid": "3805838829116391485",
+      "destination_uid": "3805839036956737559",
+      "destination_path_first_node_uid": "3805839038491852881",
+      "forward": true,
+      "city": "vandellos",
+      "company": "iberatomica"
+    },
+    {
+      "source_uid": "3805839036956737559",
+      "destination_uid": "3805838829116391485",
+      "destination_path_first_node_uid": "3805838830945108038",
+      "forward": true,
+      "city": "villarreal",
+      "company": "domdepo"
+    },
+    {
+      "source_uid": "3817518135248289793",
+      "destination_uid": "3817518135248289793",
+      "destination_path_first_node_uid": "3691354209163542528",
+      "forward": true,
+      "city": "olhao",
+      "company": "eppa"
+    },
+    {
+      "source_uid": "381781013964521473",
+      "destination_uid": "381781013964521473",
+      "destination_path_first_node_uid": "381783929956859904",
+      "forward": false,
+      "city": "toulouse",
+      "company": "fle"
+    },
+    {
+      "source_uid": "381854527001788417",
+      "destination_uid": "381854527001788417",
+      "destination_path_first_node_uid": "346896743092519043",
+      "forward": false,
+      "city": "paluel",
+      "company": "nucleon"
+    },
+    {
+      "source_uid": "381857218399633409",
+      "destination_uid": "381857218399633409",
+      "destination_path_first_node_uid": "346526524232630274",
+      "forward": true,
+      "city": "lehavre",
+      "company": "nos_pat"
+    },
+    {
+      "source_uid": "3829402256759848990",
+      "destination_uid": "3829402258383044684",
+      "destination_path_first_node_uid": "3829402259733610678",
+      "forward": true,
+      "city": "munchen",
+      "company": "bcp"
+    },
+    {
+      "source_uid": "3835411415969824827",
+      "destination_uid": "3848573309870145597",
+      "destination_path_first_node_uid": "3848573307705884742",
+      "forward": true,
+      "city": "porto",
+      "company": "cortica"
+    },
+    {
+      "source_uid": "3847104015151071233",
+      "destination_uid": "3847104015151071233",
+      "destination_path_first_node_uid": "3658961910491971584",
+      "forward": false,
+      "city": "zaragoza",
+      "company": "rt_log"
+    },
+    {
+      "source_uid": "3848573309870145597",
+      "destination_uid": "4004669582837809163",
+      "destination_path_first_node_uid": "3877129721406685237",
+      "forward": true,
+      "city": "coimbra",
+      "company": "app"
+    },
+    {
+      "source_uid": "3848595882502914048",
+      "destination_uid": "3636791562039853084",
+      "destination_path_first_node_uid": "3636791562526395708",
+      "forward": false,
+      "city": "bayonne",
+      "company": "ika_bohag"
+    },
+    {
+      "source_uid": "3858987420309782553",
+      "destination_uid": "4138178707449708544",
+      "destination_path_first_node_uid": "3858983795671957556",
+      "forward": true,
+      "city": "burgos",
+      "company": "cantera"
+    },
+    {
+      "source_uid": "3877132829457252376",
+      "destination_uid": "4004669582837809163",
+      "destination_path_first_node_uid": "3877129721406685237",
+      "forward": true,
+      "city": "coimbra",
+      "company": "acc"
+    },
+    {
+      "source_uid": "388161656298995713",
+      "destination_uid": "388161656298995713",
+      "destination_path_first_node_uid": "401132949033123842",
+      "forward": true,
+      "city": "bourges",
+      "company": "globeur"
+    },
+    {
+      "source_uid": "3896208102111313968",
+      "destination_uid": "3678209976231788605",
+      "destination_path_first_node_uid": "3678209979004223558",
+      "forward": true,
+      "city": "bilbao",
+      "company": "acc"
+    },
+    {
+      "source_uid": "395220460926730241",
+      "destination_uid": "395220460926730241",
+      "destination_path_first_node_uid": "395220510992039936",
+      "forward": true,
+      "city": "limoges",
+      "company": "mvm_carriere"
+    },
+    {
+      "source_uid": "3954353952830586941",
+      "destination_uid": "3954360192944111645",
+      "destination_path_first_node_uid": "3954360192138805292",
+      "forward": true,
+      "city": "almaraz",
+      "company": "iberatomica"
+    },
+    {
+      "source_uid": "3954360192944111645",
+      "destination_uid": "3954353952830586941",
+      "destination_path_first_node_uid": "5220201676729483267",
+      "forward": true,
+      "city": "madrid",
+      "company": "app"
+    },
+    {
+      "source_uid": "3964302402924183853",
+      "destination_uid": "3964302406648725660",
+      "destination_path_first_node_uid": "3964302403108733715",
+      "forward": true,
+      "city": "badajoz",
+      "company": "app"
+    },
+    {
+      "source_uid": "3964302406648725660",
+      "destination_uid": "3964302402924183853",
+      "destination_path_first_node_uid": "3964302406552257329",
+      "forward": true,
+      "city": "evora",
+      "company": "exomar"
+    },
+    {
+      "source_uid": "3971936417329840189",
+      "destination_uid": "3971937534604345394",
+      "destination_path_first_node_uid": "3971937532721102946",
+      "forward": true,
+      "city": "guarda",
+      "company": "cantera"
+    },
+    {
+      "source_uid": "3991187319689117697",
+      "destination_uid": "3991190462124589057",
+      "destination_path_first_node_uid": "3927462974710415362",
+      "forward": true,
+      "city": "murcia",
+      "company": "acc"
+    },
+    {
+      "source_uid": "3991192506994196480",
+      "destination_uid": "3992523416423301301",
+      "destination_path_first_node_uid": "4384675457159069696",
+      "forward": true,
+      "city": "vigo",
+      "company": "cantera"
+    },
+    {
+      "source_uid": "3992523416423301301",
+      "destination_uid": "3991192506994196480",
+      "destination_path_first_node_uid": "4384707408142204933",
+      "forward": true,
+      "city": "porto",
+      "company": "eppa"
+    },
+    {
+      "source_uid": "3992781355557715969",
+      "destination_uid": "3992802774668673026",
+      "destination_path_first_node_uid": "3968948905920561191",
+      "forward": true,
+      "city": "ciudad_real",
+      "company": "engeron"
+    },
+    {
+      "source_uid": "3992802774668673026",
+      "destination_uid": "3992781355557715969",
+      "destination_path_first_node_uid": "3964684363644403714",
+      "forward": true,
+      "city": "madrid",
+      "company": "acc"
+    },
+    {
+      "source_uid": "4004669582837809163",
+      "destination_uid": "3877132829457252376",
+      "destination_path_first_node_uid": "3877132830589714525",
+      "forward": true,
+      "city": "lisboa",
+      "company": "marina"
+    },
+    {
+      "source_uid": "4010359862419915467",
+      "destination_uid": "4197524970946953216",
+      "destination_path_first_node_uid": "4197616950532112384",
+      "forward": true,
+      "city": "tarragona",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "4010359863380410483",
+      "destination_uid": "4010359862419915467",
+      "destination_path_first_node_uid": "4010359863523019538",
+      "forward": true,
+      "city": "barcelona",
+      "company": "fle"
+    },
+    {
+      "source_uid": "4067172196397809668",
+      "destination_uid": "4347684398592688128",
+      "destination_path_first_node_uid": "3740726832184426496",
+      "forward": true,
+      "city": "zaragoza",
+      "company": "app"
+    },
+    {
+      "source_uid": "4076093360057483265",
+      "destination_uid": "4076093360057483265",
+      "destination_path_first_node_uid": "3826430139811364864",
+      "forward": false,
+      "city": "murcia",
+      "company": "huerta"
+    },
+    {
+      "source_uid": "4092101079792485812",
+      "destination_uid": "4092101079792485812",
+      "destination_path_first_node_uid": "4135440411706392576",
+      "forward": true,
+      "city": "bordeaux",
+      "company": "lisette_log"
+    },
+    {
+      "source_uid": "4108804982887677952",
+      "destination_uid": "3746487605106966541",
+      "destination_path_first_node_uid": "4108597326352744450",
+      "forward": true,
+      "city": "bailen",
+      "company": "domdepo"
+    },
+    {
+      "source_uid": "4130981905624596481",
+      "destination_uid": "4130981905624596481",
+      "destination_path_first_node_uid": "4035987110850854914",
+      "forward": true,
+      "city": "badajoz",
+      "company": "engeron"
+    },
+    {
+      "source_uid": "4138178707449708544",
+      "destination_uid": "3858987420309782553",
+      "destination_path_first_node_uid": "3858987420347531309",
+      "forward": true,
+      "city": "valladolid",
+      "company": "ortiz"
+    },
+    {
+      "source_uid": "4138178707449708544",
+      "destination_uid": "4138178707449708544",
+      "destination_path_first_node_uid": "3858983795671957556",
+      "forward": true,
+      "city": "valladolid",
+      "company": "agregados"
+    },
+    {
+      "source_uid": "416706208567328768",
+      "destination_uid": "351030780590751745",
+      "destination_path_first_node_uid": "351030779217117186",
+      "forward": true,
+      "city": "clermont",
+      "company": "tradeaux"
+    },
+    {
+      "source_uid": "416706208567328768",
+      "destination_uid": "416706208567328768",
+      "destination_path_first_node_uid": "337718623533727746",
+      "forward": false,
+      "city": "clermont",
+      "company": "fle"
+    },
+    {
+      "source_uid": "4172685299364004667",
+      "destination_uid": "4172685299850543970",
+      "destination_path_first_node_uid": "4172685300223838241",
+      "forward": true,
+      "city": "vigo",
+      "company": "marina"
+    },
+    {
+      "source_uid": "4172685299850543970",
+      "destination_uid": "4172685299364004667",
+      "destination_path_first_node_uid": "4172685302643951629",
+      "forward": true,
+      "city": "a_coruna",
+      "company": "acc"
+    },
+    {
+      "source_uid": "4197524970946953216",
+      "destination_uid": "4193302966966419456",
+      "destination_path_first_node_uid": "3907926990771781632",
+      "forward": true,
+      "city": "lleida",
+      "company": "nos_pat"
+    },
+    {
+      "source_uid": "4218477416295038977",
+      "destination_uid": "3761306479384985626",
+      "destination_path_first_node_uid": "3761306481108844585",
+      "forward": true,
+      "city": "pamplona",
+      "company": "nos_pat"
+    },
+    {
+      "source_uid": "4218477416295038977",
+      "destination_uid": "4218477416295038977",
+      "destination_path_first_node_uid": "4218477417528164354",
+      "forward": true,
+      "city": "bayonne",
+      "company": "globeur"
+    },
+    {
+      "source_uid": "4260527037724623536",
+      "destination_uid": "3689797542545850415",
+      "destination_path_first_node_uid": "3689797540113154327",
+      "forward": true,
+      "city": "leon",
+      "company": "cgla"
+    },
+    {
+      "source_uid": "4281025559760207872",
+      "destination_uid": "4281025559760207872",
+      "destination_path_first_node_uid": "3684108203997331458",
+      "forward": false,
+      "city": "teruel",
+      "company": "tree_et"
+    },
+    {
+      "source_uid": "4282395518371823617",
+      "destination_uid": "4287016333621002241",
+      "destination_path_first_node_uid": "3721181092566139070",
+      "forward": true,
+      "city": "madrid",
+      "company": "fle"
+    },
+    {
+      "source_uid": "4283849175711088640",
+      "destination_uid": "4283849175711088640",
+      "destination_path_first_node_uid": "3755402582652420098",
+      "forward": true,
+      "city": "a_coruna",
+      "company": "tree_et"
+    },
+    {
+      "source_uid": "4285208977807441921",
+      "destination_uid": "3632308855995629583",
+      "destination_path_first_node_uid": "3636476690330288128",
+      "forward": true,
+      "city": "malaga",
+      "company": "elcano_fla"
+    },
+    {
+      "source_uid": "4294362619900329985",
+      "destination_uid": "3752488738418393091",
+      "destination_path_first_node_uid": "3752488739974479902",
+      "forward": true,
+      "city": "navia",
+      "company": "scs_paper"
+    },
+    {
+      "source_uid": "430033667197304869",
+      "destination_uid": "430033665541603383",
+      "destination_path_first_node_uid": "430033667615686819",
+      "forward": true,
+      "city": "golfech",
+      "company": "nucleon"
+    },
+    {
+      "source_uid": "431203745287700535",
+      "destination_uid": "431203745637924901",
+      "destination_path_first_node_uid": "431203743764119702",
+      "forward": true,
+      "city": "civaux",
+      "company": "nucleon"
+    },
+    {
+      "source_uid": "431208689208197121",
+      "destination_uid": "431208689208197121",
+      "destination_path_first_node_uid": "431208689164156930",
+      "forward": false,
+      "city": "paris",
+      "company": "voitureux"
+    },
+    {
+      "source_uid": "447464212331299026",
+      "destination_uid": "447464212331299026",
+      "destination_path_first_node_uid": "447464210892653103",
+      "forward": false,
+      "city": "paris",
+      "company": "fle"
+    },
+    {
+      "source_uid": "457194726581534720",
+      "destination_uid": "457194726581534720",
+      "destination_path_first_node_uid": "457194552722391040",
+      "forward": true,
+      "city": "clermont",
+      "company": "subse"
+    },
+    {
+      "source_uid": "4668200933502425198",
+      "destination_uid": "4668200933502425198",
+      "destination_path_first_node_uid": "4668200936841103140",
+      "forward": true,
+      "city": "lyon",
+      "company": "kaarfor"
+    },
+    {
+      "source_uid": "4668200933502425198",
+      "destination_uid": "5695249457041047552",
+      "destination_path_first_node_uid": "5638809271221055496",
+      "forward": true,
+      "city": "lyon",
+      "company": "quarry"
+    },
+    {
+      "source_uid": "4668200935075285797",
+      "destination_uid": "4668200935075285797",
+      "destination_path_first_node_uid": "4668200933754090963",
+      "forward": false,
+      "city": "lyon",
+      "company": "trameri"
+    },
+    {
+      "source_uid": "4696346527391744321",
+      "destination_uid": "2670382365230366721",
+      "destination_path_first_node_uid": "2670375647062655046",
+      "forward": true,
+      "city": "vyborg",
+      "company": "rosmark_ru"
+    },
+    {
+      "source_uid": "4708171689774745317",
+      "destination_uid": "2645027127409770497",
+      "destination_path_first_node_uid": "2422412701046603776",
+      "forward": true,
+      "city": "rezekne",
+      "company": "renat"
+    },
+    {
+      "source_uid": "4708171689774745317",
+      "destination_uid": "2780222013384492841",
+      "destination_path_first_node_uid": "2780222009760616951",
+      "forward": false,
+      "city": "rezekne",
+      "company": "suprema"
+    },
+    {
+      "source_uid": "4809608953657765196",
+      "destination_uid": "4809608955872356538",
+      "destination_path_first_node_uid": "4813835081910124547",
+      "forward": true,
+      "city": "innsbruck",
+      "company": "rt_log"
+    },
+    {
+      "source_uid": "4809608954014307984",
+      "destination_uid": "4809608953947172116",
+      "destination_path_first_node_uid": "4851296955225473026",
+      "forward": true,
+      "city": "salzburg",
+      "company": "tree_et"
+    },
+    {
+      "source_uid": "4809608954014307984",
+      "destination_uid": "4809608954014307984",
+      "destination_path_first_node_uid": "4809608990269880003",
+      "forward": false,
+      "city": "salzburg",
+      "company": "quarry"
+    },
+    {
+      "source_uid": "4809608956006574202",
+      "destination_uid": "4809608955872356538",
+      "destination_path_first_node_uid": "4813835081910124547",
+      "forward": true,
+      "city": "innsbruck",
+      "company": "trameri"
+    },
+    {
+      "source_uid": "4809608969214463385",
+      "destination_uid": "4828690566583812101",
+      "destination_path_first_node_uid": "4924988215030841345",
+      "forward": true,
+      "city": "graz",
+      "company": "fcp"
+    },
+    {
+      "source_uid": "4809608970120417629",
+      "destination_uid": "4809608970871198037",
+      "destination_path_first_node_uid": "4809609006162070455",
+      "forward": false,
+      "city": "linz",
+      "company": "domdepo"
+    },
+    {
+      "source_uid": "4809608970397275303",
+      "destination_uid": "4809608970397275303",
+      "destination_path_first_node_uid": "4809609007424599853",
+      "forward": true,
+      "city": "bratislava",
+      "company": "bcp"
+    },
+    {
+      "source_uid": "4809608970871198037",
+      "destination_uid": "4809608970871198037",
+      "destination_path_first_node_uid": "4809609006162070455",
+      "forward": false,
+      "city": "linz",
+      "company": "rt_log"
+    },
+    {
+      "source_uid": "4821766459845902337",
+      "destination_uid": "4821766459845902337",
+      "destination_path_first_node_uid": "4969815545408323584",
+      "forward": true,
+      "city": "klagenfurt",
+      "company": "kathode"
+    },
+    {
+      "source_uid": "4821766459845902337",
+      "destination_uid": "4821766683020623873",
+      "destination_path_first_node_uid": "4969815564219777024",
+      "forward": true,
+      "city": "klagenfurt",
+      "company": "trameri"
+    },
+    {
+      "source_uid": "4828481246764073289",
+      "destination_uid": "4828535279080046921",
+      "destination_path_first_node_uid": "4874817484983697408",
+      "forward": true,
+      "city": "wien",
+      "company": "stokes"
+    },
+    {
+      "source_uid": "4828594822329794565",
+      "destination_uid": "4828535279080046921",
+      "destination_path_first_node_uid": "4874817484983697408",
+      "forward": true,
+      "city": "wien",
+      "company": "eurogoodies"
+    },
+    {
+      "source_uid": "4828594822329794565",
+      "destination_uid": "4828594253766721541",
+      "destination_path_first_node_uid": "4971538754612690944",
+      "forward": true,
+      "city": "wien",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "4828727744185630725",
+      "destination_uid": "4828594822329794565",
+      "destination_path_first_node_uid": "4971535046009094144",
+      "forward": true,
+      "city": "graz",
+      "company": "tree_et"
+    },
+    {
+      "source_uid": "4828727744185630725",
+      "destination_uid": "4828728346244415493",
+      "destination_path_first_node_uid": "4936878694940934145",
+      "forward": true,
+      "city": "graz",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "4828728346244415493",
+      "destination_uid": "3829402256759848990",
+      "destination_path_first_node_uid": "3829402256495607919",
+      "forward": true,
+      "city": "salzburg",
+      "company": "rt_log"
+    },
+    {
+      "source_uid": "4828728346244415493",
+      "destination_uid": "4809608970120417629",
+      "destination_path_first_node_uid": "4809609003913905266",
+      "forward": true,
+      "city": "linz",
+      "company": "posped"
+    },
+    {
+      "source_uid": "4828728346244415493",
+      "destination_uid": "4828727744185630725",
+      "destination_path_first_node_uid": "4936884006452330497",
+      "forward": true,
+      "city": "linz",
+      "company": "itcc"
+    },
+    {
+      "source_uid": "4828822234640547845",
+      "destination_uid": "4809608955775905349",
+      "destination_path_first_node_uid": "4959332201077800960",
+      "forward": true,
+      "city": "salzburg",
+      "company": "shuttle"
+    },
+    {
+      "source_uid": "486800782386069560",
+      "destination_uid": "486800783510142998",
+      "destination_path_first_node_uid": "486800781204324427",
+      "forward": true,
+      "city": "reims",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "489072532074397697",
+      "destination_uid": "489072532074397697",
+      "destination_path_first_node_uid": "11599702780825541",
+      "forward": false,
+      "city": "reims",
+      "company": "kaarfor"
+    },
+    {
+      "source_uid": "489762624026771457",
+      "destination_uid": "489762624026771457",
+      "destination_path_first_node_uid": "489762620116631554",
+      "forward": false,
+      "city": "dijon",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "489817021166583809",
+      "destination_uid": "489817021166583809",
+      "destination_path_first_node_uid": "489817022058921986",
+      "forward": false,
+      "city": "paris",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "492091073018068993",
+      "destination_uid": "492091073018068993",
+      "destination_path_first_node_uid": "492091074884534274",
+      "forward": true,
+      "city": "metz",
+      "company": "posped"
+    },
+    {
+      "source_uid": "492446460055584816",
+      "destination_uid": "492446461996499013",
+      "destination_path_first_node_uid": "492446458997571752",
+      "forward": true,
+      "city": "calais",
+      "company": "nbfc"
+    },
+    {
+      "source_uid": "492446461996499013",
+      "destination_uid": "492446460055584816",
+      "destination_path_first_node_uid": "492446461426073722",
+      "forward": true,
+      "city": "lille",
+      "company": "trameri"
+    },
+    {
+      "source_uid": "4929020261716656487",
+      "destination_uid": "4929020264421982647",
+      "destination_path_first_node_uid": "4929020263474070938",
+      "forward": true,
+      "city": "kaliningrad",
+      "company": "pk_medved_ru"
+    },
+    {
+      "source_uid": "493477712678486085",
+      "destination_uid": "493477713233182768",
+      "destination_path_first_node_uid": "493477710867595386",
+      "forward": true,
+      "city": "dijon",
+      "company": "stokes"
+    },
+    {
+      "source_uid": "493912364000870401",
+      "destination_uid": "493912364000870401",
+      "destination_path_first_node_uid": "493912364531449858",
+      "forward": true,
+      "city": "strasbourg",
+      "company": "wgcc"
+    },
+    {
+      "source_uid": "5002204700509733076",
+      "destination_uid": "5002204719979708350",
+      "destination_path_first_node_uid": "5002204719509970603",
+      "forward": true,
+      "city": "hannover",
+      "company": "ai"
+    },
+    {
+      "source_uid": "5002204701839327497",
+      "destination_uid": "5002204700509733076",
+      "destination_path_first_node_uid": "5002204720202007443",
+      "forward": true,
+      "city": "kassel",
+      "company": "kaarfor"
+    },
+    {
+      "source_uid": "5002204718239072258",
+      "destination_uid": "5002204719979708350",
+      "destination_path_first_node_uid": "5002204719509970603",
+      "forward": true,
+      "city": "hannover",
+      "company": "fcp"
+    },
+    {
+      "source_uid": "5002204721128932404",
+      "destination_uid": "5002204717773489427",
+      "destination_path_first_node_uid": "5002204717769313661",
+      "forward": true,
+      "city": "magdeburg",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "529951101517889614",
+      "destination_uid": "535425221785092097",
+      "destination_path_first_node_uid": "561804359813890048",
+      "forward": false,
+      "city": "catania",
+      "company": "ini"
+    },
+    {
+      "source_uid": "529951102581145701",
+      "destination_uid": "529951101517889614",
+      "destination_path_first_node_uid": "529951103490261268",
+      "forward": true,
+      "city": "palermo",
+      "company": "marmo"
+    },
+    {
+      "source_uid": "5318142807088503153",
+      "destination_uid": "4229244696931205319",
+      "destination_path_first_node_uid": "4229244694179742496",
+      "forward": true,
+      "city": "stuttgart",
+      "company": "bcp"
+    },
+    {
+      "source_uid": "5318142807088503153",
+      "destination_uid": "5318142807461796457",
+      "destination_path_first_node_uid": "5318142803691125530",
+      "forward": true,
+      "city": "stuttgart",
+      "company": "fle"
+    },
+    {
+      "source_uid": "5318203483232340131",
+      "destination_uid": "5318203486210296030",
+      "destination_path_first_node_uid": "5318203487036586998",
+      "forward": true,
+      "city": "mannheim",
+      "company": "wgcc"
+    },
+    {
+      "source_uid": "5318203484373198456",
+      "destination_uid": "5318203484939431457",
+      "destination_path_first_node_uid": "5318203486659112793",
+      "forward": true,
+      "city": "frankfurt",
+      "company": "ika_bohag"
+    },
+    {
+      "source_uid": "5318203484935235113",
+      "destination_uid": "5318203483232340131",
+      "destination_path_first_node_uid": "5318203482913586085",
+      "forward": true,
+      "city": "frankfurt",
+      "company": "domdepo"
+    },
+    {
+      "source_uid": "5318203484935235113",
+      "destination_uid": "5318203484939431457",
+      "destination_path_first_node_uid": "5318203486659112793",
+      "forward": true,
+      "city": "frankfurt",
+      "company": "transinet"
+    },
+    {
+      "source_uid": "5318203486210296030",
+      "destination_uid": "5318203483232340131",
+      "destination_path_first_node_uid": "5318203482913586085",
+      "forward": true,
+      "city": "frankfurt",
+      "company": "fle"
+    },
+    {
+      "source_uid": "5318226229584658667",
+      "destination_uid": "5399033139440650366",
+      "destination_path_first_node_uid": "5399033139566483361",
+      "forward": true,
+      "city": "nurnberg",
+      "company": "ai"
+    },
+    {
+      "source_uid": "532122295959486555",
+      "destination_uid": "532122294278619264",
+      "destination_path_first_node_uid": "532122296428200174",
+      "forward": true,
+      "city": "firenze",
+      "company": "fui"
+    },
+    {
+      "source_uid": "532138448814538857",
+      "destination_uid": "532138448324853761",
+      "destination_path_first_node_uid": "532138450276254071",
+      "forward": true,
+      "city": "roma",
+      "company": "fui"
+    },
+    {
+      "source_uid": "532224592775413851",
+      "destination_uid": "532224594588401792",
+      "destination_path_first_node_uid": "532224592958914798",
+      "forward": true,
+      "city": "firenze",
+      "company": "tesore_gust"
+    },
+    {
+      "source_uid": "532458571974770759",
+      "destination_uid": "532458573508837485",
+      "destination_path_first_node_uid": "532458572647956811",
+      "forward": true,
+      "city": "parma",
+      "company": "piac"
+    },
+    {
+      "source_uid": "532458573508837485",
+      "destination_uid": "532458571974770759",
+      "destination_path_first_node_uid": "532458574615085390",
+      "forward": true,
+      "city": "parma",
+      "company": "tesore_gust"
+    },
+    {
+      "source_uid": "532458573508837485",
+      "destination_uid": "532458573508837485",
+      "destination_path_first_node_uid": "532458572647956811",
+      "forward": true,
+      "city": "parma",
+      "company": "spinelli"
+    },
+    {
+      "source_uid": "532544268973834311",
+      "destination_uid": "532544265875292269",
+      "destination_path_first_node_uid": "532544265472639307",
+      "forward": true,
+      "city": "bologna",
+      "company": "exomar"
+    },
+    {
+      "source_uid": "532602753619001415",
+      "destination_uid": "532602753717567597",
+      "destination_path_first_node_uid": "532602750743806282",
+      "forward": true,
+      "city": "bologna",
+      "company": "aci"
+    },
+    {
+      "source_uid": "532602753619001415",
+      "destination_uid": "582628077284950107",
+      "destination_path_first_node_uid": "582628079159804219",
+      "forward": true,
+      "city": "parma",
+      "company": "ini"
+    },
+    {
+      "source_uid": "532602753619001415",
+      "destination_uid": "582917247591055469",
+      "destination_path_first_node_uid": "582917246450205002",
+      "forward": true,
+      "city": "suzzara",
+      "company": "comoto"
+    },
+    {
+      "source_uid": "532602753717567597",
+      "destination_uid": "532224594588401792",
+      "destination_path_first_node_uid": "532224592958914798",
+      "forward": true,
+      "city": "firenze",
+      "company": "ika_bohag"
+    },
+    {
+      "source_uid": "532602753717567597",
+      "destination_uid": "532602753619001415",
+      "destination_path_first_node_uid": "532602752492831053",
+      "forward": true,
+      "city": "firenze",
+      "company": "te_logistica"
+    },
+    {
+      "source_uid": "532614354480857216",
+      "destination_uid": "532614353704910939",
+      "destination_path_first_node_uid": "532614352904847675",
+      "forward": true,
+      "city": "roma",
+      "company": "exomar"
+    },
+    {
+      "source_uid": "532628870216220692",
+      "destination_uid": "533973815544643611",
+      "destination_path_first_node_uid": "533973816700174425",
+      "forward": true,
+      "city": "roma",
+      "company": "ini"
+    },
+    {
+      "source_uid": "532801315386622061",
+      "destination_uid": "532801316890280007",
+      "destination_path_first_node_uid": "532801315122381133",
+      "forward": true,
+      "city": "cassino",
+      "company": "piac"
+    },
+    {
+      "source_uid": "532801316890280007",
+      "destination_uid": "532801315386622061",
+      "destination_path_first_node_uid": "532801318473630026",
+      "forward": true,
+      "city": "roma",
+      "company": "pp_chimica"
+    },
+    {
+      "source_uid": "533189274640253056",
+      "destination_uid": "533189275551465563",
+      "destination_path_first_node_uid": "533189277516497211",
+      "forward": true,
+      "city": "pescara",
+      "company": "aaa"
+    },
+    {
+      "source_uid": "533189274640253056",
+      "destination_uid": "535521011771310080",
+      "destination_path_first_node_uid": "2483299327477481472",
+      "forward": true,
+      "city": "pescara",
+      "company": "sal"
+    },
+    {
+      "source_uid": "533207217610621019",
+      "destination_uid": "532628870096683035",
+      "destination_path_first_node_uid": "532628870058934361",
+      "forward": true,
+      "city": "pescara",
+      "company": "ini"
+    },
+    {
+      "source_uid": "533236129472512728",
+      "destination_uid": "532628870216220692",
+      "destination_path_first_node_uid": "532628868140040334",
+      "forward": true,
+      "city": "ancona",
+      "company": "exomar"
+    },
+    {
+      "source_uid": "533236129472512728",
+      "destination_uid": "533236132458857129",
+      "destination_path_first_node_uid": "533236128865388130",
+      "forward": true,
+      "city": "ancona",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "533236132458857129",
+      "destination_uid": "532602753717567597",
+      "destination_path_first_node_uid": "532602750743806282",
+      "forward": true,
+      "city": "bologna",
+      "company": "ini"
+    },
+    {
+      "source_uid": "533236132458857129",
+      "destination_uid": "533236129472512728",
+      "destination_path_first_node_uid": "533236131817129634",
+      "forward": true,
+      "city": "ancona",
+      "company": "libellula"
+    },
+    {
+      "source_uid": "533634296976179201",
+      "destination_uid": "540702522079838228",
+      "destination_path_first_node_uid": "540702522314719374",
+      "forward": true,
+      "city": "taranto",
+      "company": "ini"
+    },
+    {
+      "source_uid": "5337536110010996840",
+      "destination_uid": "5337536110010996840",
+      "destination_path_first_node_uid": "5337536198741472274",
+      "forward": true,
+      "city": "tirana",
+      "company": "eumefa"
+    },
+    {
+      "source_uid": "5337536110069688720",
+      "destination_uid": "5337536110598171092",
+      "destination_path_first_node_uid": "5337536180945070645",
+      "forward": true,
+      "city": "graz",
+      "company": "quarry"
+    },
+    {
+      "source_uid": "5337536110078087739",
+      "destination_uid": "5337536112003273351",
+      "destination_path_first_node_uid": "5337536181888805965",
+      "forward": true,
+      "city": "beograd",
+      "company": "ika_bohag"
+    },
+    {
+      "source_uid": "5337536110598207106",
+      "destination_uid": "5337536110073919101",
+      "destination_path_first_node_uid": "5518594958392033282",
+      "forward": true,
+      "city": "rijeka",
+      "company": "stokes"
+    },
+    {
+      "source_uid": "5337536110686272864",
+      "destination_uid": "5337536114083659046",
+      "destination_path_first_node_uid": "5337536199039265943",
+      "forward": true,
+      "city": "novi_sad",
+      "company": "brawen"
+    },
+    {
+      "source_uid": "5337536110719801524",
+      "destination_uid": "5337536110719801524",
+      "destination_path_first_node_uid": "5337536180873764095",
+      "forward": false,
+      "city": "beograd",
+      "company": "vitas_pwr_co"
+    },
+    {
+      "source_uid": "5337536110916938117",
+      "destination_uid": "5337536113064421764",
+      "destination_path_first_node_uid": "5337536180240410885",
+      "forward": true,
+      "city": "beograd",
+      "company": "scs_paper"
+    },
+    {
+      "source_uid": "5337536111160242862",
+      "destination_uid": "5337536111160242862",
+      "destination_path_first_node_uid": "5337536232434348209",
+      "forward": false,
+      "city": "sarajevo",
+      "company": "ai"
+    },
+    {
+      "source_uid": "5337536111437035922",
+      "destination_uid": "5337536114108814580",
+      "destination_path_first_node_uid": "5337536181112857593",
+      "forward": true,
+      "city": "kragujevac",
+      "company": "rock_eater"
+    },
+    {
+      "source_uid": "5337536112003273351",
+      "destination_uid": "5337536114108814580",
+      "destination_path_first_node_uid": "5337536181112857593",
+      "forward": true,
+      "city": "kragujevac",
+      "company": "ai"
+    },
+    {
+      "source_uid": "5337536112133320206",
+      "destination_uid": "5337536112695357718",
+      "destination_path_first_node_uid": "5337536196547867333",
+      "forward": true,
+      "city": "koper",
+      "company": "tdc_auto"
+    },
+    {
+      "source_uid": "5337536112145880492",
+      "destination_uid": "5376320248942166018",
+      "destination_path_first_node_uid": "5427918682551484416",
+      "forward": true,
+      "city": "ljubljana",
+      "company": "itcc"
+    },
+    {
+      "source_uid": "5337536112695357718",
+      "destination_uid": "5337536112133320206",
+      "destination_path_first_node_uid": "5337536199475491715",
+      "forward": true,
+      "city": "rijeka",
+      "company": "adrica"
+    },
+    {
+      "source_uid": "5337536113064421764",
+      "destination_uid": "5337536110916938117",
+      "destination_path_first_node_uid": "5499358074455851008",
+      "forward": true,
+      "city": "beograd",
+      "company": "villco"
+    },
+    {
+      "source_uid": "5337536113064421764",
+      "destination_uid": "5337536114108814580",
+      "destination_path_first_node_uid": "5337536181112857593",
+      "forward": true,
+      "city": "beograd",
+      "company": "eumefa"
+    },
+    {
+      "source_uid": "5337536113551003308",
+      "destination_uid": "5337536111768424110",
+      "destination_path_first_node_uid": "5337536198183652148",
+      "forward": true,
+      "city": "zagreb",
+      "company": "trainfoundry"
+    },
+    {
+      "source_uid": "5337536113559398217",
+      "destination_uid": "5337536113551003308",
+      "destination_path_first_node_uid": "5337536198657607848",
+      "forward": true,
+      "city": "banja_luka",
+      "company": "ai"
+    },
+    {
+      "source_uid": "5337536113559398217",
+      "destination_uid": "5337536113559398217",
+      "destination_path_first_node_uid": "5498029246609817602",
+      "forward": true,
+      "city": "banja_luka",
+      "company": "syllurgy"
+    },
+    {
+      "source_uid": "5337536114062683464",
+      "destination_uid": "5337536114062683464",
+      "destination_path_first_node_uid": "5337536180068444122",
+      "forward": true,
+      "city": "tirana",
+      "company": "slava"
+    },
+    {
+      "source_uid": "5337536128914741087",
+      "destination_uid": "5337536114108814580",
+      "destination_path_first_node_uid": "5337536181112857593",
+      "forward": true,
+      "city": "kragujevac",
+      "company": "jastuk"
+    },
+    {
+      "source_uid": "5337536129749407379",
+      "destination_uid": "5337536112003273351",
+      "destination_path_first_node_uid": "5337536181888805965",
+      "forward": true,
+      "city": "beograd",
+      "company": "syllurgy"
+    },
+    {
+      "source_uid": "5337536130437251308",
+      "destination_uid": "5337536111768424110",
+      "destination_path_first_node_uid": "5337536198183652148",
+      "forward": true,
+      "city": "zagreb",
+      "company": "villco_mkt"
+    },
+    {
+      "source_uid": "5337536130437251308",
+      "destination_uid": "5563037135179612161",
+      "destination_path_first_node_uid": "5337536213962627088",
+      "forward": true,
+      "city": "zagreb",
+      "company": "fallow"
+    },
+    {
+      "source_uid": "5337536146115570389",
+      "destination_uid": "5337536146115570389",
+      "destination_path_first_node_uid": "5337536180399790100",
+      "forward": true,
+      "city": "zenica",
+      "company": "syllurgy"
+    },
+    {
+      "source_uid": "5337536146325285342",
+      "destination_uid": "5337536127576758938",
+      "destination_path_first_node_uid": "5337536180219420522",
+      "forward": true,
+      "city": "bitola",
+      "company": "rimaf"
+    },
+    {
+      "source_uid": "5337536146438518236",
+      "destination_uid": "5337536146438518236",
+      "destination_path_first_node_uid": "5337536180924063317",
+      "forward": true,
+      "city": "mostar",
+      "company": "low_field"
+    },
+    {
+      "source_uid": "5337536147151552902",
+      "destination_uid": "5337536148082688391",
+      "destination_path_first_node_uid": "5663961032504311808",
+      "forward": true,
+      "city": "pristina",
+      "company": "villco"
+    },
+    {
+      "source_uid": "5337536148082688391",
+      "destination_uid": "5337536147151552902",
+      "destination_path_first_node_uid": "5337536233659097443",
+      "forward": true,
+      "city": "nis",
+      "company": "syllurgy"
+    },
+    {
+      "source_uid": "5337536162439792402",
+      "destination_uid": "5337536164906026344",
+      "destination_path_first_node_uid": "5337536197374132716",
+      "forward": true,
+      "city": "skopje",
+      "company": "fle"
+    },
+    {
+      "source_uid": "5337536162783724432",
+      "destination_uid": "5337536111122450015",
+      "destination_path_first_node_uid": "5337536232212009747",
+      "forward": true,
+      "city": "nis",
+      "company": "ai"
+    },
+    {
+      "source_uid": "5337536163110851812",
+      "destination_uid": "5337536163110851812",
+      "destination_path_first_node_uid": "5337536230228130829",
+      "forward": false,
+      "city": "fier",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "5337536163140270173",
+      "destination_uid": "5490211408507174912",
+      "destination_path_first_node_uid": "5337536180416568273",
+      "forward": true,
+      "city": "beograd",
+      "company": "vesna"
+    },
+    {
+      "source_uid": "5337536163580654731",
+      "destination_uid": "5337536164528567332",
+      "destination_path_first_node_uid": "5337536267184167326",
+      "forward": true,
+      "city": "bihac",
+      "company": "vesna"
+    },
+    {
+      "source_uid": "5337536163995850742",
+      "destination_uid": "5594204526745944065",
+      "destination_path_first_node_uid": "5337536268836672479",
+      "forward": true,
+      "city": "maribor",
+      "company": "itcc"
+    },
+    {
+      "source_uid": "5337536164906026344",
+      "destination_uid": "5337536111122450015",
+      "destination_path_first_node_uid": "5337536232212009747",
+      "forward": true,
+      "city": "nis",
+      "company": "jastuk"
+    },
+    {
+      "source_uid": "533973815544643611",
+      "destination_uid": "533973818999701524",
+      "destination_path_first_node_uid": "533973818333855886",
+      "forward": true,
+      "city": "roma",
+      "company": "aaa"
+    },
+    {
+      "source_uid": "533973818999701524",
+      "destination_uid": "533973815544643611",
+      "destination_path_first_node_uid": "533973816700174425",
+      "forward": true,
+      "city": "roma",
+      "company": "fattoria_f"
+    },
+    {
+      "source_uid": "534012276837646427",
+      "destination_uid": "533207217610621019",
+      "destination_path_first_node_uid": "533207217569726779",
+      "forward": true,
+      "city": "napoli",
+      "company": "ini"
+    },
+    {
+      "source_uid": "534012276837646427",
+      "destination_uid": "550336314731069531",
+      "destination_path_first_node_uid": "550336313250480443",
+      "forward": true,
+      "city": "napoli",
+      "company": "fattoria_f"
+    },
+    {
+      "source_uid": "534012277874688128",
+      "destination_uid": "534012276837646427",
+      "destination_path_first_node_uid": "534012279444406587",
+      "forward": true,
+      "city": "catanzaro",
+      "company": "fui"
+    },
+    {
+      "source_uid": "534022695414202459",
+      "destination_uid": "534022692981506176",
+      "destination_path_first_node_uid": "534022693324390638",
+      "forward": true,
+      "city": "catanzaro",
+      "company": "cargotras"
+    },
+    {
+      "source_uid": "535425221785092097",
+      "destination_uid": "535425221785092097",
+      "destination_path_first_node_uid": "561804359813890048",
+      "forward": false,
+      "city": "messina",
+      "company": "c_navale"
+    },
+    {
+      "source_uid": "535521011771310080",
+      "destination_uid": "531350904533352840",
+      "destination_path_first_node_uid": "531350906620019849",
+      "forward": true,
+      "city": "napoli",
+      "company": "volvo_dlr"
+    },
+    {
+      "source_uid": "535521011771310080",
+      "destination_uid": "535521011771310080",
+      "destination_path_first_node_uid": "2483299327477481472",
+      "forward": false,
+      "city": "cassino",
+      "company": "spinelli"
+    },
+    {
+      "source_uid": "535844106274406420",
+      "destination_uid": "535844109185253403",
+      "destination_path_first_node_uid": "535844105940959321",
+      "forward": true,
+      "city": "catania",
+      "company": "fui"
+    },
+    {
+      "source_uid": "5374413165928054784",
+      "destination_uid": "5374412770967224320",
+      "destination_path_first_node_uid": "5337536214667266398",
+      "forward": true,
+      "city": "pristina",
+      "company": "slava"
+    },
+    {
+      "source_uid": "5376279500614139905",
+      "destination_uid": "5376279500614139905",
+      "destination_path_first_node_uid": "5371966977060503552",
+      "forward": false,
+      "city": "kragujevac",
+      "company": "cgla"
+    },
+    {
+      "source_uid": "5376320248942166018",
+      "destination_uid": "4809608955012555937",
+      "destination_path_first_node_uid": "4809608986646006096",
+      "forward": false,
+      "city": "klagenfurt",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "5376320248942166018",
+      "destination_uid": "4821766459845902337",
+      "destination_path_first_node_uid": "4969815545408323584",
+      "forward": true,
+      "city": "salzburg",
+      "company": "sanbuild_hms"
+    },
+    {
+      "source_uid": "538081226915250176",
+      "destination_uid": "538081226915250176",
+      "destination_path_first_node_uid": "538081227280154625",
+      "forward": true,
+      "city": "terni",
+      "company": "acc"
+    },
+    {
+      "source_uid": "538459590985580544",
+      "destination_uid": "539129573035016193",
+      "destination_path_first_node_uid": "538763278474084352",
+      "forward": true,
+      "city": "catanzaro",
+      "company": "aci"
+    },
+    {
+      "source_uid": "539129573035016193",
+      "destination_uid": "538459590985580544",
+      "destination_path_first_node_uid": "539096847877734400",
+      "forward": true,
+      "city": "messina",
+      "company": "eolo_lines"
+    },
+    {
+      "source_uid": "5395319500867633424",
+      "destination_uid": "5395319500867633424",
+      "destination_path_first_node_uid": "5395319503828812494",
+      "forward": false,
+      "city": "beograd",
+      "company": "ai"
+    },
+    {
+      "source_uid": "5399033139440650366",
+      "destination_uid": "5399033139440650366",
+      "destination_path_first_node_uid": "5399033139566483361",
+      "forward": true,
+      "city": "nurnberg",
+      "company": "dfh"
+    },
+    {
+      "source_uid": "5401354001839425179",
+      "destination_uid": "5337536112145880492",
+      "destination_path_first_node_uid": "5337536181813308157",
+      "forward": true,
+      "city": "ljubljana",
+      "company": "ai"
+    },
+    {
+      "source_uid": "5401354001839425179",
+      "destination_uid": "5401354001839425179",
+      "destination_path_first_node_uid": "5401353998605619380",
+      "forward": true,
+      "city": "novo_mesto",
+      "company": "larus"
+    },
+    {
+      "source_uid": "5402956039439187968",
+      "destination_uid": "5402956039439187968",
+      "destination_path_first_node_uid": "5337536215346769043",
+      "forward": false,
+      "city": "kragujevac",
+      "company": "timberturtle"
+    },
+    {
+      "source_uid": "540314226499846171",
+      "destination_uid": "585549968184115368",
+      "destination_path_first_node_uid": "585549965013222023",
+      "forward": true,
+      "city": "livorno",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "540702523635925019",
+      "destination_uid": "540702522079838228",
+      "destination_path_first_node_uid": "540702522314719374",
+      "forward": true,
+      "city": "taranto",
+      "company": "costruzi_win"
+    },
+    {
+      "source_uid": "5412371262865080321",
+      "destination_uid": "5592758239362744526",
+      "destination_path_first_node_uid": "5662517320243740691",
+      "forward": true,
+      "city": "novi_sad",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "5423387697145381506",
+      "destination_uid": "5528777607428571136",
+      "destination_path_first_node_uid": "5337536268270461150",
+      "forward": false,
+      "city": "niksic",
+      "company": "aluxion_str"
+    },
+    {
+      "source_uid": "5438452261801426945",
+      "destination_uid": "5438452261801426945",
+      "destination_path_first_node_uid": "5382232805881479284",
+      "forward": false,
+      "city": "bijelo_polje",
+      "company": "subse"
+    },
+    {
+      "source_uid": "5465082761156165632",
+      "destination_uid": "5337536145276721392",
+      "destination_path_first_node_uid": "5337536216634395236",
+      "forward": true,
+      "city": "skopje",
+      "company": "itcc"
+    },
+    {
+      "source_uid": "5465082761156165632",
+      "destination_uid": "5337536164906026344",
+      "destination_path_first_node_uid": "5337536197374132716",
+      "forward": true,
+      "city": "skopje",
+      "company": "ai"
+    },
+    {
+      "source_uid": "5466547859054592000",
+      "destination_uid": "5478521112304222208",
+      "destination_path_first_node_uid": "5337536182358554585",
+      "forward": true,
+      "city": "split",
+      "company": "adrica"
+    },
+    {
+      "source_uid": "5478521112304222208",
+      "destination_uid": "5478519427020292096",
+      "destination_path_first_node_uid": "5337536179770669031",
+      "forward": true,
+      "city": "zadar",
+      "company": "adrica"
+    },
+    {
+      "source_uid": "5490211408507174912",
+      "destination_uid": "5661294698687561728",
+      "destination_path_first_node_uid": "5337536180747918318",
+      "forward": true,
+      "city": "beograd",
+      "company": "dunavia"
+    },
+    {
+      "source_uid": "5490596189725655040",
+      "destination_uid": "5490596189725655040",
+      "destination_path_first_node_uid": "5337536178919230190",
+      "forward": false,
+      "city": "mostar",
+      "company": "slava"
+    },
+    {
+      "source_uid": "5490596772679385088",
+      "destination_uid": "5490596772679385088",
+      "destination_path_first_node_uid": "5337536180945079446",
+      "forward": true,
+      "city": "mostar",
+      "company": "betunia"
+    },
+    {
+      "source_uid": "5496076581321704122",
+      "destination_uid": "5496076581321704122",
+      "destination_path_first_node_uid": "5496076601450171792",
+      "forward": true,
+      "city": "zenica",
+      "company": "scs_paper"
+    },
+    {
+      "source_uid": "5496076582487720630",
+      "destination_uid": "5496076582487720630",
+      "destination_path_first_node_uid": "5496076599214607759",
+      "forward": false,
+      "city": "zenica",
+      "company": "fallow"
+    },
+    {
+      "source_uid": "5500737174210543616",
+      "destination_uid": "5500737174210543616",
+      "destination_path_first_node_uid": "5446271007568101376",
+      "forward": true,
+      "city": "zenica",
+      "company": "bosfir"
+    },
+    {
+      "source_uid": "550295150117191771",
+      "destination_uid": "550295151881945216",
+      "destination_path_first_node_uid": "550295154201395438",
+      "forward": true,
+      "city": "catania",
+      "company": "acc"
+    },
+    {
+      "source_uid": "550320017472421979",
+      "destination_uid": "550320014594080896",
+      "destination_path_first_node_uid": "550320017224958190",
+      "forward": true,
+      "city": "livorno",
+      "company": "marmo"
+    },
+    {
+      "source_uid": "550336314731069531",
+      "destination_uid": "531350904533352840",
+      "destination_path_first_node_uid": "531350906620019849",
+      "forward": true,
+      "city": "napoli",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "550341027070410880",
+      "destination_uid": "550341027659710555",
+      "destination_path_first_node_uid": "550341028478648635",
+      "forward": true,
+      "city": "bari",
+      "company": "aci"
+    },
+    {
+      "source_uid": "550341027659710555",
+      "destination_uid": "550341027070410880",
+      "destination_path_first_node_uid": "550341026267201774",
+      "forward": true,
+      "city": "taranto",
+      "company": "aaa"
+    },
+    {
+      "source_uid": "5508421367933698081",
+      "destination_uid": "5508421367933698081",
+      "destination_path_first_node_uid": "5337536180861152648",
+      "forward": true,
+      "city": "karakaj",
+      "company": "aluxion"
+    },
+    {
+      "source_uid": "5508421368457986080",
+      "destination_uid": "5508421367933698081",
+      "destination_path_first_node_uid": "5337536180861152648",
+      "forward": false,
+      "city": "tuzla",
+      "company": "jastuk"
+    },
+    {
+      "source_uid": "5508421368457986080",
+      "destination_uid": "5508421368457986080",
+      "destination_path_first_node_uid": "5337536179950980410",
+      "forward": false,
+      "city": "tuzla",
+      "company": "slava"
+    },
+    {
+      "source_uid": "5528777607428571136",
+      "destination_uid": "5528777607428571136",
+      "destination_path_first_node_uid": "5337536268270461150",
+      "forward": false,
+      "city": "podgorica",
+      "company": "fle"
+    },
+    {
+      "source_uid": "5533415036015739159",
+      "destination_uid": "5533415036510667077",
+      "destination_path_first_node_uid": "5533415037693461451",
+      "forward": true,
+      "city": "pecs",
+      "company": "bcp"
+    },
+    {
+      "source_uid": "5533415036510667077",
+      "destination_uid": "5533415036015739159",
+      "destination_path_first_node_uid": "5533415037060121592",
+      "forward": true,
+      "city": "osijek",
+      "company": "slava"
+    },
+    {
+      "source_uid": "5535291058963219012",
+      "destination_uid": "5535291060045349273",
+      "destination_path_first_node_uid": "5535291061974779182",
+      "forward": true,
+      "city": "winsen",
+      "company": "feldbinder"
+    },
+    {
+      "source_uid": "5535291060045349273",
+      "destination_uid": "5535291058963219012",
+      "destination_path_first_node_uid": "5535291060800374262",
+      "forward": true,
+      "city": "bremen",
+      "company": "ai"
+    },
+    {
+      "source_uid": "5535291060892634187",
+      "destination_uid": "5535291061081377826",
+      "destination_path_first_node_uid": "5535291079691501995",
+      "forward": true,
+      "city": "travemunde",
+      "company": "marina"
+    },
+    {
+      "source_uid": "5535291061081377826",
+      "destination_uid": "5535291060892634187",
+      "destination_path_first_node_uid": "5535291078244467307",
+      "forward": true,
+      "city": "rostock",
+      "company": "marina"
+    },
+    {
+      "source_uid": "5535291061685326080",
+      "destination_uid": "5535291060242485505",
+      "destination_path_first_node_uid": "5535291059147824120",
+      "forward": true,
+      "city": "kiel",
+      "company": "lkwlog"
+    },
+    {
+      "source_uid": "5535291062331288131",
+      "destination_uid": "5535291062331288131",
+      "destination_path_first_node_uid": "5535291076851968801",
+      "forward": true,
+      "city": "gedser",
+      "company": "konstnr_wind"
+    },
+    {
+      "source_uid": "556542861814136859",
+      "destination_uid": "556542862846984212",
+      "destination_path_first_node_uid": "556542859280777358",
+      "forward": true,
+      "city": "genova",
+      "company": "aci"
+    },
+    {
+      "source_uid": "5592693351981973504",
+      "destination_uid": "5592690412873777152",
+      "destination_path_first_node_uid": "5585493471169544192",
+      "forward": true,
+      "city": "zagreb",
+      "company": "slava"
+    },
+    {
+      "source_uid": "5592758239362744526",
+      "destination_uid": "5412371262865080321",
+      "destination_path_first_node_uid": "5662510758691340288",
+      "forward": true,
+      "city": "novi_sad",
+      "company": "vesna_mill"
+    },
+    {
+      "source_uid": "5629747357413216944",
+      "destination_uid": "5629747354779194011",
+      "destination_path_first_node_uid": "5629747371095049135",
+      "forward": true,
+      "city": "duisburg",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "5629747357413216944",
+      "destination_uid": "5924582961007624192",
+      "destination_path_first_node_uid": "5710050313892855808",
+      "forward": true,
+      "city": "dortmund",
+      "company": "itcc"
+    },
+    {
+      "source_uid": "5636165343248646145",
+      "destination_uid": "5636163366888407040",
+      "destination_path_first_node_uid": "5337536213836794682",
+      "forward": true,
+      "city": "osijek",
+      "company": "subse"
+    },
+    {
+      "source_uid": "5638809220587392437",
+      "destination_uid": "5638809220587392437",
+      "destination_path_first_node_uid": "5638809257581168610",
+      "forward": false,
+      "city": "zurich",
+      "company": "quarry"
+    },
+    {
+      "source_uid": "5638809236660001850",
+      "destination_uid": "5638809237154937225",
+      "destination_path_first_node_uid": "5638809274203207162",
+      "forward": false,
+      "city": "geneve",
+      "company": "sellplan"
+    },
+    {
+      "source_uid": "5638809236945230005",
+      "destination_uid": "5638809236945230005",
+      "destination_path_first_node_uid": "5638809273871867554",
+      "forward": true,
+      "city": "geneve",
+      "company": "rt_log"
+    },
+    {
+      "source_uid": "5638809237125579535",
+      "destination_uid": "582258860856508440",
+      "destination_path_first_node_uid": "582258860175982761",
+      "forward": true,
+      "city": "torino",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "5638809237154937225",
+      "destination_uid": "5638809236945230005",
+      "destination_path_first_node_uid": "5638809273871867554",
+      "forward": true,
+      "city": "geneve",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "5638809237154937225",
+      "destination_uid": "5638809237154937225",
+      "destination_path_first_node_uid": "5638809274203207162",
+      "forward": false,
+      "city": "geneve",
+      "company": "kathode"
+    },
+    {
+      "source_uid": "5638809237708598776",
+      "destination_uid": "5643484825232932864",
+      "destination_path_first_node_uid": "5638809271367875745",
+      "forward": true,
+      "city": "geneve",
+      "company": "charmey"
+    },
+    {
+      "source_uid": "5638809237733752486",
+      "destination_uid": "5638809237733752486",
+      "destination_path_first_node_uid": "5638809271896341641",
+      "forward": false,
+      "city": "milano",
+      "company": "libellula"
+    },
+    {
+      "source_uid": "5638809237733752486",
+      "destination_uid": "582258860856508440",
+      "destination_path_first_node_uid": "582258860175982761",
+      "forward": true,
+      "city": "torino",
+      "company": "fcp"
+    },
+    {
+      "source_uid": "5638809238161552578",
+      "destination_uid": "5638809236655797065",
+      "destination_path_first_node_uid": "5638809274781995694",
+      "forward": true,
+      "city": "bern",
+      "company": "rt_log"
+    },
+    {
+      "source_uid": "5638809238551623389",
+      "destination_uid": "5638809238727783643",
+      "destination_path_first_node_uid": "5638809274194793625",
+      "forward": true,
+      "city": "zurich",
+      "company": "rt_log"
+    },
+    {
+      "source_uid": "5638809238551623389",
+      "destination_uid": "5638809239008794795",
+      "destination_path_first_node_uid": "5638809273666312486",
+      "forward": true,
+      "city": "zurich",
+      "company": "ns_oil"
+    },
+    {
+      "source_uid": "5638809239193346545",
+      "destination_uid": "5638809236655797065",
+      "destination_path_first_node_uid": "5638809274781995694",
+      "forward": true,
+      "city": "bern",
+      "company": "quarry"
+    },
+    {
+      "source_uid": "5638809255316228936",
+      "destination_uid": "5638809255316228936",
+      "destination_path_first_node_uid": "5638809274337452868",
+      "forward": true,
+      "city": "bern",
+      "company": "tree_et"
+    },
+    {
+      "source_uid": "5667238811678867457",
+      "destination_uid": "5667238811678867457",
+      "destination_path_first_node_uid": "5709978457554616320",
+      "forward": false,
+      "city": "ivalo",
+      "company": "tqg"
+    },
+    {
+      "source_uid": "5687936784948133888",
+      "destination_uid": "5698063717149048832",
+      "destination_path_first_node_uid": "5698042434713681920",
+      "forward": true,
+      "city": "zurich",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "5687982334802722818",
+      "destination_uid": "5687982334802722818",
+      "destination_path_first_node_uid": "5726484556158468099",
+      "forward": false,
+      "city": "jyvaskyla",
+      "company": "renar"
+    },
+    {
+      "source_uid": "5696861296827301889",
+      "destination_uid": "5696861296827301889",
+      "destination_path_first_node_uid": "6289031824748576768",
+      "forward": true,
+      "city": "karesuando",
+      "company": "renar"
+    },
+    {
+      "source_uid": "5698503584420724737",
+      "destination_uid": "5698503584420724737",
+      "destination_path_first_node_uid": "5698427788012290048",
+      "forward": true,
+      "city": "jyvaskyla",
+      "company": "lintukai_hrv"
+    },
+    {
+      "source_uid": "5714347171483156480",
+      "destination_uid": "5714347171483156480",
+      "destination_path_first_node_uid": "5673217560309807827",
+      "forward": false,
+      "city": "x_village",
+      "company": "x_choco"
+    },
+    {
+      "source_uid": "5714347678549344256",
+      "destination_uid": "5714347678549344256",
+      "destination_path_first_node_uid": "5673217561270302905",
+      "forward": false,
+      "city": "x_village",
+      "company": "x_work"
+    },
+    {
+      "source_uid": "5714349038527250432",
+      "destination_uid": "5714349038527250432",
+      "destination_path_first_node_uid": "5673217561450658083",
+      "forward": false,
+      "city": "x_village",
+      "company": "x_mountain"
+    },
+    {
+      "source_uid": "5714442146761277440",
+      "destination_uid": "5714442146761277440",
+      "destination_path_first_node_uid": "6547235550423089155",
+      "forward": false,
+      "city": "skelleftea",
+      "company": "renar"
+    },
+    {
+      "source_uid": "5715966599808352257",
+      "destination_uid": "3305631598964441271",
+      "destination_path_first_node_uid": "3305631596242338269",
+      "forward": true,
+      "city": "edirne",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "5719132417427767297",
+      "destination_uid": "5719132417427767297",
+      "destination_path_first_node_uid": "6026551887361015808",
+      "forward": true,
+      "city": "kuopio",
+      "company": "viljo_paper"
+    },
+    {
+      "source_uid": "5731167391694127104",
+      "destination_uid": "5731167391694127104",
+      "destination_path_first_node_uid": "6226528103339917312",
+      "forward": true,
+      "city": "falun",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "5737039640539430914",
+      "destination_uid": "5737039640539430914",
+      "destination_path_first_node_uid": "5055742672742252546",
+      "forward": true,
+      "city": "kuopio",
+      "company": "wgcc"
+    },
+    {
+      "source_uid": "5778654793404907521",
+      "destination_uid": "5778654793404907521",
+      "destination_path_first_node_uid": "5638809271132995359",
+      "forward": true,
+      "city": "bern",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "5782939717695307776",
+      "destination_uid": "5782939717695307776",
+      "destination_path_first_node_uid": "6703387086676033536",
+      "forward": false,
+      "city": "skelleftea",
+      "company": "byggpro"
+    },
+    {
+      "source_uid": "5791546581771550721",
+      "destination_uid": "5791546581771550721",
+      "destination_path_first_node_uid": "5735172209813422080",
+      "forward": true,
+      "city": "umea",
+      "company": "tqg"
+    },
+    {
+      "source_uid": "580678466597093403",
+      "destination_uid": "580678468305223700",
+      "destination_path_first_node_uid": "580678466166128782",
+      "forward": true,
+      "city": "venezia",
+      "company": "lkwlog"
+    },
+    {
+      "source_uid": "580678468305223700",
+      "destination_uid": "580678466597093403",
+      "destination_path_first_node_uid": "580678468381769817",
+      "forward": true,
+      "city": "verona",
+      "company": "bcp"
+    },
+    {
+      "source_uid": "5809751112343159271",
+      "destination_uid": "5629747356905714526",
+      "destination_path_first_node_uid": "5629747373733277440",
+      "forward": true,
+      "city": "koln",
+      "company": "lkwlog"
+    },
+    {
+      "source_uid": "5809751112343159271",
+      "destination_uid": "5809751102637539723",
+      "destination_path_first_node_uid": "5809751101698017179",
+      "forward": true,
+      "city": "koln",
+      "company": "sellplan"
+    },
+    {
+      "source_uid": "5818519545607880705",
+      "destination_uid": "5818519545607880705",
+      "destination_path_first_node_uid": "6372596106084876288",
+      "forward": true,
+      "city": "alta",
+      "company": "byggpro"
+    },
+    {
+      "source_uid": "582628078468792448",
+      "destination_uid": "5663919969136869948",
+      "destination_path_first_node_uid": "5663919971921888032",
+      "forward": true,
+      "city": "milano",
+      "company": "spinelli"
+    },
+    {
+      "source_uid": "582628078468792448",
+      "destination_uid": "582628077284950107",
+      "destination_path_first_node_uid": "582628079159804219",
+      "forward": true,
+      "city": "milano",
+      "company": "aci"
+    },
+    {
+      "source_uid": "582628078468792448",
+      "destination_uid": "582907195972976758",
+      "destination_path_first_node_uid": "582907197440983346",
+      "forward": true,
+      "city": "milano",
+      "company": "tesore_gust"
+    },
+    {
+      "source_uid": "582917245050355783",
+      "destination_uid": "554045806268973057",
+      "destination_path_first_node_uid": "554036157959438336",
+      "forward": false,
+      "city": "suzzara",
+      "company": "ini"
+    },
+    {
+      "source_uid": "582917245050355783",
+      "destination_uid": "582917247591055469",
+      "destination_path_first_node_uid": "582917246450205002",
+      "forward": true,
+      "city": "verona",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "5830437110188015617",
+      "destination_uid": "5830437110188015617",
+      "destination_path_first_node_uid": "6477469641755852800",
+      "forward": false,
+      "city": "honningsvag",
+      "company": "renar"
+    },
+    {
+      "source_uid": "5839962461990354945",
+      "destination_uid": "5839962461990354945",
+      "destination_path_first_node_uid": "6082674800016293888",
+      "forward": true,
+      "city": "vaxjo",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "5839962461990354945",
+      "destination_uid": "6082718614009479168",
+      "destination_path_first_node_uid": "6082594907131805696",
+      "forward": true,
+      "city": "vaxjo",
+      "company": "nord_sten"
+    },
+    {
+      "source_uid": "585549968184115368",
+      "destination_uid": "540314228563443732",
+      "destination_path_first_node_uid": "540314229891989646",
+      "forward": true,
+      "city": "livorno",
+      "company": "sal"
+    },
+    {
+      "source_uid": "585549968184115368",
+      "destination_uid": "582628078468792448",
+      "destination_path_first_node_uid": "582628077707526382",
+      "forward": true,
+      "city": "genova",
+      "company": "ini"
+    },
+    {
+      "source_uid": "5882487803373355008",
+      "destination_uid": "5882487803373355008",
+      "destination_path_first_node_uid": "5864741004369920000",
+      "forward": true,
+      "city": "falun",
+      "company": "byggpro"
+    },
+    {
+      "source_uid": "5885357614695448577",
+      "destination_uid": "5790509420954779648",
+      "destination_path_first_node_uid": "5790363888772972544",
+      "forward": false,
+      "city": "steinkjer",
+      "company": "konstnr_hs"
+    },
+    {
+      "source_uid": "5885357614695448577",
+      "destination_uid": "6600829119554912257",
+      "destination_path_first_node_uid": "6525279312237559808",
+      "forward": true,
+      "city": "steinkjer",
+      "company": "renar"
+    },
+    {
+      "source_uid": "5885528941732233216",
+      "destination_uid": "5885528941732233216",
+      "destination_path_first_node_uid": "6020246988775227392",
+      "forward": true,
+      "city": "bodo",
+      "company": "freyr"
+    },
+    {
+      "source_uid": "5917795382848389120",
+      "destination_uid": "5724797733323604425",
+      "destination_path_first_node_uid": "5724797735764691213",
+      "forward": true,
+      "city": "lappeenranta",
+      "company": "tqg"
+    },
+    {
+      "source_uid": "5924582961007624192",
+      "destination_uid": "5924582961007624192",
+      "destination_path_first_node_uid": "5710050313892855808",
+      "forward": true,
+      "city": "duisburg",
+      "company": "kaarfor"
+    },
+    {
+      "source_uid": "5962819233380713249",
+      "destination_uid": "5962819239831552802",
+      "destination_path_first_node_uid": "5962819262564701856",
+      "forward": true,
+      "city": "thessaloniki",
+      "company": "sanbuild_cem"
+    },
+    {
+      "source_uid": "5962819234899086933",
+      "destination_uid": "6184895170624028672",
+      "destination_path_first_node_uid": "5962819255937706328",
+      "forward": true,
+      "city": "thessaloniki",
+      "company": "lefko"
+    },
+    {
+      "source_uid": "5962819235981217445",
+      "destination_uid": "6259196163134259201",
+      "destination_path_first_node_uid": "5962819256298416330",
+      "forward": false,
+      "city": "kavala",
+      "company": "syschema"
+    },
+    {
+      "source_uid": "5962819235981217445",
+      "destination_uid": "6259196304759128065",
+      "destination_path_first_node_uid": "5962819274979835257",
+      "forward": false,
+      "city": "kavala",
+      "company": "rock_eater"
+    },
+    {
+      "source_uid": "5962819237902208199",
+      "destination_uid": "6032538468455809026",
+      "destination_path_first_node_uid": "5962819255073689468",
+      "forward": true,
+      "city": "chios",
+      "company": "icaria"
+    },
+    {
+      "source_uid": "5962819239957378513",
+      "destination_uid": "5962819257657332269",
+      "destination_path_first_node_uid": "5962819282563143352",
+      "forward": true,
+      "city": "rhodes",
+      "company": "marina"
+    },
+    {
+      "source_uid": "5962819240771098982",
+      "destination_uid": "5962819240771098982",
+      "destination_path_first_node_uid": "5962819266842917120",
+      "forward": false,
+      "city": "patras",
+      "company": "low_field"
+    },
+    {
+      "source_uid": "5962819241131777020",
+      "destination_uid": "5962819241131777020",
+      "destination_path_first_node_uid": "5962819281204205558",
+      "forward": false,
+      "city": "chania",
+      "company": "icaria"
+    },
+    {
+      "source_uid": "5962819245745539092",
+      "destination_uid": "5962819245745539092",
+      "destination_path_first_node_uid": "5980169967556362240",
+      "forward": false,
+      "city": "rhodes",
+      "company": "icaria"
+    },
+    {
+      "source_uid": "5962819246802480947",
+      "destination_uid": "5962819246802480947",
+      "destination_path_first_node_uid": "5962819250241863349",
+      "forward": true,
+      "city": "argostoli",
+      "company": "medas"
+    },
+    {
+      "source_uid": "5962819246802480947",
+      "destination_uid": "6214584458181672961",
+      "destination_path_first_node_uid": "5996782701105184771",
+      "forward": false,
+      "city": "argostoli",
+      "company": "artemia"
+    },
+    {
+      "source_uid": "5962819248052424269",
+      "destination_uid": "6102081021475880960",
+      "destination_path_first_node_uid": "5962819257732868057",
+      "forward": true,
+      "city": "ioannina",
+      "company": "brawen"
+    },
+    {
+      "source_uid": "5962819253941190087",
+      "destination_uid": "5962819239001082655",
+      "destination_path_first_node_uid": "5962819280658945150",
+      "forward": true,
+      "city": "thessaloniki",
+      "company": "medas"
+    },
+    {
+      "source_uid": "5962819258982728913",
+      "destination_uid": "5962819258982728913",
+      "destination_path_first_node_uid": "5962819280172389053",
+      "forward": true,
+      "city": "kavala",
+      "company": "villco_mkt"
+    },
+    {
+      "source_uid": "5962819260366858215",
+      "destination_uid": "5962819260366858215",
+      "destination_path_first_node_uid": "5962819263109957010",
+      "forward": true,
+      "city": "athens",
+      "company": "medas"
+    },
+    {
+      "source_uid": "5962819265945279599",
+      "destination_uid": "5962819265945279599",
+      "destination_path_first_node_uid": "5962819276548517634",
+      "forward": false,
+      "city": "kavala",
+      "company": "icaria"
+    },
+    {
+      "source_uid": "5976025862437863425",
+      "destination_uid": "5976025862437863425",
+      "destination_path_first_node_uid": "5962819251969883651",
+      "forward": false,
+      "city": "patras",
+      "company": "dimitriou"
+    },
+    {
+      "source_uid": "5998361329094623233",
+      "destination_uid": "5998362155993268224",
+      "destination_path_first_node_uid": "5962819274174513580",
+      "forward": true,
+      "city": "thessaloniki",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "6001391339175936002",
+      "destination_uid": "6001391339175936002",
+      "destination_path_first_node_uid": "5962819267102935878",
+      "forward": false,
+      "city": "lamia",
+      "company": "brawen"
+    },
+    {
+      "source_uid": "6007115825584013313",
+      "destination_uid": "6007115825584013313",
+      "destination_path_first_node_uid": "5966894857159049216",
+      "forward": false,
+      "city": "mo_i_rana",
+      "company": "renor"
+    },
+    {
+      "source_uid": "6007438752542883842",
+      "destination_uid": "6007440854937763840",
+      "destination_path_first_node_uid": "5999618831205269504",
+      "forward": true,
+      "city": "kalamata",
+      "company": "lefko"
+    },
+    {
+      "source_uid": "6017758803297763329",
+      "destination_uid": "6609828321270169600",
+      "destination_path_first_node_uid": "6046827954586714114",
+      "forward": true,
+      "city": "oslo",
+      "company": "renar"
+    },
+    {
+      "source_uid": "6031996658848694273",
+      "destination_uid": "6031996658848694273",
+      "destination_path_first_node_uid": "6017756033244790786",
+      "forward": false,
+      "city": "lillehammer",
+      "company": "freyr"
+    },
+    {
+      "source_uid": "6032001054689001474",
+      "destination_uid": "6032001054689001474",
+      "destination_path_first_node_uid": "6008550567033765890",
+      "forward": true,
+      "city": "dombas",
+      "company": "renar"
+    },
+    {
+      "source_uid": "6032538468455809026",
+      "destination_uid": "6032538468455809026",
+      "destination_path_first_node_uid": "5962819255073689468",
+      "forward": true,
+      "city": "mitilini",
+      "company": "icaria"
+    },
+    {
+      "source_uid": "6073989129435807744",
+      "destination_uid": "6073989129435807744",
+      "destination_path_first_node_uid": "6073699671348019200",
+      "forward": true,
+      "city": "larissa",
+      "company": "villco_mkt"
+    },
+    {
+      "source_uid": "6078602064190701569",
+      "destination_uid": "6078602064190701569",
+      "destination_path_first_node_uid": "6452239367978090496",
+      "forward": true,
+      "city": "borlange",
+      "company": "bjork"
+    },
+    {
+      "source_uid": "6081257392240721920",
+      "destination_uid": "6081257392240721920",
+      "destination_path_first_node_uid": "6081199398572392448",
+      "forward": true,
+      "city": "alesund",
+      "company": "gnt"
+    },
+    {
+      "source_uid": "6082718614009479168",
+      "destination_uid": "6082718614009479168",
+      "destination_path_first_node_uid": "6082594907131805696",
+      "forward": true,
+      "city": "malmo",
+      "company": "ns_chem"
+    },
+    {
+      "source_uid": "6091814553099698176",
+      "destination_uid": "6091814553099698176",
+      "destination_path_first_node_uid": "6091601890478391296",
+      "forward": true,
+      "city": "kiruna",
+      "company": "renor"
+    },
+    {
+      "source_uid": "6099004572872933376",
+      "destination_uid": "3068081387724407975",
+      "destination_path_first_node_uid": "3068081389817367688",
+      "forward": false,
+      "city": "tekirdag",
+      "company": "rimaf"
+    },
+    {
+      "source_uid": "6109445661322313728",
+      "destination_uid": "6109445661322313728",
+      "destination_path_first_node_uid": "5812686113518845954",
+      "forward": false,
+      "city": "sundsvall",
+      "company": "wgcc"
+    },
+    {
+      "source_uid": "6110881122614184248",
+      "destination_uid": "6110881122614184248",
+      "destination_path_first_node_uid": "6110881121154578294",
+      "forward": true,
+      "city": "kassel",
+      "company": "ai"
+    },
+    {
+      "source_uid": "6110924618637181320",
+      "destination_uid": "6110924618637181320",
+      "destination_path_first_node_uid": "6110924634600709717",
+      "forward": false,
+      "city": "osnabruck",
+      "company": "lkwlog"
+    },
+    {
+      "source_uid": "6110924618637181320",
+      "destination_uid": "6110924632662934299",
+      "destination_path_first_node_uid": "6110924618410696744",
+      "forward": false,
+      "city": "osnabruck",
+      "company": "itcc"
+    },
+    {
+      "source_uid": "6110924632662934299",
+      "destination_uid": "2839301243875950642",
+      "destination_path_first_node_uid": "2839301246900043914",
+      "forward": true,
+      "city": "werlte",
+      "company": "krone"
+    },
+    {
+      "source_uid": "6110924632662934299",
+      "destination_uid": "6110924632662934299",
+      "destination_path_first_node_uid": "6110924618410696744",
+      "forward": false,
+      "city": "osnabruck",
+      "company": "euroacres"
+    },
+    {
+      "source_uid": "6121188437477425154",
+      "destination_uid": "6121188437477425154",
+      "destination_path_first_node_uid": "5704285777363599362",
+      "forward": false,
+      "city": "kajaani",
+      "company": "renor"
+    },
+    {
+      "source_uid": "6167157930522247169",
+      "destination_uid": "6167157930522247169",
+      "destination_path_first_node_uid": "6152792403779715074",
+      "forward": false,
+      "city": "bergen",
+      "company": "gnt"
+    },
+    {
+      "source_uid": "6184895170624028672",
+      "destination_uid": "5337536127576758938",
+      "destination_path_first_node_uid": "5337536180219420522",
+      "forward": true,
+      "city": "bitola",
+      "company": "subse"
+    },
+    {
+      "source_uid": "6184895170624028672",
+      "destination_uid": "5962819245133188697",
+      "destination_path_first_node_uid": "5962819269569197879",
+      "forward": true,
+      "city": "bitola",
+      "company": "rock_eater"
+    },
+    {
+      "source_uid": "6186632974943715329",
+      "destination_uid": "6186632974943715329",
+      "destination_path_first_node_uid": "139119943904330060",
+      "forward": true,
+      "city": "karlstad",
+      "company": "tqg"
+    },
+    {
+      "source_uid": "6186870230445654308",
+      "destination_uid": "6186870234740621442",
+      "destination_path_first_node_uid": "6186870232198873820",
+      "forward": true,
+      "city": "odense",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "6206276441132957696",
+      "destination_uid": "6206276441132957696",
+      "destination_path_first_node_uid": "5962819272010252800",
+      "forward": true,
+      "city": "trikala",
+      "company": "lefko"
+    },
+    {
+      "source_uid": "6214584458181672961",
+      "destination_uid": "6214584458181672961",
+      "destination_path_first_node_uid": "5996782701105184771",
+      "forward": true,
+      "city": "argostoli",
+      "company": "icaria"
+    },
+    {
+      "source_uid": "6233932382013227009",
+      "destination_uid": "6007438752542883842",
+      "destination_path_first_node_uid": "5996680486951059459",
+      "forward": true,
+      "city": "athens",
+      "company": "cnp"
+    },
+    {
+      "source_uid": "6235600561849171969",
+      "destination_uid": "6235600561849171969",
+      "destination_path_first_node_uid": "5962819261138632544",
+      "forward": true,
+      "city": "chania",
+      "company": "artemia"
+    },
+    {
+      "source_uid": "6254968403035160576",
+      "destination_uid": "6254968403035160576",
+      "destination_path_first_node_uid": "5962819252003434131",
+      "forward": true,
+      "city": "chios",
+      "company": "artemia"
+    },
+    {
+      "source_uid": "6278605657501335553",
+      "destination_uid": "6278605657501335553",
+      "destination_path_first_node_uid": "5962819253496627921",
+      "forward": true,
+      "city": "patras",
+      "company": "fallow"
+    },
+    {
+      "source_uid": "6282847122397003811",
+      "destination_uid": "3829402258383044684",
+      "destination_path_first_node_uid": "3829402259733610678",
+      "forward": true,
+      "city": "munchen",
+      "company": "kaarfor"
+    },
+    {
+      "source_uid": "6282847122397003811",
+      "destination_uid": "6282847122397003811",
+      "destination_path_first_node_uid": "6282847113479913604",
+      "forward": false,
+      "city": "munchen",
+      "company": "steinbr_str"
+    },
+    {
+      "source_uid": "6282991558112269895",
+      "destination_uid": "6282991562482734645",
+      "destination_path_first_node_uid": "6282991582556675988",
+      "forward": true,
+      "city": "berlin",
+      "company": "dfh"
+    },
+    {
+      "source_uid": "6282991560268155544",
+      "destination_uid": "6282991564714117706",
+      "destination_path_first_node_uid": "6282991581172575098",
+      "forward": true,
+      "city": "berlin",
+      "company": "fcp"
+    },
+    {
+      "source_uid": "6282991566400227345",
+      "destination_uid": "6282991567155202107",
+      "destination_path_first_node_uid": "6282991589569570817",
+      "forward": true,
+      "city": "dresden",
+      "company": "dfh"
+    },
+    {
+      "source_uid": "6328387655902756886",
+      "destination_uid": "6716789758460297216",
+      "destination_path_first_node_uid": "6328043390584553475",
+      "forward": false,
+      "city": "kalmar",
+      "company": "nord_sten"
+    },
+    {
+      "source_uid": "6364789478936281089",
+      "destination_uid": "6364789478936281089",
+      "destination_path_first_node_uid": "6363421259944165376",
+      "forward": true,
+      "city": "rovaniemi",
+      "company": "lintukainen"
+    },
+    {
+      "source_uid": "6385525712506454017",
+      "destination_uid": "6385525712506454017",
+      "destination_path_first_node_uid": "5055729633687109634",
+      "forward": false,
+      "city": "vaasa",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "6403433367581229057",
+      "destination_uid": "6403433367581229057",
+      "destination_path_first_node_uid": "6051464833215234051",
+      "forward": false,
+      "city": "bodo",
+      "company": "fle"
+    },
+    {
+      "source_uid": "6421751063418568705",
+      "destination_uid": "6421751420882321408",
+      "destination_path_first_node_uid": "6412301459807600640",
+      "forward": true,
+      "city": "vaxjo",
+      "company": "bjork"
+    },
+    {
+      "source_uid": "6431871132556591105",
+      "destination_uid": "6213405222163054592",
+      "destination_path_first_node_uid": "6591906898550390789",
+      "forward": true,
+      "city": "tornio",
+      "company": "mjolnir_min"
+    },
+    {
+      "source_uid": "6431871132556591105",
+      "destination_uid": "6474623298937290753",
+      "destination_path_first_node_uid": "6358739785942827008",
+      "forward": true,
+      "city": "tornio",
+      "company": "renar"
+    },
+    {
+      "source_uid": "6437523939043901440",
+      "destination_uid": "6186870234740621442",
+      "destination_path_first_node_uid": "6186870232198873820",
+      "forward": true,
+      "city": "aarhus",
+      "company": "tqg"
+    },
+    {
+      "source_uid": "6437523939043901440",
+      "destination_uid": "6437523939043901440",
+      "destination_path_first_node_uid": "6421443827095502848",
+      "forward": true,
+      "city": "aarhus",
+      "company": "drekkar"
+    },
+    {
+      "source_uid": "6464099527445774337",
+      "destination_uid": "6464099527445774337",
+      "destination_path_first_node_uid": "5829066589280075778",
+      "forward": true,
+      "city": "gavle",
+      "company": "skog_paper"
+    },
+    {
+      "source_uid": "6474623298937290753",
+      "destination_uid": "6474623298937290753",
+      "destination_path_first_node_uid": "6358739785942827008",
+      "forward": true,
+      "city": "lulea",
+      "company": "wgcc"
+    },
+    {
+      "source_uid": "6479167212480299009",
+      "destination_uid": "6479167212480299009",
+      "destination_path_first_node_uid": "5984848405132935171",
+      "forward": true,
+      "city": "ivalo",
+      "company": "byggpro"
+    },
+    {
+      "source_uid": "6519124223899140625",
+      "destination_uid": "6519124229972492888",
+      "destination_path_first_node_uid": "6546050282120282112",
+      "forward": true,
+      "city": "orebro",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "6519124223899140625",
+      "destination_uid": "6716789758460297216",
+      "destination_path_first_node_uid": "6328043390584553475",
+      "forward": false,
+      "city": "linkoping",
+      "company": "nord_sten"
+    },
+    {
+      "source_uid": "6519124228563206760",
+      "destination_uid": "6464099527445774337",
+      "destination_path_first_node_uid": "5829066589280075778",
+      "forward": true,
+      "city": "uppsala",
+      "company": "drekkar"
+    },
+    {
+      "source_uid": "6519124229972492888",
+      "destination_uid": "6464099527445774337",
+      "destination_path_first_node_uid": "5829066589280075778",
+      "forward": true,
+      "city": "uppsala",
+      "company": "gnt"
+    },
+    {
+      "source_uid": "6519124229972492888",
+      "destination_uid": "6519124220216541759",
+      "destination_path_first_node_uid": "6519124231415333933",
+      "forward": true,
+      "city": "vasteraas",
+      "company": "renar"
+    },
+    {
+      "source_uid": "6519256252521251391",
+      "destination_uid": "6519256247882351192",
+      "destination_path_first_node_uid": "6541465246440095745",
+      "forward": true,
+      "city": "goteborg",
+      "company": "vpc"
+    },
+    {
+      "source_uid": "6535517316102815745",
+      "destination_uid": "4696346527391744321",
+      "destination_path_first_node_uid": "4696307478106932011",
+      "forward": true,
+      "city": "kouvola",
+      "company": "viljo_paper"
+    },
+    {
+      "source_uid": "6535517316102815745",
+      "destination_uid": "6535517316102815745",
+      "destination_path_first_node_uid": "5895637767859208192",
+      "forward": true,
+      "city": "kouvola",
+      "company": "nch"
+    },
+    {
+      "source_uid": "6551644290796945409",
+      "destination_uid": "6551644290796945409",
+      "destination_path_first_node_uid": "5837811319619387395",
+      "forward": true,
+      "city": "arvidsjaur",
+      "company": "mjolnir_min"
+    },
+    {
+      "source_uid": "6551981454698741761",
+      "destination_uid": "6464099527445774337",
+      "destination_path_first_node_uid": "5829066589280075778",
+      "forward": true,
+      "city": "gavle",
+      "company": "renor"
+    },
+    {
+      "source_uid": "6551981454698741761",
+      "destination_uid": "6551979879091666945",
+      "destination_path_first_node_uid": "6722220869522685952",
+      "forward": true,
+      "city": "gavle",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "6561934546148327425",
+      "destination_uid": "6561934546148327425",
+      "destination_path_first_node_uid": "6796817865640902656",
+      "forward": true,
+      "city": "tromso",
+      "company": "fle"
+    },
+    {
+      "source_uid": "6564938760975745658",
+      "destination_uid": "6519256247882351192",
+      "destination_path_first_node_uid": "6541465246440095745",
+      "forward": true,
+      "city": "goteborg",
+      "company": "volvo_fac"
+    },
+    {
+      "source_uid": "6564938760975745658",
+      "destination_uid": "6564938766830993813",
+      "destination_path_first_node_uid": "6564938758408831968",
+      "forward": true,
+      "city": "goteborg",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "6564938760975745658",
+      "destination_uid": "6629166957386661889",
+      "destination_path_first_node_uid": "6615334824811364352",
+      "forward": true,
+      "city": "goteborg",
+      "company": "agronord"
+    },
+    {
+      "source_uid": "6564938761286123975",
+      "destination_uid": "6564938757284757855",
+      "destination_path_first_node_uid": "6564938758610158376",
+      "forward": true,
+      "city": "jonkoping",
+      "company": "freyr"
+    },
+    {
+      "source_uid": "6565002806764699915",
+      "destination_uid": "6565002803224707139",
+      "destination_path_first_node_uid": "6565002805388968777",
+      "forward": true,
+      "city": "helsingborg",
+      "company": "primel"
+    },
+    {
+      "source_uid": "6565002807259627905",
+      "destination_uid": "6565002803224707139",
+      "destination_path_first_node_uid": "6565002805388968777",
+      "forward": true,
+      "city": "helsingborg",
+      "company": "gnt"
+    },
+    {
+      "source_uid": "6565002808132042891",
+      "destination_uid": "6565002806764699915",
+      "destination_path_first_node_uid": "6565002809851708414",
+      "forward": true,
+      "city": "malmo",
+      "company": "norrsken"
+    },
+    {
+      "source_uid": "6599249461437726720",
+      "destination_uid": "6599249461437726720",
+      "destination_path_first_node_uid": "5626958427520499712",
+      "forward": true,
+      "city": "kokkola",
+      "company": "wgcc"
+    },
+    {
+      "source_uid": "6600829119554912257",
+      "destination_uid": "6600829119554912257",
+      "destination_path_first_node_uid": "6525279312237559808",
+      "forward": true,
+      "city": "trondheim",
+      "company": "ms_stein"
+    },
+    {
+      "source_uid": "66022037254373402",
+      "destination_uid": "66022037254373402",
+      "destination_path_first_node_uid": "66023249795153960",
+      "forward": true,
+      "city": "swansea",
+      "company": "posped"
+    },
+    {
+      "source_uid": "6609828321270169600",
+      "destination_uid": "6017758803297763329",
+      "destination_path_first_node_uid": "6504390512594911232",
+      "forward": true,
+      "city": "hamar",
+      "company": "nofeba"
+    },
+    {
+      "source_uid": "6620166039158128641",
+      "destination_uid": "6620166039158128641",
+      "destination_path_first_node_uid": "6069273897669296130",
+      "forward": true,
+      "city": "andenes",
+      "company": "renar"
+    },
+    {
+      "source_uid": "6620186511867641858",
+      "destination_uid": "6620186511867641858",
+      "destination_path_first_node_uid": "6240114658676047872",
+      "forward": true,
+      "city": "kristiansund",
+      "company": "fle"
+    },
+    {
+      "source_uid": "6629166957386661889",
+      "destination_uid": "270862723543597057",
+      "destination_path_first_node_uid": "6611249030903562242",
+      "forward": false,
+      "city": "oslo",
+      "company": "sag_tre"
+    },
+    {
+      "source_uid": "6632221626356400129",
+      "destination_uid": "6632221626356400129",
+      "destination_path_first_node_uid": "5976178985731293184",
+      "forward": false,
+      "city": "ostersund",
+      "company": "tqg"
+    },
+    {
+      "source_uid": "6660015311459057665",
+      "destination_uid": "6660015311459057665",
+      "destination_path_first_node_uid": "5895704715561271296",
+      "forward": true,
+      "city": "lahti",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "6660179774790500352",
+      "destination_uid": "6660179774790500352",
+      "destination_path_first_node_uid": "5428147739976335360",
+      "forward": false,
+      "city": "narvik",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "6661820256013385728",
+      "destination_uid": "6661820256013385728",
+      "destination_path_first_node_uid": "5679093160873623554",
+      "forward": false,
+      "city": "kuusamo",
+      "company": "lintukai_hrv"
+    },
+    {
+      "source_uid": "6671975819036721154",
+      "destination_uid": "6671975819036721154",
+      "destination_path_first_node_uid": "6468931308962709504",
+      "forward": true,
+      "city": "joensuu",
+      "company": "freyr"
+    },
+    {
+      "source_uid": "6672123257756188674",
+      "destination_uid": "6672123257756188674",
+      "destination_path_first_node_uid": "5916244641159577602",
+      "forward": true,
+      "city": "mikkeli",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "6673714622418255873",
+      "destination_uid": "6673714622418255873",
+      "destination_path_first_node_uid": "5758008671184486400",
+      "forward": true,
+      "city": "kajaani",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "6685512025988136962",
+      "destination_uid": "6685512025988136962",
+      "destination_path_first_node_uid": "6718216976850616320",
+      "forward": true,
+      "city": "svolvaer",
+      "company": "gnt"
+    },
+    {
+      "source_uid": "6716789758460297216",
+      "destination_uid": "6328387655902756886",
+      "destination_path_first_node_uid": "6328387651448406301",
+      "forward": true,
+      "city": "stockholm",
+      "company": "bhv"
+    },
+    {
+      "source_uid": "6716789758460297216",
+      "destination_uid": "6519118540835324520",
+      "destination_path_first_node_uid": "6519118544375317426",
+      "forward": true,
+      "city": "sodertalje",
+      "company": "scania_fac"
+    },
+    {
+      "source_uid": "6746160871982956544",
+      "destination_uid": "6746160871982956544",
+      "destination_path_first_node_uid": "6746058653371924480",
+      "forward": false,
+      "city": "oulu",
+      "company": "wgcc"
+    },
+    {
+      "source_uid": "72747909040439327",
+      "destination_uid": "72747909040439327",
+      "destination_path_first_node_uid": "72747907275685920",
+      "forward": false,
+      "city": "groningen",
+      "company": "euroacres"
+    }
+  ]
+}

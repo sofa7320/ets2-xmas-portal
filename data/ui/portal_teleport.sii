@@ -1,0 +1,89 @@
+SiiNunit
+{
+ui_blend_window : _nameless.0173f5c50 {
+ blend_x_shift: 0
+ blend_y_shift: 0
+ window_handler: _nameless.0173f6180
+ clip_children: false
+ keep_aspect: center
+ user_string_data: ""
+ first_direction_focus_id: 0
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless._.text_box
+ my_children[1]: _nameless._.obscurer
+ coords_l: 0
+ coords_r: 1440
+ coords_t: 900
+ coords_b: 0
+ area_l: 0
+ area_r: 1440
+ area_t: 900
+ area_b: 0
+ id: 0
+ layer: 0
+ tab: -1
+ pointer: -1
+ my_parent: null
+}
+
+portal_teleport_hdl : _nameless.0173f6180 {
+ window_link: _nameless.0173f5c50
+}
+
+ui::group : _nameless._.text_box {
+ fitting: true
+ my_children: 1
+ my_children[0]: _nameless._.text
+ coords_l: 418
+ coords_r: 1015
+ coords_t: 562
+ coords_b: 388
+ area_l: 418
+ area_r: 1015
+ area_t: 562
+ area_b: 388
+ id: 100
+ layer: 1
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.0173f5c50
+}
+
+ui::text_common : _nameless._.text {
+ value: "@@portal_pml@@"
+ look_template: txt.normal.center
+ text: ""
+ coords_l: 418
+ coords_r: 1015
+ coords_t: 562
+ coords_b: 388
+ area_l: &c3d5587a
+ area_r: &c3d5587a
+ area_t: &430cfcfc
+ area_b: &430cfcfc
+ id: 0
+ layer: 2
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.text_box
+}
+
+ui_fullscreen : _nameless._.obscurer {
+ texture: ""
+ coords_l: 0
+ coords_r: 1440
+ coords_t: 900
+ coords_b: 0
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 110
+ layer: 0
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.0173f5c50
+}
+
+}
