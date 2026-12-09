@@ -204,8 +204,9 @@ mod tests {
     use crate::archive::ZipArchive;
     use std::path::PathBuf;
 
+    /// 可选的 SII 探针缓存目录：由环境变量 `ETS2_TEST_SII_PROBE_DIR` 指定。
     fn probe_text(name: &str) -> Option<String> {
-        let dir = PathBuf::from(r"D:\Files\dsh work\ETS2-Xmas-Portal\ets2_xmas_portal\target\sii-probe");
+        let dir = PathBuf::from(std::env::var_os("ETS2_TEST_SII_PROBE_DIR")?);
         let file = match name {
             "portals" => dir.join("def_europe.wotr_portals.sii"),
             "company" => dir.join("def_europe.wotr_company_portals.sii"),
@@ -214,8 +215,9 @@ mod tests {
         std::fs::read_to_string(file).ok()
     }
 
+    /// 可选的圣诞地图 mod zip：由环境变量 `ETS2_TEST_MOD_ZIP` 指定。
     fn mod_zip() -> Option<PathBuf> {
-        let path = PathBuf::from(r"D:\Files\dsh work\ETS2-Xmas-Portal\欧卡圣诞节地图.zip");
+        let path = PathBuf::from(std::env::var_os("ETS2_TEST_MOD_ZIP")?);
         if path.exists() {
             Some(path)
         } else {
@@ -235,8 +237,17 @@ mod tests {
 
     #[test]
     fn parses_real_portal_and_company_files() {
-        let portals = load("def/europe.wotr_portals.sii", "portals").expect("portals file");
-        let company = load("def/europe.wotr_company_portals.sii", "company").expect("company file");
+        // 真实数据只在真机取证环境里可得：缺探针缓存与 mod zip 时明确跳过，
+        // 而不是让纯净环境里的 clone 直接失败。
+        let (Some(portals), Some(company)) = (
+            load("def/europe.wotr_portals.sii", "portals"),
+            load("def/europe.wotr_company_portals.sii", "company"),
+        ) else {
+            eprintln!(
+                "skip: real portal files not available (set ETS2_TEST_SII_PROBE_DIR or ETS2_TEST_MOD_ZIP)"
+            );
+            return;
+        };
 
         let defs = PortalDefRegistry::from_blocks(&sii::parse_sii(&portals));
         assert!(!defs.is_empty(), "portal_def registry should be non-empty");

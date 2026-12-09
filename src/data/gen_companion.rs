@@ -221,8 +221,9 @@ mod tests {
     use std::collections::BTreeMap;
     use std::path::PathBuf;
 
+    /// 可选的圣诞地图 mod zip：由环境变量 `ETS2_TEST_MOD_ZIP` 指定。
     fn mod_zip() -> Option<PathBuf> {
-        let path = PathBuf::from(r"D:\Files\dsh work\ETS2-Xmas-Portal\欧卡圣诞节地图(正式版第二次清理).zip");
+        let path = PathBuf::from(std::env::var_os("ETS2_TEST_MOD_ZIP")?);
         if path.exists() {
             Some(path)
         } else {

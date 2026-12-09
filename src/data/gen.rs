@@ -138,8 +138,9 @@ mod tests {
     use super::*;
     use std::path::PathBuf;
 
+    /// 可选的圣诞地图 mod zip：由环境变量 `ETS2_TEST_MOD_ZIP` 指定。
     fn mod_zip() -> Option<PathBuf> {
-        let path = PathBuf::from(r"D:\Files\dsh work\ETS2-Xmas-Portal\欧卡圣诞节地图.zip");
+        let path = PathBuf::from(std::env::var_os("ETS2_TEST_MOD_ZIP")?);
         if path.exists() {
             Some(path)
         } else {
@@ -147,10 +148,13 @@ mod tests {
         }
     }
 
+    /// 可选的 1.57 `portal_teleport.sii` 取证副本：由环境变量
+    /// `ETS2_TEST_UI_TELEPORT_SII` 指定；缺省时退回编译期嵌入的同一份字节。
     fn ui_bytes() -> Vec<u8> {
-        // 1.57 原版 portal_teleport.sii（1500 B）的取证副本。
-        std::fs::read(r"D:\Files\dsh work\ETS2-Xmas-Portal\tools\hashfs-dump\out\157-portal_teleport.sii")
-            .unwrap_or_else(|_| b"SiiNunit\n{\n}\n".to_vec())
+        std::env::var_os("ETS2_TEST_UI_TELEPORT_SII")
+            .map(PathBuf::from)
+            .and_then(|path| std::fs::read(path).ok())
+            .unwrap_or_else(|| crate::portal::ui::EMBEDDED_PORTAL_TELEPORT.to_vec())
     }
 
     #[test]

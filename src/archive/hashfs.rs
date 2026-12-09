@@ -342,10 +342,10 @@ mod tests {
     use super::*;
     use std::path::PathBuf;
 
+    /// 可选的游戏安装目录：由环境变量 `ETS2_TEST_GAME_DIR` 指定。
     fn game_archive(name: &str) -> Option<PathBuf> {
-        let path = PathBuf::from(format!(
-            r"E:\SteamLibrary\steamapps\common\Euro Truck Simulator 2\{name}"
-        ));
+        let root = PathBuf::from(std::env::var_os("ETS2_TEST_GAME_DIR")?);
+        let path = root.join(name);
         if path.exists() {
             Some(path)
         } else {

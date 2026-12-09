@@ -40,10 +40,10 @@ mod tests {
 
     #[test]
     fn data_dir_below_appends_plugin_and_data_segments() {
-        let module_dir = Path::new(r"E:\Games\ETS2\bin\win_x64\plugins");
+        let module_dir = Path::new(r"X:\games\ETS2\bin\win_x64\plugins");
         assert_eq!(
             data_dir_below(module_dir),
-            PathBuf::from(r"E:\Games\ETS2\bin\win_x64\plugins\ets2_xmas_portal\data")
+            PathBuf::from(r"X:\games\ETS2\bin\win_x64\plugins\ets2_xmas_portal\data")
         );
     }
 

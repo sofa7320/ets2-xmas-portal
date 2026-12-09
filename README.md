@@ -45,14 +45,17 @@ Euro Truck Simulator 2 圣诞地图（Winterland）**传送门**插件：开车�
 
 ```powershell
 # 只装插件（DLL + 数据）
-.\dist\install.ps1 -GameDir "E:\SteamLibrary\steamapps\common\Euro Truck Simulator 2"
+.\dist\install.ps1 -GameDir "<游戏安装目录>"
 
 # 同时把伴随 mod 装进 mod 目录
 .\dist\install.ps1 `
-    -GameDir "E:\SteamLibrary\steamapps\common\Euro Truck Simulator 2" `
+    -GameDir "<游戏安装目录>" `
     -ModDir  "$env:USERPROFILE\Documents\Euro Truck Simulator 2\mod" `
     -Companion
 ```
+
+`<游戏安装目录>` 指 ETS2 的安装根目录（Steam 库下 `steamapps\common\Euro Truck
+Simulator 2`），脚本会在其下找 `bin\win_x64\plugins`。
 
 先看一眼会做什么、不真写文件：
 

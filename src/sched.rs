@@ -283,13 +283,13 @@ mod tests {
 
     #[test]
     fn exec_context_reads_max_parallel_one() {
-        // 真实的 exec/context.json 应记录 max_parallel=1。
-        let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
-            .join("..")
-            .join(".kaze")
-            .join("ets2-xmas-portal-plugin")
-            .join("exec")
-            .join("context.json");
+        // 真实的 exec/context.json 应记录 max_parallel=1；该文件只存在于构建工作区，
+        // 由环境变量 `ETS2_TEST_EXEC_CONTEXT` 指定，仓库里不带它。
+        let Some(path) = std::env::var_os("ETS2_TEST_EXEC_CONTEXT").map(std::path::PathBuf::from)
+        else {
+            eprintln!("skip: ETS2_TEST_EXEC_CONTEXT not set");
+            return;
+        };
         if !path.exists() {
             eprintln!("skip: exec/context.json not present at {}", path.display());
             return;

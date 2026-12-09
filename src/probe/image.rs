@@ -275,10 +275,10 @@ mod tests {
     use super::*;
     use std::path::PathBuf;
 
+    /// 可选的 `eurotrucks2.exe`：由环境变量 `ETS2_TEST_GAME_DIR` 指定其所在游戏目录。
     fn eurotrucks2() -> Option<PathBuf> {
-        let path = PathBuf::from(
-            r"E:\SteamLibrary\steamapps\common\Euro Truck Simulator 2\bin\win_x64\eurotrucks2.exe",
-        );
+        let root = PathBuf::from(std::env::var_os("ETS2_TEST_GAME_DIR")?);
+        let path = root.join("bin").join("win_x64").join("eurotrucks2.exe");
         if path.exists() {
             Some(path)
         } else {

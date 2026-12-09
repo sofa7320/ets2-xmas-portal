@@ -5,10 +5,10 @@
 //!
 //! # ABI 来源（不猜结构体布局）
 //!
-//! 结构体与函数签名逐项对齐 SCS SDK 头文件，头文件取自工作区已缓存的
-//! `D:\Files\dsh work\ETS2-Custom-Cargos\target\scs-sdk\include\`（该缓存源自
+//! 结构体与函数签名逐项对齐 SCS SDK 头文件（本地构建时缓存于工作区，不参与构建），
+//! 该缓存源自
 //! <https://github.com/RenCloud/scs-sdk-plugin> 的 `scs_sdk/include/`，即 SCS 官方
-//! SDK 的插件实现），只作对齐参考、不参与构建：
+//! SDK 的插件实现，只作对齐参考、不参与构建：
 //!
 //! * `scssdk.h`
 //!   - `scs_result_t = scs_s32_t`；`SCS_RESULT_ok=0`、`SCS_RESULT_unsupported=-1`、
@@ -1135,17 +1135,17 @@ mod tests {
     fn parses_homedir_forms() {
         let args = vec![
             std::ffi::OsString::from("-homedir"),
-            std::ffi::OsString::from(r"E:\Games\ETSATSsave"),
+            std::ffi::OsString::from(r"X:\save dir"),
             std::ffi::OsString::from("-other"),
         ];
         assert_eq!(
             parse_homedir(args.into_iter()),
-            Some(PathBuf::from(r"E:\Games\ETSATSsave"))
+            Some(PathBuf::from(r"X:\save dir"))
         );
-        let args = vec![std::ffi::OsString::from(r"-homedir=E:\Games\ETSATSsave")];
+        let args = vec![std::ffi::OsString::from(r"-homedir=X:\save dir")];
         assert_eq!(
             parse_homedir(args.into_iter()),
-            Some(PathBuf::from(r"E:\Games\ETSATSsave"))
+            Some(PathBuf::from(r"X:\save dir"))
         );
         assert_eq!(
             parse_homedir(vec![std::ffi::OsString::from("-foo")].into_iter()),

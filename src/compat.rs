@@ -107,8 +107,9 @@ mod tests {
     use super::*;
     use std::path::PathBuf;
 
+    /// 可选的圣诞地图 mod zip：由环境变量 `ETS2_TEST_MOD_ZIP` 指定。
     fn mod_zip() -> Option<PathBuf> {
-        let path = PathBuf::from(r"D:\Files\dsh work\ETS2-Xmas-Portal\欧卡圣诞节地图.zip");
+        let path = PathBuf::from(std::env::var_os("ETS2_TEST_MOD_ZIP")?);
         if path.exists() {
             Some(path)
         } else {
@@ -116,10 +117,9 @@ mod tests {
         }
     }
 
+    /// 可选的 1.57 `dlc_christmas.scs`：由环境变量 `ETS2_TEST_DLC_157` 指定。
     fn archive_157() -> Option<PathBuf> {
-        let path = PathBuf::from(
-            r"E:\Games\ETS2 History Version\ETS2 1.57\dlc_christmas.scs",
-        );
+        let path = PathBuf::from(std::env::var_os("ETS2_TEST_DLC_157")?);
         if path.exists() {
             Some(path)
         } else {
