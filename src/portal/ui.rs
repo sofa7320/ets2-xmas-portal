@@ -1,10 +1,16 @@
 //! 传送界面与本地化文本提供者。
 //!
 //! * `lookup("ui/online/portal_teleport.sii")`：返回界面字节。伴随 mod 优先，
-//!   没有就用 release 版编进 DLL 的内置回退（1.57 原版 `portal_teleport.sii`，
-//!   1500 字节）。
+//!   没有就用本机自备的内置回退（1.57 原版 `portal_teleport.sii`）。
 //! * `text("portal_pml")`：按语言回退——`zh_cn`（及 `zh*`）给中文，其余给英文；
 //!   一份缺了就用另一份，不联网。
+//!
+//! # 内置回退从哪来
+//!
+//! 仓库**不携带**该界面文件（版权归 SCS Software）。使用者在本机合法持有的游戏
+//! 归档里提取后放进 `assets/`，由 `build.rs` 在编译期嵌入；没提供时回退为 `None`，
+//! 此时 [`UiProvider`] 会走 [`PatchSource::Unavailable`]，传送界面能力随之降级而不是
+//! 崩溃。准备方法见 `docs/ASSETS.md`。
 
 use crate::archive::ArchiveSource;
 use crate::data_model::UiPatch;
@@ -14,17 +20,22 @@ pub const UI_PATH: &str = "ui/online/portal_teleport.sii";
 /// 需要的本地化键。
 pub const TEXT_KEY: &str = "portal_pml";
 
-/// 1.57 原版 `portal_teleport.sii` 内置回退（release 编进 DLL）。
-pub const EMBEDDED_PORTAL_TELEPORT: &[u8] =
-    include_bytes!("../../data/ui/portal_teleport.sii");
+/// 1.57 原版 `portal_teleport.sii` 内置回退；本机未提供资产时为 `None`。
+///
+/// 仓库不携带该文件，需使用者从自己合法持有的游戏归档中提取（见 `docs/ASSETS.md`）。
+pub fn embedded_portal_teleport() -> Option<&'static [u8]> {
+    crate::assets::portal_teleport_sii()
+}
 
 /// 界面字节来源。
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum PatchSource {
     /// 伴随资源包提供。
     Companion,
-    /// 编进 DLL 的内置回退。
+    /// 本机自备资产，编译期嵌入 DLL。
     Embedded,
+    /// 没有可用界面字节（未装伴随包且未准备资产）。
+    Unavailable,
 }
 
 /// 传送界面/文本提供者。
@@ -42,9 +53,15 @@ impl UiProvider {
         let (ui_bytes, source) = match companion {
             Some(source) => match source.read_bytes(UI_PATH) {
                 Some(bytes) if !bytes.is_empty() => (bytes, PatchSource::Companion),
-                _ => (EMBEDDED_PORTAL_TELEPORT.to_vec(), PatchSource::Embedded),
+                _ => match embedded_portal_teleport() {
+                    Some(bytes) => (bytes.to_vec(), PatchSource::Embedded),
+                    None => (Vec::new(), PatchSource::Unavailable),
+                },
             },
-            None => (EMBEDDED_PORTAL_TELEPORT.to_vec(), PatchSource::Embedded),
+            None => match embedded_portal_teleport() {
+                Some(bytes) => (bytes.to_vec(), PatchSource::Embedded),
+                None => (Vec::new(), PatchSource::Unavailable),
+            },
         };
         Self {
             patch,
@@ -65,9 +82,9 @@ impl UiProvider {
         self.source
     }
 
-    /// 按路径取界面字节；只有 `UI_PATH` 有内容。
+    /// 按路径取界面字节；只有 `UI_PATH` 有内容，且无可用字节时返回 `None`。
     pub fn lookup(&self, path: &str) -> Option<Vec<u8>> {
-        if path == UI_PATH {
+        if path == UI_PATH && !self.ui_bytes.is_empty() {
             Some(self.ui_bytes.clone())
         } else {
             None
@@ -126,14 +143,17 @@ mod tests {
         texts
     }
 
+    /// 测试用声明：有本机资产就用真实字节描述，否则退化为一段合成字节。
     fn patch() -> UiPatch {
-        let bytes = EMBEDDED_PORTAL_TELEPORT;
+        let bytes: Vec<u8> = embedded_portal_teleport()
+            .map(<[u8]>::to_vec)
+            .unwrap_or_else(|| b"SiiNunit\n{\n}\n".to_vec());
         UiPatch {
             schema: 1,
             files: vec![UiPatchFile {
                 path: UI_PATH.to_string(),
                 bytes: bytes.len() as u64,
-                sha256: sha256_hex(bytes),
+                sha256: sha256_hex(&bytes),
             }],
             texts: texts(),
         }
@@ -153,21 +173,57 @@ mod tests {
         }
     }
 
+    /// 有本机资产时：内置回退必须与 `ui-patch.json` 的声明（字节数 + SHA-256）
+    /// 完全一致。资产缺失时该用例明确跳过（仓库不携带该文件）。
+    ///
+    /// 注意：长度**不写死**。同一份 SII 在不同工具/换行转换下字节数会变
+    /// （1.57 归档内是 LF，1411 字节；经 CRLF 转换的副本是 1500 字节），
+    /// 因此唯一可信的判据是「与本地 ui-patch.json 声明一致」。
     #[test]
-    fn embedded_fallback_is_1500_bytes_and_hash_matches_patch() {
-        assert_eq!(EMBEDDED_PORTAL_TELEPORT.len(), 1500);
-        // 和生成的 data/ui-patch.json 记录的 sha256 一致（测试用编译期嵌入的字节）。
-        if let Ok(patch) = serde_json::from_slice::<UiPatch>(crate::testdata::UI_PATCH_JSON) {
-            assert_eq!(patch.files.len(), 1);
-            assert_eq!(
-                patch.files[0].sha256,
-                sha256_hex(EMBEDDED_PORTAL_TELEPORT),
-                "embedded bytes must match recorded ui-patch sha256"
+    fn embedded_fallback_matches_local_ui_patch() {
+        let Some(bytes) = embedded_portal_teleport() else {
+            eprintln!(
+                "skip: portal_teleport.sii not prepared locally ({} missing); see docs/ASSETS.md",
+                crate::assets::missing().join(", ")
             );
+            return;
+        };
+        let Some(patch_bytes) = crate::assets::ui_patch_json() else {
+            eprintln!("skip: ui-patch.json not prepared locally; see docs/ASSETS.md");
+            return;
+        };
+        let patch = serde_json::from_slice::<UiPatch>(patch_bytes).expect("ui-patch.json parses");
+        assert_eq!(patch.files.len(), 1);
+        assert_eq!(
+            patch.files[0].path.as_str(), UI_PATH,
+            "声明里的路径必须是 {UI_PATH}"
+        );
+        assert_eq!(
+            patch.files[0].bytes,
+            bytes.len() as u64,
+            "声明的字节数与实际嵌入的字节数不符"
+        );
+        assert_eq!(
+            patch.files[0].sha256,
+            sha256_hex(bytes),
+            "声明的 SHA-256 与实际嵌入字节不符"
+        );
+        let provider = UiProvider::new(patch, None);
+        assert_eq!(provider.source(), PatchSource::Embedded);
+        assert_eq!(provider.lookup(UI_PATH).unwrap().len(), bytes.len());
+    }
+
+    /// 没有资产也没有伴随包时，必须走 `Unavailable` 并让 `lookup` 返回 `None`，
+    /// 而不是给出空字节冒充成功。
+    #[test]
+    fn absent_assets_degrade_to_unavailable() {
+        if embedded_portal_teleport().is_some() {
+            eprintln!("skip: local assets present, Unavailable path not reachable here");
+            return;
         }
         let provider = UiProvider::new(patch(), None);
-        assert_eq!(provider.source(), PatchSource::Embedded);
-        assert_eq!(provider.lookup(UI_PATH).unwrap().len(), 1500);
+        assert_eq!(provider.source(), PatchSource::Unavailable);
+        assert!(provider.lookup(UI_PATH).is_none(), "空字节不得冒充可用界面");
     }
 
     #[test]

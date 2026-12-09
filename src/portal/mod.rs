@@ -25,5 +25,5 @@ pub use parse::{PortalDef, PortalDefRegistry, PortalPair, PortalRegistry};
 pub use teleport_writer::{
     is_position_sane, CoordWriter, TeleportWriter, WriteOutcome, WriteReject,
 };
-pub use ui::{PatchSource, UiProvider, EMBEDDED_PORTAL_TELEPORT, TEXT_KEY, UI_PATH};
+pub use ui::{embedded_portal_teleport, PatchSource, UiProvider, TEXT_KEY, UI_PATH};
 pub use ui_check::{check_portal_ui, UiPatchCheck, LOCALES};

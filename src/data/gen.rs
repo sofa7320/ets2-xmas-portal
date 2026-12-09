@@ -148,13 +148,13 @@ mod tests {
         }
     }
 
-    /// 可选的 1.57 `portal_teleport.sii` 取证副本：由环境变量
-    /// `ETS2_TEST_UI_TELEPORT_SII` 指定；缺省时退回编译期嵌入的同一份字节。
-    fn ui_bytes() -> Vec<u8> {
+    /// 1.57 `portal_teleport.sii` 字节：优先环境变量 `ETS2_TEST_UI_TELEPORT_SII`，
+    /// 其次本地资产目录里嵌入的那份；都没有返回 `None`（调用方跳过用例）。
+    fn ui_bytes() -> Option<Vec<u8>> {
         std::env::var_os("ETS2_TEST_UI_TELEPORT_SII")
             .map(PathBuf::from)
             .and_then(|path| std::fs::read(path).ok())
-            .unwrap_or_else(|| crate::portal::ui::EMBEDDED_PORTAL_TELEPORT.to_vec())
+            .or_else(|| crate::assets::portal_teleport_sii().map(<[u8]>::to_vec))
     }
 
     #[test]
@@ -163,7 +163,13 @@ mod tests {
             eprintln!("skip: mod zip not present");
             return;
         };
-        let ui = ui_bytes();
+        let ui = match ui_bytes() {
+            Some(bytes) => bytes,
+            None => {
+                eprintln!("skip: portal_teleport.sii not available (set ETS2_TEST_UI_TELEPORT_SII or build.rs assets)");
+                return;
+            }
+        };
         let first = generate(&zip, Some(&ui)).expect("generate #1");
         let second = generate(&zip, Some(&ui)).expect("generate #2");
         // 字节一致（连跑两次哈希相同）。
@@ -193,7 +199,13 @@ mod tests {
             eprintln!("skip: mod zip not present");
             return;
         };
-        let ui = ui_bytes();
+        let ui = match ui_bytes() {
+            Some(bytes) => bytes,
+            None => {
+                eprintln!("skip: portal_teleport.sii not available (set ETS2_TEST_UI_TELEPORT_SII or build.rs assets)");
+                return;
+            }
+        };
         let bundle = generate(&zip, Some(&ui)).expect("generate");
         assert!(!bundle.portal_map.pairs.is_empty(), "pairs non-empty");
         assert_eq!(bundle.ui_patch.files.len(), 1);
@@ -207,7 +219,13 @@ mod tests {
             eprintln!("skip: mod zip not present");
             return;
         };
-        let ui = ui_bytes();
+        let ui = match ui_bytes() {
+            Some(bytes) => bytes,
+            None => {
+                eprintln!("skip: portal_teleport.sii not available (set ETS2_TEST_UI_TELEPORT_SII or build.rs assets)");
+                return;
+            }
+        };
         let bundle = generate(&zip, Some(&ui)).expect("generate");
         let dir = std::env::temp_dir().join(format!("ets2xp_genidem_{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&dir);

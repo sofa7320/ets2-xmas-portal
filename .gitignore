@@ -9,6 +9,16 @@
 **/*.o
 **/*.obj
 
+# 本地自备资产：由使用者从自己合法持有的游戏文件中提取，禁止提交。
+# 见 docs/ASSETS.md。
+/assets/
+/data/
+
+# 构建出的插件数据与伴随包（可再生，见 docs/ASSETS.md）
+/dist/companion/
+/dist/*.dll
+/dist/*.sha256
+
 # Local editor / OS noise
 .vscode/
 .idea/

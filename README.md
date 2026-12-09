@@ -4,11 +4,13 @@
 
 Euro Truck Simulator 2 圣诞地图（Winterland）**传送门**插件：开车到传送门旁看到游戏原生提示，按 <kbd>E</kbd> 即可在 Winterland 与大陆之间往返，不崩溃、不卡死。
 
-本仓库**只包含传送门能力**。圣诞货物（Cargo）那套功能已经拆成独立 crate，不在这个仓库里。
+本仓库**只包含传送门能力的代码**，不含任何 SCS 游戏资源或第三方 mod 数据。
+运行所需的三份辅助资产需你从自己合法持有的游戏文件中提取，步骤见 **[docs/ASSETS.md](docs/ASSETS.md)**。
 
 - 验证环境：**Euro Truck Simulator 2 `1.62.3.3`**
 - 其它版本：插件会自行判定为不支持并安全退出，不会改坏游戏
-- 许可证：[MIT](LICENSE)
+- 许可证：代码以 [MIT](LICENSE) 发布；第三方资源不在许可范围内（见第八节）
+- 无本地资产时：仍可 `cargo build` / `cargo test`，相关能力自动降级
 
 ---
 
@@ -39,7 +41,23 @@ Euro Truck Simulator 2 圣诞地图（Winterland）**传送门**插件：开车�
 
 ---
 
-## 二、安装
+## 二、先准备本地资产
+
+本仓库不带任何 SCS 游戏资源或第三方 mod 数据。**完整步骤见 [docs/ASSETS.md](docs/ASSETS.md)**，
+这里只给最短路径：
+
+```powershell
+# 1) 从你合法持有的 ETS2 1.57 里取出传送门界面（并生成配套声明）
+cargo run --release --bin extract_asset -- ui "<1.57 游戏目录>\base.scs" assets
+
+# 2) 从你的圣诞地图 mod 生成门配对
+cargo run --release --bin extract_asset -- portals "<圣诞地图 mod>.zip" assets
+
+# 3) 构建
+cargo build --release
+```
+
+## 三、安装
 
 需要：Windows x64、已安装的 ETS2 `1.62.3.3`、以及通常的 mod 目录。
 
@@ -83,16 +101,22 @@ Simulator 2`），脚本会在其下找 `bin\win_x64\plugins`。
 
 ---
 
-## 三、目录结构
+## 四、目录结构
 
 ```text
 Cargo.toml                           crate 清单（cdylib + lib）
 Cargo.lock                           锁定的依赖版本
+build.rs                             可选嵌入本地资产（assets/），缺失则降级
 CONCLUSION.md                        版本支持范围的实测结论
-LICENSE                              MIT
+LICENSE                              代码的 MIT 许可
+.gitignore                           排除 assets/ data/ dist 产物
+
+docs\
+  ASSETS.md                          三份本地资产的提取指引（必读）
 
 src\
   lib.rs                             SCS SDK 入口：初始化、装配、每帧调度、卸载
+  assets.rs                          本地资产的访问面（编译期可选嵌入）
   boot.rs                            版本解析与分级（Tier1 / Tier2 / Unsupported）
   paths.rs                           运行时数据目录定位（从本 DLL 所在目录推出）
   journal.rs                         插件日志（4 MiB 滚动，保留一份 .log.1）
@@ -104,72 +128,86 @@ src\
   portal\                            传送门：挂钩、补丁、UI 校验、状态机
   probe\                             版本探测、字节指纹、锚点可信度闸门
   bin\
+    extract_asset.rs                 从你本机的 .scs/.zip 提取上述资产
     gen_data.rs                      生成插件自带数据
     gen_companion.rs                 生成伴随 mod 包
 
-data\
-  portal-map.json                    从圣诞地图解出的门配对（598 对）
-  ui-patch.json                      传送门界面声明（长度 + SHA-256 + 双语文本）
-  ui\portal_teleport.sii             1.57 原版界面（1500 字节，编译期嵌入）
-
 dist\
-  ets2_xmas_portal.dll               已构建产物（378880 字节）
-  ets2_xmas_portal.dll.sha256        产物哈希
   install.ps1 / uninstall.ps1        安装与卸载
-  companion\ets2_xmas_portal_companion.zip   伴随 mod（5 条目）
 
 tests\                               集成测试：缺陷条件、保持性、属性、接线
 ```
 
+**仓库里没有**：`assets/`、`data/`、`dist/*.dll`、`dist/companion/*.zip`。
+这些都由你按 [docs/ASSETS.md](docs/ASSETS.md) 从本地合法持有的游戏文件中生成。
+
 ---
 
-## 四、从源码构建
+## 五、从源码构建
 
 需要 Rust 工具链（本仓库以 `rustc 1.100.1` / `cargo 1.100.1` 构建验证）。
 
 ```powershell
 cargo build --release
-# 产物：target\release\ets2_xmas_portal.dll；另有 gen_data.exe / gen_companion.exe
+# 产物：target\release\ets2_xmas_portal.dll
+# 另有 extract_asset.exe / gen_data.exe / gen_companion.exe
 ```
 
-发布产物需要重新生成哈希文件：
+若 `assets/` 齐全，构建日志会出现 `已嵌入本地资产 3 份`；否则出现
+`未发现本地资产目录 …（可选）` 的警告——两种都能构建成功。
+
+发布产物需要生成哈希文件（`install.ps1` 会拿它做完整性闸门）：
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 target\release\ets2_xmas_portal.dll).Hash.ToLower() `
+New-Item -ItemType Directory -Force dist | Out-Null
+Copy-Item target\release\ets2_xmas_portal.dll dist\
+(Get-FileHash -Algorithm SHA256 dist\ets2_xmas_portal.dll).Hash.ToLower() `
   + "  ets2_xmas_portal.dll" | Set-Content dist\ets2_xmas_portal.dll.sha256
 ```
 
 > 注意：DLL 内含构建机时间戳与调试目录（RSDS GUID），因此**同一份源码在不同机器
-> 或不同目录构建，哈希不会相同**。本仓库 `dist\` 里的产物与其 `.sha256` 成对，
-> 你自己重建后请同步更新 `.sha256`，否则 `install.ps1` 的哈希闸门会拒绝安装。
+> 或不同目录构建，哈希不会相同**。所以仓库里不放预编译产物；每次构建后都要重新
+> 生成 `.sha256`，否则 `install.ps1` 的哈希闸门会拒绝安装。
 
-### 重新生成自带数据
+### 生成附带数据与伴随包
 
 ```powershell
-cargo run --release --bin gen_data -- <圣诞地图.zip> data --ui data\ui\portal_teleport.sii
-cargo run --release --bin gen_companion -- <圣诞地图.zip> dist\companion\ets2_xmas_portal_companion.zip
+cargo run --release --bin gen_data -- "<圣诞地图 mod>.zip" data --ui assets\ui\portal_teleport.sii
+cargo run --release --bin gen_companion -- "<圣诞地图 mod>.zip" dist\companion\ets2_xmas_portal_companion.zip
 ```
 
+两者都要求 `assets/` 已就位；缺失时**报错并列出缺什么**，不会产出残缺包。
 生成器是确定性的：同样的输入连跑两次，输出字节完全一致。
 
 ---
 
-## 五、测试
+## 六、测试
 
 ```powershell
 cargo test --release
 cargo clippy --release --all-targets -- -D warnings
 ```
 
-当前结果：**147 个单元测试 + 18 个集成测试全部通过，clippy 零告警**。
+当前结果：**150 个单元测试 + 18 个集成测试全部通过，clippy 零告警**。
 
-部分用例依赖本机的游戏文件与 mod（`eurotrucks2.exe`、`def.scs`、圣诞地图 zip）。
-这些文件不存在时，用例会打印 `skip:` 并直接通过，而不是伪造结果——所以在纯净
-环境里跑出的「全绿」并不覆盖那些真机断言。
+部分用例依赖本机的游戏文件、mod 与 `assets/` 资产（`eurotrucks2.exe`、`def.scs`、
+圣诞地图 zip、传送门界面）。这些不存在时，用例会打印 `skip:` 并直接通过，
+而不是伪造结果——所以在纯净环境里跑出的「全绿」并不覆盖那些真机断言。
+
+需要在本地把这些断言真正跑一遍时，环境变量如下（都用绝对路径）：
+
+| 变量 | 指向 |
+|---|---|
+| `ETS2_ASSET_DIR` | 资产目录（默认 `<crate>/assets`） |
+| `ETS2_TEST_GAME_DIR` | 游戏安装根目录（含 `bin\win_x64\eurotrucks2.exe`） |
+| `ETS2_TEST_MOD_ZIP` | 圣诞地图 mod 的 `.zip` |
+| `ETS2_TEST_DLC_157` | 1.57 的 `dlc_christmas.scs` |
+| `ETS2_TEST_SII_PROBE_DIR` | 已解出的 `def_europe.wotr_*.sii` 缓存目录 |
+| `ETS2_TEST_UI_TELEPORT_SII` | 单独指定界面字节（覆盖 `assets/` 里的那份） |
 
 ---
 
-## 六、版本支持
+## 七、版本支持
 
 **只有 `1.62.3.3` 经过真机验证。** 详细依据见 [CONCLUSION.md](CONCLUSION.md)。
 
@@ -184,7 +222,7 @@ Ghidra 里为新版本重新定位断言点与 6 字节指纹，并重新做真�
 
 ---
 
-## 七、已知边界
+## 八、已知边界
 
 - **传送门可用，圣诞货物不在此仓库。** 货物那套功能已分离为独立 crate。
 - **Tier2 未实测。** `1.60` / `1.61` 只做了分级分支与安全退出，没有任何真机运行记录。
@@ -195,21 +233,27 @@ Ghidra 里为新版本重新定位断言点与 6 字节指纹，并重新做真�
 
 ---
 
-## 八、许可证与第三方资源
+## 九、许可证与第三方资源
 
 代码以 [MIT](LICENSE) 发布 © 2026 sofa7320。
 
-**仓库内的第三方资源不在 MIT 覆盖范围内，请不要以 MIT 条款再分发它们：**
+### 仓库里没有第三方资源
 
-| 文件 | 来源 | 说明 |
+本仓库**不含**任何 SCS 游戏资源或第三方 mod 数据。下列内容全部由使用者按
+[docs/ASSETS.md](docs/ASSETS.md) 在自己机器上生成，不进入版本库
+（`.gitignore` 已排除 `assets/`、`data/`、`dist/companion/`、`dist/*.dll`）：
+
+| 内容 | 权利归属 | 使用者如何得到 |
 |---|---|---|
-| `data/ui/portal_teleport.sii` | SCS `1.57` 的 `dlc_christmas.scs` | SCS 的 UI 布局原文（1500 B），为让引擎生成原生传送界面而原样嵌入 |
-| `dist/ets2_xmas_portal.dll` | 同上（编译期嵌入） | 二进制内含上述 1500 B 原文 |
-| `dist/companion/ets2_xmas_portal_companion.zip` | 同上 | 内含 `ui/online/portal_teleport.sii` |
-| `data/portal-map.json` | 第三方圣诞地图 mod 的 `def/europe.wotr_*.sii` | 解出的 598 条门配对（UID 与城市/公司名） |
+| `ui/online/portal_teleport.sii` | SCS Software | 从自己持有的 ETS2 1.57 `base.scs` 提取 |
+| `portal-map.json` | 圣诞地图 mod 作者 | 从自己持有的 mod `.zip` 解析 |
+| `ets2_xmas_portal.dll` | 含上述界面字节 | 本地 `cargo build` |
+| `ets2_xmas_portal_companion.zip` | 含上述界面字节 | 本地 `gen_companion` |
 
-这些资源是为互操作性（让游戏引擎识别自家界面与地图数据）而随附的衍生/引用内容，
-版权归各自权利人所有。若你是权利人并希望移除，请开 issue。
+`extract_asset` 只读取你本机已有的文件，不联网、不下载、不携带第三方内容。
+**请不要把提取出的资产提交回本仓库或公开分发**；它们不受 MIT 许可覆盖。
+
+若你是权利人并认为本项目的提取方式越界，请开 issue。
 
 本项目与 SCS Software 无隶属关系；`Euro Truck Simulator 2` 及相关资源版权归
 SCS Software 所有。使用前请自行确认所在地区与 Steam 订阅条款。

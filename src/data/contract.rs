@@ -131,7 +131,7 @@ mod tests {
 
     fn ui_bytes_of(path: &str) -> Option<Vec<u8>> {
         if path == "ui/online/portal_teleport.sii" {
-            Some(crate::portal::ui::EMBEDDED_PORTAL_TELEPORT.to_vec())
+            crate::portal::ui::embedded_portal_teleport().map(<[u8]>::to_vec)
         } else {
             None
         }
@@ -139,8 +139,15 @@ mod tests {
 
     #[test]
     fn generated_portal_data_satisfies_contract() {
-        // 数据以编译期嵌入的字节写进临时目录（不依赖 CARGO_MANIFEST_DIR 拼目录）。
-        let dir = crate::testdata::write_portal_bundle_to_temp("contract");
+        // 数据以本机自备资产写进临时目录（不依赖 CARGO_MANIFEST_DIR 拼目录）。
+        // 仓库不携带这两份 JSON；未准备时明确跳过。
+        let Some(dir) = crate::testdata::write_portal_bundle_to_temp("contract") else {
+            eprintln!(
+                "skip: local assets not prepared ({} missing); see docs/ASSETS.md",
+                crate::assets::missing().join(", ")
+            );
+            return;
+        };
         let result = load_and_validate(&dir, ui_bytes_of);
         let (portal, patch) = result.expect("generated portal data should pass contract");
         assert_eq!(portal.schema, 1);

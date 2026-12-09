@@ -4,7 +4,7 @@
 //!
 //! * `manifest.sii`（清单）
 //! * `vehicle/car/xmas_winterland/share/shadow_occlusion.tobj`（阴影贴图替代）
-//! * `ui/online/portal_teleport.sii`（1.57 原版界面，1500 字节）
+//! * `ui/online/portal_teleport.sii`（1.57 原版界面）
 //! * `locale/zh_cn/local_module.ets2_xmas_portal.sii`（只含 `portal_pml` 一个键）
 //! * `locale/en_gb/local_module.ets2_xmas_portal.sii`（同上）
 //!
@@ -50,10 +50,26 @@ pub const COMPANION_LOCALE_ZH_PATH: &str = "locale/zh_cn/local_module.ets2_xmas_
 pub const COMPANION_LOCALE_EN_PATH: &str = "locale/en_gb/local_module.ets2_xmas_portal.sii";
 /// 需要的本地化键。
 pub const TEXT_KEY: &str = "portal_pml";
-/// 编译期嵌入的界面声明。
-pub const UI_PATCH_JSON: &[u8] = include_bytes!("../../data/ui-patch.json");
-/// 编译期嵌入的 1.57 原版界面字节（即从 `data\ui\portal_teleport.sii` 读）。
-pub const EMBEDDED_UI: &[u8] = include_bytes!("../../data/ui/portal_teleport.sii");
+
+/// 取界面声明与界面字节；本机未准备资产时返回带指引的错误。
+///
+/// 仓库不携带这两份文件（版权归 SCS Software），需使用者按 `docs/ASSETS.md` 自行
+/// 从合法持有的游戏归档中提取。缺失时生成器**报错而不是产出残缺包**。
+pub fn embedded_ui_inputs() -> Result<(&'static [u8], &'static [u8]), String> {
+    let patch = crate::assets::ui_patch_json().ok_or_else(|| {
+        format!(
+            "缺本地资产 ui-patch.json（未提供：{}）。见 docs/ASSETS.md",
+            crate::assets::missing().join(", ")
+        )
+    })?;
+    let ui = crate::assets::portal_teleport_sii().ok_or_else(|| {
+        format!(
+            "缺本地资产 ui/portal_teleport.sii（未提供：{}）。见 docs/ASSETS.md",
+            crate::assets::missing().join(", ")
+        )
+    })?;
+    Ok((patch, ui))
+}
 
 /// 生成结果：每个条目的路径、字节数、SHA-256，以及总字节数。
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -197,8 +213,9 @@ pub fn generate_companion(
     package_version: &str,
     out_zip: &Path,
 ) -> Result<CompanionReport, String> {
-    let patch = parse_ui_patch(UI_PATCH_JSON)?;
-    let ui = validated_ui_bytes(&patch, EMBEDDED_UI)?;
+    let (patch_bytes, ui_bytes) = embedded_ui_inputs()?;
+    let patch = parse_ui_patch(patch_bytes)?;
+    let ui = validated_ui_bytes(&patch, ui_bytes)?;
     let (zh, en) = locale_texts(&patch)?;
     let payload = CompanionPayload {
         tobj: build_substitute_tobj(mod_zip)?,
@@ -231,21 +248,33 @@ mod tests {
         }
     }
 
-    /// 由嵌入的 `ui-patch.json` 与 `data\ui\portal_teleport.sii` 造出正常载荷；
-    /// mod zip 不在时用一段占位 tobj（其余用例不需要读 mod）。
-    fn payload() -> CompanionPayload {
-        let patch = parse_ui_patch(UI_PATCH_JSON).expect("parse embedded ui-patch");
-        let ui = validated_ui_bytes(&patch, EMBEDDED_UI).expect("validate embedded ui");
+    /// 由本机自备的 `ui-patch.json` 与 `ui/portal_teleport.sii` 造出正常载荷；
+    /// mod zip 不在时用一段占位 tobj（其余用例不需要读 mod）。资产缺失返回 `None`。
+    fn payload() -> Option<CompanionPayload> {
+        let (patch_bytes, ui_bytes) = embedded_ui_inputs().ok()?;
+        let patch = parse_ui_patch(patch_bytes).expect("parse embedded ui-patch");
+        let ui = validated_ui_bytes(&patch, ui_bytes).expect("validate embedded ui");
         let (zh, en) = locale_texts(&patch).expect("embedded texts");
         let tobj = match mod_zip() {
             Some(zip) => build_substitute_tobj(&zip).expect("build substitute tobj"),
             None => vec![0x11u8; TOBJ_HEADER_LEN + 4],
         };
-        CompanionPayload {
+        Some(CompanionPayload {
             tobj,
             ui,
             text_zh: build_locale_sii(&zh),
             text_en: build_locale_sii(&en),
+        })
+    }
+
+    /// 统一处理「本机未准备资产」：打印跳过原因并返回 `None`。
+    fn payload_or_skip(test: &str) -> Option<CompanionPayload> {
+        match payload() {
+            Some(payload) => Some(payload),
+            None => {
+                eprintln!("skip {test}: local assets not prepared; see docs/ASSETS.md");
+                None
+            }
         }
     }
 
@@ -265,7 +294,9 @@ mod tests {
 
     #[test]
     fn companion_is_deterministic_and_contains_required_files() {
-        let payload = payload();
+        let Some(payload) = payload_or_skip("companion_is_deterministic") else {
+            return;
+        };
         let zip1 = build_companion_zip(&payload, "1.57");
         let zip2 = build_companion_zip(&payload, "1.57");
         assert_eq!(zip1, zip2, "two builds must be byte-identical");
@@ -301,7 +332,9 @@ mod tests {
     #[test]
     fn companion_ships_portal_ui_for_engine_teleport() {
         // 情形 A'：必须提供 portal UI，引擎才会执行原生传送；崩溃由插件补丁消除。
-        let payload = payload();
+        let Some(payload) = payload_or_skip("companion_ships_portal_ui") else {
+            return;
+        };
         let zip = build_companion_zip(&payload, "1.57");
         let dir = std::env::temp_dir().join(format!("ets2xp_has_ui_{}", std::process::id()));
         std::fs::create_dir_all(&dir).unwrap();
@@ -313,16 +346,34 @@ mod tests {
             "companion MUST ship {COMPANION_UI_PATH} so the engine teleports"
         );
         let ui = archive.read(COMPANION_UI_PATH).unwrap();
-        assert_eq!(ui.len(), 1500);
+        // 长度不写死：只要求与本地资产一致（换行转换会改变字节数）。
+        let local = crate::assets::portal_teleport_sii().expect("payload came from local assets");
+        assert_eq!(ui.len(), local.len());
+        assert_eq!(sha256_hex(&ui), sha256_hex(local));
         let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// 本机自备的界面声明与字节；缺失时打印跳过原因并返回 `None`。
+    fn ui_inputs_or_skip(test: &str) -> Option<(&'static [u8], &'static [u8])> {
+        match embedded_ui_inputs() {
+            Ok(inputs) => Some(inputs),
+            Err(_) => {
+                eprintln!("skip {test}: local assets not prepared; see docs/ASSETS.md");
+                None
+            }
+        }
     }
 
     #[test]
     fn companion_ui_bytes_match_declared_bytes_and_hash() {
-        let patch = parse_ui_patch(UI_PATCH_JSON).unwrap();
-        let ui = validated_ui_bytes(&patch, EMBEDDED_UI).unwrap();
-        assert_eq!(ui.len(), 1500);
-        assert!(sha256_hex(&ui).starts_with("76c91d11"));
+        let Some((patch_bytes, ui_bytes)) = ui_inputs_or_skip("companion_ui_bytes_match") else {
+            return;
+        };
+        let patch = parse_ui_patch(patch_bytes).unwrap();
+        let ui = validated_ui_bytes(&patch, ui_bytes).unwrap();
+        // 只断言「与声明自洽」，不写死长度或哈希前缀：原件在不同换行转换下字节不同。
+        assert_eq!(ui.len() as u64, patch.files[0].bytes);
+        assert_eq!(sha256_hex(&ui), patch.files[0].sha256);
         let mut bad = ui.clone();
         bad[100] ^= 0xFF;
         assert!(validated_ui_bytes(&patch, &bad).is_err());
@@ -331,7 +382,9 @@ mod tests {
 
     #[test]
     fn companion_locale_files_hold_exactly_one_key_each() {
-        let payload = payload();
+        let Some(payload) = payload_or_skip("companion_locale_files") else {
+            return;
+        };
         assert_eq!(key_count(&payload.text_zh), 1);
         assert_eq!(key_count(&payload.text_en), 1);
         let zh = String::from_utf8(payload.text_zh.clone()).unwrap();
@@ -346,7 +399,10 @@ mod tests {
 
     #[test]
     fn generator_rejects_missing_text_in_either_language() {
-        let patch = parse_ui_patch(UI_PATCH_JSON).unwrap();
+        let Some((patch_bytes, _ui)) = ui_inputs_or_skip("generator_rejects_missing_text") else {
+            return;
+        };
+        let patch = parse_ui_patch(patch_bytes).unwrap();
         let mut no_zh = patch.clone();
         no_zh.texts.remove("zh_cn");
         assert!(locale_texts(&no_zh).is_err());
@@ -364,22 +420,27 @@ mod tests {
 
     #[test]
     fn generator_rejects_ui_hash_mismatch() {
-        let patch = parse_ui_patch(UI_PATCH_JSON).unwrap();
+        let Some((patch_bytes, ui_bytes)) = ui_inputs_or_skip("generator_rejects_ui_hash_mismatch")
+        else {
+            return;
+        };
+        let patch = parse_ui_patch(patch_bytes).unwrap();
+        let real_len = ui_bytes.len() as u64;
         let mut lying = patch.clone();
         lying.files = vec![UiPatchFile {
             path: COMPANION_UI_PATH.to_string(),
-            bytes: 1500,
+            bytes: real_len,
             sha256: "00".repeat(32),
         }];
-        assert!(validated_ui_bytes(&lying, EMBEDDED_UI).is_err());
+        assert!(validated_ui_bytes(&lying, ui_bytes).is_err());
 
         let mut wrong_len = patch;
         wrong_len.files = vec![UiPatchFile {
             path: COMPANION_UI_PATH.to_string(),
-            bytes: 1499,
-            sha256: sha256_hex(EMBEDDED_UI),
+            bytes: real_len - 1,
+            sha256: sha256_hex(ui_bytes),
         }];
-        assert!(validated_ui_bytes(&wrong_len, EMBEDDED_UI).is_err());
+        assert!(validated_ui_bytes(&wrong_len, ui_bytes).is_err());
     }
 
     #[test]
@@ -396,7 +457,10 @@ mod tests {
 
     #[test]
     fn unused_text_table_does_not_leak_into_zip() {
-        let mut patch = parse_ui_patch(UI_PATCH_JSON).unwrap();
+        let Some((patch_bytes, _ui)) = ui_inputs_or_skip("unused_text_table") else {
+            return;
+        };
+        let mut patch = parse_ui_patch(patch_bytes).unwrap();
         patch
             .texts
             .get_mut("zh_cn")
@@ -426,7 +490,10 @@ mod tests {
         ) {
             let payload = CompanionPayload {
                 tobj: vec![0x22u8; TOBJ_HEADER_LEN + 8],
-                ui: EMBEDDED_UI.to_vec(),
+                // 资产缺失时用合成字节：本条属性只关心 zip 结构确定性，不关心界面内容。
+                ui: crate::assets::portal_teleport_sii()
+                    .map(<[u8]>::to_vec)
+                    .unwrap_or_else(|| b"SiiNunit\n{\n}\n".to_vec()),
                 text_zh: build_locale_sii(&zh),
                 text_en: build_locale_sii(&en),
             };
@@ -455,20 +522,31 @@ mod tests {
         }
 
         /// 属性 2：界面字节与 `ui-patch.json` 声明一致；任一改动即被拒。
+        /// 本机未准备资产时无法断言真实字节，跳过该属性。
         #[test]
         fn prop_ui_bytes_match_declared(
-            flip_index in 0usize..1500,
+            flip_index in 0usize..4096,
             flip_mask in 1u8..=255u8,
         ) {
-            let patch = parse_ui_patch(UI_PATCH_JSON).unwrap();
-            let ok = validated_ui_bytes(&patch, EMBEDDED_UI);
+            let Ok((patch_bytes, ui_bytes)) = embedded_ui_inputs() else {
+                eprintln!("skip prop_ui_bytes_match_declared: local assets not prepared");
+                return Ok(());
+            };
+            let patch = parse_ui_patch(patch_bytes).unwrap();
+            let ok = validated_ui_bytes(&patch, ui_bytes);
             prop_assert!(ok.is_ok(), "declared ui bytes must be accepted");
             let accepted = ok.unwrap();
-            prop_assert_eq!(accepted.len(), 1500);
-            prop_assert!(sha256_hex(&accepted).starts_with("76c91d11"));
+            prop_assert_eq!(accepted.len() as u64, patch.files[0].bytes);
+            let actual_hash = sha256_hex(&accepted);
+            prop_assert_eq!(
+                actual_hash.as_str(),
+                patch.files[0].sha256.as_str()
+            );
 
-            let mut tampered = EMBEDDED_UI.to_vec();
-            tampered[flip_index] ^= flip_mask;
+            // 只在真实长度范围内翻转，避免索引越界掩盖断言本身。
+            let index = flip_index % ui_bytes.len();
+            let mut tampered = ui_bytes.to_vec();
+            tampered[index] ^= flip_mask;
             prop_assert!(
                 validated_ui_bytes(&patch, &tampered).is_err(),
                 "any byte change must be rejected (index {flip_index})"
@@ -482,7 +560,11 @@ mod tests {
             drop_en in any::<bool>(),
             blank in any::<bool>(),
         ) {
-            let mut patch = parse_ui_patch(UI_PATCH_JSON).unwrap();
+            let Ok((patch_bytes, _ui)) = embedded_ui_inputs() else {
+                eprintln!("skip prop_text_key_coverage: local assets not prepared");
+                return Ok(());
+            };
+            let mut patch = parse_ui_patch(patch_bytes).unwrap();
             if drop_zh { patch.texts.remove("zh_cn"); }
             if drop_en { patch.texts.remove("en_gb"); }
             if blank && !drop_zh && !drop_en {

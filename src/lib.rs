@@ -39,6 +39,8 @@ pub mod journal;
 
 pub mod archive;
 
+pub mod assets;
+
 pub mod paths;
 
 pub mod boot;
@@ -422,9 +424,21 @@ fn init_impl(version: u32, params: *const ScsTelemetryInitParamsV100) -> i32 {
 
     // 2) 加载并校验自带数据；缺失即把传送能力降级（不 panic）。
     //    货物数据（cargo-index.json）已随能力分离到 ets2_xmas_cargo，本插件不再加载。
+    //    界面字节来自本机自备资产（build.rs 可选嵌入）；未准备时该能力降级为
+    //    Unavailable，由 UiProvider 记录，不在这里伪造空字节。
+    let embedded_ui = portal::ui::embedded_portal_teleport().map(<[u8]>::to_vec);
+    if embedded_ui.is_none() {
+        log_line(
+            "plugin",
+            &format!(
+                "plugin={PLUGIN_NAME} event=assets_embedded result=missing missing={} hint=see docs/ASSETS.md",
+                crate::assets::missing().join(",")
+            ),
+        );
+    }
     let _loaded = match data::contract::load_from_plugin_data_dir(|path| {
         if path == portal::ui::UI_PATH {
-            Some(portal::ui::EMBEDDED_PORTAL_TELEPORT.to_vec())
+            embedded_ui.clone()
         } else {
             None
         }
