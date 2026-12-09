@@ -14,8 +14,6 @@
 | 能力 | 1.62.3.3 | 其它版本 |
 |---|---|---|
 | 传送门（原生提示 + 按 Enter 传送） | **可用**，实机验证 5 次往返 | 不保证；补丁指纹不符时自动不生效 |
-| 货物市场过滤（42 条圣诞货物判定） | **可用**，日志 `published=42 skipped=0 failed=0` | 不保证 |
-| 圣诞货物真正接单 | **不可用**（mod 侧缺货场 prefab，非插件问题） | 同左 |
 
 ---
 
@@ -25,7 +23,7 @@
 
 ### 2.1 传送靠的是绝对地址 + 字节指纹补丁
 
-`ets2_xmas_portal\src\portal\code_patch.rs`：
+`src/portal/code_patch.rs`：
 
 ```rust
 pub const ASSERT_SITE_RVA: u64 = 0x1012cf1;              // 1.62.3.3 的补丁点
@@ -42,13 +40,13 @@ pub const PATCHED_BYTES:  [u8; 6] = [0xe9,0xb7,0xff,0xff,0xff,0x90]; // 改成�
 
 ### 2.2 版本分级只到「安全退出」，不是「可用」
 
-`ets2_xmas_portal\src\boot.rs:87-95`：
+`src/boot.rs`：
 
 ```rust
 if major == 1 && minor == 62 && patch == 3 {
     CompatTier::Tier1          // 全功能
 } else if major == 1 && (minor == 60 || minor == 61) {
-    CompatTier::Tier2          // 传送名义启用、货物只探测
+    CompatTier::Tier2          // 传送名义启用
 } else {
     CompatTier::Unsupported    // 安全退出
 }
@@ -71,15 +69,15 @@ if major == 1 && minor == 62 && patch == 3 {
 
 ### 2.3 需求文档里的「多版本」是纸面承诺
 
-母 spec 的澄清记录原文：
+澄清记录原文：
 
 - **D7**：版本范围：多版本兼容，覆盖 1.60/1.61/1.62 系
 - **D12**：代码不硬编码版本号，加载时探测版本，不认识的版本安全退出
 - **A1**：主目标仍是 1.62.3.3；1.57/1.61 只做探测与安全退出验证，**不做运行验证**（本机无法启动）
 
-母 spec 的交付记录也写了：
+交付记录也写了：
 
-> 未验证（无环境）：2.3 的 1.60/1.61 真机运行
+> 未验证（无环境）：1.60/1.61 真机运行
 
 即：需求层面写了「多版本」，但落地时只做了 1.62.3.3 这一条真机路径，其它版本只有分级分支和安全退出逻辑。
 
@@ -89,36 +87,27 @@ if major == 1 && minor == 62 && patch == 3 {
 
 ### 3.1 传送（1.62.3.3）
 
-来源：`archive\2026-12-09-ets2-xmas-portal-teleport-crash\delivery.md`
+`game.log`（2026-12-08 23:32:55 创建，同一次会话里插件记录 `event=patch ... site=0x7ff7b0152cf1 result=applied`）显示 5 条 `[actor] Teleported` 记录，含多跳 Winterland↔大陆往返，`arrays_base_impl.h(583)` / `Index outside` **零命中**，进程存活（pid 21976）；实测确认「可正常传送、无崩溃、无卡死」。
 
-> game.log（2026-12-08 23:32:55 创建，同一次会话里插件记录 `event=patch ... site=0x7ff7b0152cf1 result=applied`）显示 5 条 `[actor] Teleported` 记录，含多跳 Winterland↔大陆往返，`arrays_base_impl.h(583)` / `Index outside` **零命中**，进程存活（pid 21976）；用户确认「可正常传送、无崩溃、无卡死」。
-
-用户确认原话：
+实测原话：
 
 > transports normally, no crash, no freeze
 
-### 3.2 货物过滤（1.62.3.3）
+### 3.2 测试与静态检查
 
-来源：`.kaze\ets2-xmas-cargo-slot-filter\exec\evidence\7.3-live-log.txt`
-
-```text
-event=cargo slot=freight_market published=42 skipped=0 partial=false result=ok
-event=cargo slot=quick_jobs    published=42 skipped=0 partial=false result=ok
-```
-
-### 3.3 测试与静态检查
-
-- `cargo test --release`：**197 passed, 0 failed**
+- `cargo test --release`：**147 单测 + 18 集成测试通过，0 失败**
 - `cargo clippy --release --all-targets -- -D warnings`：无告警
 
-### 3.4 交付物哈希
+### 3.3 交付物哈希
 
 | 文件 | 大小 | SHA-256 |
 |---|---|---|
-| `dist\ets2_xmas_portal.dll` | 420352 | `d27c31f57880b80e0136f4ca9e6fc621dc9bd785940e817b7f72daf17e782439` |
-| `dist\companion\ets2_xmas_portal_companion.zip` | 2695 | `20b233cbee1e579ac0450ffc48c39892b197a550458b3b17a6d5a2ceab8fb19c` |
+| `dist/ets2_xmas_portal.dll` | 378880 | `c8128691ae8758475d783ba50150d92cce217741d91753ba10e3872813ac87d1` |
+| `dist/companion/ets2_xmas_portal_companion.zip` | 2695 | `20b233cbee1e579ac0450ffc48c39892b197a550458b3b17a6d5a2ceab8fb19c` |
 
-已安装到游戏目录的 DLL 与本表一致（2026-12-09 09:15 重新安装核对）。
+已安装到游戏目录的 DLL 与本表一致（2026-12-09 核对）。
+
+> 注：DLL 内含构建时间戳与调试目录（RSDS），同一份源码在不同机器或目录重建，哈希不会相同；重建后需同步更新 `.sha256`。
 
 ---
 
@@ -136,18 +125,17 @@ event=cargo slot=quick_jobs    published=42 skipped=0 partial=false result=ok
 
 ## 五、对使用者的直接含义
 
-- 你在 `1.62.3.3` 上装这套东西，传送能用、货物过滤正确。
+- 你在 `1.62.3.3` 上装这套东西，传送能用。
 - 游戏一旦更新到 1.62.3.3 以外的版本，插件会**自动失效但不报错**（日志里有 `signature_mismatch`），游戏本身不会被改坏。
 - 想在新版本继续用，需要重新做上面的定位取证。
 
 ---
 
-## 六、相关文档
+## 六、相关文件
 
 ```text
-.kaze\archive\2026-12-09-ets2-xmas-portal-teleport-crash\delivery.md   传送修复的验收与实机证据
-.kaze\ets2-xmas-cargo-slot-filter\delivery.md                          货物过滤修复
-.kaze\ets2-xmas-cargo-publish-count\delivery.md                        发布计数修复
-ets2_xmas_portal\src\portal\code_patch.rs                              补丁点与指纹常量
-ets2_xmas_portal\src\boot.rs                                           版本分级逻辑
+src/portal/code_patch.rs   补丁点与指纹常量
+src/boot.rs                版本分级逻辑
+src/portal/ui.rs           界面字节（编译期嵌入）
+data/portal-map.json       从圣诞地图解出的门配对
 ```

@@ -195,9 +195,21 @@ Ghidra 里为新版本重新定位断言点与 6 字节指纹，并重新做真�
 
 ---
 
-## 八、许可证
+## 八、许可证与第三方资源
 
-[MIT](LICENSE) © 2026 sofa7320
+代码以 [MIT](LICENSE) 发布 © 2026 sofa7320。
 
-使用前请自行确认所在地区与 Steam 订阅条款；本项目与 SCS Software 无隶属关系，
-`Euro Truck Simulator 2` 及相关资源版权归 SCS Software 所有。
+**仓库内的第三方资源不在 MIT 覆盖范围内，请不要以 MIT 条款再分发它们：**
+
+| 文件 | 来源 | 说明 |
+|---|---|---|
+| `data/ui/portal_teleport.sii` | SCS `1.57` 的 `dlc_christmas.scs` | SCS 的 UI 布局原文（1500 B），为让引擎生成原生传送界面而原样嵌入 |
+| `dist/ets2_xmas_portal.dll` | 同上（编译期嵌入） | 二进制内含上述 1500 B 原文 |
+| `dist/companion/ets2_xmas_portal_companion.zip` | 同上 | 内含 `ui/online/portal_teleport.sii` |
+| `data/portal-map.json` | 第三方圣诞地图 mod 的 `def/europe.wotr_*.sii` | 解出的 598 条门配对（UID 与城市/公司名） |
+
+这些资源是为互操作性（让游戏引擎识别自家界面与地图数据）而随附的衍生/引用内容，
+版权归各自权利人所有。若你是权利人并希望移除，请开 issue。
+
+本项目与 SCS Software 无隶属关系；`Euro Truck Simulator 2` 及相关资源版权归
+SCS Software 所有。使用前请自行确认所在地区与 Steam 订阅条款。
